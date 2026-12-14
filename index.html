@@ -231,7 +231,7 @@ $('goAnchor').onclick = async () => {
   } else alert('Could not find that place — try adding ", VA".');
 };
 ['maxDist', 'sort'].forEach(id => $(id).onchange = render);
-fetch('listings.json').then(r => r.json()).then(d => { LISTINGS = d; render(); });
+fetch('listings.json', { cache: 'no-store' }).then(r => r.json()).then(d => { LISTINGS = d; render(); });
 </script>
 </body>
 </html>
