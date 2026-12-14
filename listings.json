@@ -1359,6 +1359,79 @@
   "images": []
  },
  {
+  "id": "cmt-2981036365565523-2162",
+  "title": "Listing in Rapidan, VA \u2014 linked in a comment",
+  "price": null,
+  "acres": null,
+  "price_per_acre": null,
+  "location": "Rapidan, VA",
+  "approx": true,
+  "lat": 38.312578,
+  "lon": -78.0658296,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": true,
+  "posted": 1797034463,
+  "forum": "Rural Land For Sale In Virginia (comment)",
+  "url": "https://www.homes.com/property/lot-a-trasara-rd-rapidan-va/blmcqlsjdbyxg/",
+  "headline": "Listing in Rapidan, VA \u2014 linked in a comment",
+  "features": [],
+  "state": "VA",
+  "images": []
+ },
+ {
+  "id": "cmt-2981036365565523-88590",
+  "title": "Listing in Madison, VA \u2014 linked in a comment",
+  "price": null,
+  "acres": null,
+  "price_per_acre": null,
+  "location": "Madison, VA",
+  "approx": true,
+  "lat": 38.4114615,
+  "lon": -78.2846634,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": true,
+  "posted": 1797034463,
+  "forum": "Rural Land For Sale In Virginia (comment)",
+  "url": "https://www.homes.com/property/0-goods-ln-madison-va/jphtrjdq62nxr/",
+  "headline": "Listing in Madison, VA \u2014 linked in a comment",
+  "features": [],
+  "state": "VA",
+  "images": []
+ },
+ {
+  "id": "cmt-2981036365565523-80787",
+  "title": "10 acres on the outskirts of Bowling Green VA",
+  "price": 400000,
+  "acres": 10.0,
+  "price_per_acre": 40000,
+  "location": "Bowling Green, VA",
+  "approx": true,
+  "lat": 38.0498524,
+  "lon": -77.3469994,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": true,
+  "posted": 1797034463,
+  "forum": "Rural Land For Sale In Virginia (comment)",
+  "url": "https://facebook.com/groups/centralvirginialand/permalink/2981036365565523/",
+  "also_posted_in": [
+   {
+    "forum": "Rural Land For Sale In Virginia (comment)",
+    "posted": 1797034463,
+    "url": "https://facebook.com/groups/centralvirginialand/permalink/2981036365565523/"
+   }
+  ],
+  "headline": "10 acres on the outskirts of Bowling Green VA",
+  "features": [],
+  "state": "VA",
+  "images": []
+ },
+ {
   "id": "cmt-2981036365565523-62412",
   "title": "Listing in Rapidan, VA \u2014 linked in a comment",
   "price": null,
@@ -1398,35 +1471,6 @@
   "forum": "Rural Land For Sale In Virginia (comment)",
   "url": "https://www.homes.com/property/0-goods-ln-madison-va/jphtrjdq62nxr/",
   "headline": "Listing in Madison, VA \u2014 linked in a comment",
-  "features": [],
-  "state": "VA",
-  "images": []
- },
- {
-  "id": "cmt-2981036365565523-26344",
-  "title": "10 acres on the outskirts of Bowling Green VA",
-  "price": 400000,
-  "acres": 10.0,
-  "price_per_acre": 40000,
-  "location": "Bowling Green, VA",
-  "approx": true,
-  "lat": 38.0498524,
-  "lon": -77.3469994,
-  "kind": "land",
-  "sold": false,
-  "owner_financing": false,
-  "from_comments": true,
-  "posted": 1797034463,
-  "forum": "Rural Land For Sale In Virginia (comment)",
-  "url": "https://facebook.com/groups/centralvirginialand/permalink/2981036365565523/",
-  "also_posted_in": [
-   {
-    "forum": "Rural Land For Sale In Virginia (comment)",
-    "posted": 1797034463,
-    "url": "https://facebook.com/groups/centralvirginialand/permalink/2981036365565523/"
-   }
-  ],
-  "headline": "10 acres on the outskirts of Bowling Green VA",
   "features": [],
   "state": "VA",
   "images": []
@@ -4780,7 +4824,7 @@
   "images": []
  },
  {
-  "id": "cmt-2738483246555105-24181",
+  "id": "cmt-2738483246555105-47132",
   "title": "I have 85 acres in Jonesville, VA that\u2019s FSBO with Owner Financing.  $345,000",
   "price": 345000,
   "acres": 85.0,
@@ -4806,6 +4850,28 @@
   "headline": "85 acres in Jonesville \u2014 owner financing offered",
   "features": [],
   "state": "VA",
+  "images": []
+ },
+ {
+  "id": "cmt-986084457603007-52314",
+  "title": "Price is $ 579,900",
+  "price": 579900,
+  "acres": 10.5,
+  "price_per_acre": 55229,
+  "location": "Cabin, NC",
+  "approx": true,
+  "lat": 34.9643316,
+  "lon": -77.8024788,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": true,
+  "posted": 1796598584,
+  "forum": "North Carolina For Sale By Owner, Land, Farms, Homes (comment)",
+  "url": "https://facebook.com/groups/506215258923265/permalink/986084457603007/",
+  "headline": "Price is $ 579,900",
+  "features": [],
+  "state": "NC",
   "images": []
  },
  {
@@ -5721,7 +5787,7 @@
   "images": []
  },
  {
-  "id": "cmt-2689363188133778-1756",
+  "id": "cmt-2689363188133778-65085",
   "title": "I have 6 parcels in central Washington near Lk Chelan and the Columbia River.   Owner financing available.   G",
   "price": 67500,
   "acres": 11.0,
