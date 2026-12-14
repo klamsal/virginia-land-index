@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://klamsal.github.io/virginia-land-index/sitemap.xml

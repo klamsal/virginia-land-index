@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Virginia Land Index — Land posted in Virginia groups, mapped</title>
+<title>Virginia Land Index — Owner-Listed Land in Virginia & North Carolina</title>
+<meta name="description" content="Land and houses posted by their owners in Virginia and North Carolina Facebook groups — before they reach Zillow. Owner-financed parcels, price drops, and the cheapest land by the acre, updated nightly.">
+<meta property="og:title" content="Virginia Land Index">
+<meta property="og:description" content="Owner-listed land in Virginia & North Carolina, collected from Facebook groups before it reaches the listing sites.">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Albert+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -62,6 +65,7 @@
   <p>Land posted for sale in Virginia's Facebook groups — collected in one feed, mapped, dated, and sourced. Every entry links to the original post.</p>
   <p style="text-align:center"><a href="best-of-facebook-groups.html" style="color:#2e5d3a;font-weight:700">★ Best of the Facebook Groups — this week's picks</a></p>
   <p style="text-align:center"><a href="owner-financed-land.html" style="color:#2e5d3a;font-weight:700">Owner-Financed Land in Virginia & North Carolina — every seller-financed parcel in the index</a></p>
+  <p style="text-align:center"><a href="houses-under-100k.html" style="color:#2e5d3a;font-weight:700">Land With a House Under $100,000</a> · <a href="cheapest-land-by-the-acre.html" style="color:#2e5d3a;font-weight:700">The Cheapest Land by the Acre</a> · <a href="price-drops.html" style="color:#2e5d3a;font-weight:700">Price Drops</a> · <a href="va-land.html" style="color:#2e5d3a;font-weight:700">Virginia</a> · <a href="nc-land.html" style="color:#2e5d3a;font-weight:700">North Carolina</a></p>
 </header>
 <nav class="states" id="states">
   <button data-state="VA" class="on">Virginia</button>
@@ -172,7 +176,7 @@ function render() {
           (x.owner_financing ? ' · Owner financing' : '') + '</div>' +
         '<div class="price">' + fmt$(x.price) +
           (x.price_per_acre ? ' <small>$' + x.price_per_acre.toLocaleString() + ' / acre</small>' : '') + '</div>' +
-        '<h3 class="head">' + clean(x.headline || x.title) + '</h3>' +
+        '<h3 class="head"><a href="listings/' + x.id + '.html" style="color:inherit;text-decoration:none">' + clean(x.headline || x.title) + '</a></h3>' +
         '<div class="loc">' + (x.approx ? '≈ ' : '') + x.location + '</div>' +
         '<div class="stats">' +
           (x.acres ? '<span>' + x.acres + ' acres</span>' : '') +
