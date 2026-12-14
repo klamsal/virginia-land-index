@@ -79,6 +79,32 @@
   "map": true
  },
  {
+  "id": "1879276980187439",
+  "title": "LOOKING FOR YOUR OWN PRIVATE DOMAIN IN NASH COUNTY?",
+  "price": 110000,
+  "acres": 10.2,
+  "price_per_acre": 10784,
+  "location": "Rocky Mount, NC (Nash County)",
+  "approx": true,
+  "lat": 35.9423833,
+  "lon": -77.7956949,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797268305,
+  "forum": "North Carolina For Sale & Rent, Land, Farms, Homes",
+  "url": "https://facebook.com/groups/1445087320273076/permalink/1879276980187439/",
+  "headline": "10.2 acres in Rocky Mount \u2014 with septic in place",
+  "features": [
+   "with septic in place"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1879276980187439/map.jpg",
+  "map": true
+ },
+ {
   "id": "1194951366401138",
   "title": "ACREAGE FOR SALE BY OWNER NEAR FAYETTEVILLE",
   "price": 117000,
@@ -266,10 +292,10 @@
   "price": null,
   "acres": 100.0,
   "price_per_acre": null,
-  "location": "North Carolina, NC",
+  "location": "Location not stated, NC",
   "approx": true,
-  "lat": 35.9050354,
-  "lon": -79.0477533,
+  "lat": null,
+  "lon": null,
   "kind": "land",
   "sold": false,
   "owner_financing": false,
@@ -282,6 +308,59 @@
   "state": "NC",
   "images": [],
   "image": "img/1073475362442602/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1879169570198180",
+  "title": "MOON CREEK ALONG THE BACK LINE: HOME + 13+ ACRES IN JACKSONVILLE, NC \ud83c\udf0a",
+  "price": 460000,
+  "acres": 3.5,
+  "price_per_acre": 131429,
+  "location": "Onslow County, NC",
+  "approx": true,
+  "lat": 34.6927161,
+  "lon": -77.3865474,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797261471,
+  "forum": "North Carolina For Sale & Rent, Land, Farms, Homes",
+  "url": "https://facebook.com/groups/1445087320273076/permalink/1879169570198180/",
+  "headline": "3.5 acres in Onslow County \u2014 with creek frontage",
+  "features": [
+   "with creek frontage"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1879169570198180/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1194843656411909",
+  "title": "\ud83c\udf3f 2.26 ACRES FOR SALE IN JACKSONVILLE, NC (Onslow County)",
+  "price": 85000,
+  "acres": 2.26,
+  "price_per_acre": 37611,
+  "location": "Onslow County, NC",
+  "approx": true,
+  "lat": 34.6927161,
+  "lon": -77.3865474,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797261321,
+  "forum": "North Carolina Land and Farms For Sale",
+  "url": "https://facebook.com/groups/321448383751445/permalink/1194843656411909/",
+  "headline": "2.26 acres in Onslow County \u2014 with septic in place, partly cleared",
+  "features": [
+   "with septic in place",
+   "partly cleared"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1194843656411909/map.jpg",
   "map": true
  },
  {
@@ -369,7 +448,7 @@
   "kind": "land",
   "sold": false,
   "owner_financing": false,
-  "from_comments": false,
+  "from_comments": true,
   "posted": 1797259527,
   "forum": "North Carolina Land and Farms For Sale",
   "url": "https://facebook.com/groups/321448383751445/permalink/1194814816414793/",
@@ -618,6 +697,37 @@
   "images": []
  },
  {
+  "id": "1861555571549436",
+  "title": "Agents \u2014 bring your buyers to Clifton!",
+  "price": 535000,
+  "acres": null,
+  "price_per_acre": null,
+  "location": "Clifton, VA",
+  "approx": true,
+  "lat": 38.7802651,
+  "lon": -77.3867133,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797200570,
+  "forum": "VA Real Estate - Virginia Homes and Land For Sale",
+  "url": "https://facebook.com/groups/virginiahomesforsale/permalink/1861555571549436/",
+  "also_posted_in": [
+   {
+    "forum": "Virginia Homes For Sale by Owner",
+    "posted": 1797055422,
+    "url": "https://facebook.com/groups/589978616182950/permalink/1455275642986572/"
+   }
+  ],
+  "headline": "Home for sale in Clifton",
+  "features": [],
+  "state": "VA",
+  "images": [],
+  "image": "img/1861555571549436/map.jpg",
+  "map": true
+ },
+ {
   "id": "1861522838219376",
   "title": "$279,900 | 3.5% to buyers agent",
   "price": 279900,
@@ -639,6 +749,59 @@
   "state": "VA",
   "images": [],
   "image": "img/1861522838219376/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1861496721555321",
+  "title": "\ud83d\udea8 MASSIVE PRICE IMPROVEMENT \u2014 $45,000 PRICE DROP! \ud83d\udea8",
+  "price": 425000,
+  "acres": 1.03,
+  "price_per_acre": 412621,
+  "location": "Lawsonville, NC (Stokes County)",
+  "approx": true,
+  "lat": 36.3929148,
+  "lon": -79.5636382,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797194889,
+  "forum": "VA Real Estate - Virginia Homes and Land For Sale",
+  "url": "https://facebook.com/groups/virginiahomesforsale/permalink/1861496721555321/",
+  "headline": "1.03 acres in Lawsonville \u2014 wooded",
+  "features": [
+   "wooded"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1861496721555321/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1861438468227813",
+  "title": "\ud83c\udfe2 REZONED & READY \u2014 8.59 ACRES ON US HWY 29 N \ud83c\udfe2",
+  "price": 2000000,
+  "acres": 8.59,
+  "price_per_acre": 232829,
+  "location": "Browns Summit, NC (Guilford County)",
+  "approx": true,
+  "lat": 36.2126351,
+  "lon": -79.7136413,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797189684,
+  "forum": "VA Real Estate - Virginia Homes and Land For Sale",
+  "url": "https://facebook.com/groups/virginiahomesforsale/permalink/1861438468227813/",
+  "headline": "8.59 acres in Browns Summit \u2014 with a well in place, with septic in place",
+  "features": [
+   "with a well in place",
+   "with septic in place"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1861438468227813/map.jpg",
   "map": true
  },
  {
@@ -692,6 +855,32 @@
   "state": "NC",
   "images": [],
   "image": "img/1133237613011056/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1133166803018137",
+  "title": "15.16 acre Manassas estate lot opportunity",
+  "price": null,
+  "acres": 15.16,
+  "price_per_acre": null,
+  "location": "Manassas, VA",
+  "approx": true,
+  "lat": 38.7509488,
+  "lon": -77.4752667,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797173233,
+  "forum": "Virginia/Carolina Land, Farms, & Country Homes For Sale",
+  "url": "https://facebook.com/groups/864382053229948/permalink/1133166803018137/",
+  "headline": "15.16 acres in Manassas \u2014 wooded",
+  "features": [
+   "wooded"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/1133166803018137/map.jpg",
   "map": true
  },
  {
@@ -874,6 +1063,42 @@
   "map": true
  },
  {
+  "id": "2982293422106484",
+  "title": "10 Acres in the Virginia Mountains for $550,000 \u2014 3 Bed / 2.5 Bath Deltec Home Near Virginia Tech",
+  "price": 550000,
+  "acres": 10.0,
+  "price_per_acre": 55000,
+  "location": "Newport, VA (Craig County)",
+  "approx": true,
+  "lat": 38.5787326,
+  "lon": -78.5964028,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797124451,
+  "forum": "Rural Land For Sale In Virginia",
+  "url": "https://facebook.com/groups/centralvirginialand/permalink/2982293422106484/",
+  "also_posted_in": [
+   {
+    "forum": "Virginia/Carolina Land, Farms, & Country Homes For Sale",
+    "posted": 1797124693,
+    "url": "https://facebook.com/groups/864382053229948/permalink/1132519126416238/"
+   }
+  ],
+  "headline": "10 acres in Newport \u2014 on the river, with a barn, fenced",
+  "features": [
+   "on the river",
+   "with a barn",
+   "fenced",
+   "with pasture"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/2982293422106484/map.jpg",
+  "map": true
+ },
+ {
   "id": "1860473621657631",
   "title": "\u2728\ud83c\udfe1 Open House This Sunday in McLean! \u2728",
   "price": 3349999,
@@ -923,37 +1148,15 @@
   "state": "VA"
  },
  {
-  "id": "1860376641667329",
-  "title": "\ud83d\udea8New Ft. Belvoir Listing",
-  "price": 3600,
-  "acres": null,
-  "price_per_acre": null,
-  "location": "Location not stated, VA",
-  "approx": true,
-  "lat": null,
-  "lon": null,
-  "kind": "land",
-  "sold": false,
-  "owner_financing": false,
-  "from_comments": false,
-  "posted": 1797107209,
-  "forum": "VA Real Estate - Virginia Homes and Land For Sale",
-  "url": "https://facebook.com/groups/virginiahomesforsale/permalink/1860376641667329/",
-  "headline": "New Ft. Belvoir Listing",
-  "features": [],
-  "images": [],
-  "state": "VA"
- },
- {
   "id": "1860360198335640",
   "title": "PRICE REDUCED! NOW $287K + VA ASSUMABLE LOAN!** \ud83d\udc40",
-  "price": 11000,
+  "price": 298000,
   "acres": null,
   "price_per_acre": null,
-  "location": "Location not stated, VA",
+  "location": "Clarksville, VA (Mecklenburg County)",
   "approx": true,
-  "lat": null,
-  "lon": null,
+  "lat": 36.6247476,
+  "lon": -78.5564425,
   "kind": "house",
   "sold": false,
   "owner_financing": false,
@@ -961,10 +1164,14 @@
   "posted": 1797105791,
   "forum": "VA Real Estate - Virginia Homes and Land For Sale",
   "url": "https://facebook.com/groups/virginiahomesforsale/permalink/1860360198335640/",
-  "headline": "Home for sale in Location not stated",
-  "features": [],
+  "headline": "in Clarksville \u2014 fenced",
+  "features": [
+   "fenced"
+  ],
+  "state": "VA",
   "images": [],
-  "state": "VA"
+  "image": "img/1860360198335640/map.jpg",
+  "map": true
  },
  {
   "id": "1071490012641137",
@@ -1015,6 +1222,71 @@
   ],
   "state": "NC",
   "images": []
+ },
+ {
+  "id": "2241051939783875",
+  "title": "LOOKING for open farmland?** Need to close quickly? This is some of the most beautiful property I've ever had ",
+  "price": 109900,
+  "acres": 50.0,
+  "price_per_acre": 2198,
+  "location": "Rocky Mount, VA (Franklin County)",
+  "approx": true,
+  "lat": 36.9962007,
+  "lon": -79.8909474,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797102763,
+  "forum": "Virginia Farms and Land - For Sale, Rent, Owner Finance Etc.",
+  "url": "https://facebook.com/groups/486356365253450/permalink/2241051939783875/",
+  "also_posted_in": [
+   {
+    "forum": "Virginia/Carolina Land, Farms, & Country Homes For Sale",
+    "posted": 1797102951,
+    "url": "https://facebook.com/groups/864382053229948/permalink/1132286629772821/"
+   }
+  ],
+  "headline": "50 acres in Rocky Mount \u2014 with mountain views, with a barn, wooded",
+  "features": [
+   "with mountain views",
+   "with a barn",
+   "wooded",
+   "with pasture"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/2241051939783875/map.jpg",
+  "map": true
+ },
+ {
+  "id": "2982018785467281",
+  "title": "Studio 1 Bath House",
+  "price": 109900,
+  "acres": 50.0,
+  "price_per_acre": 2198,
+  "location": "Rocky Mount, VA (Franklin County)",
+  "approx": true,
+  "lat": 36.9962007,
+  "lon": -79.8909474,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797102222,
+  "forum": "Rural Land For Sale In Virginia",
+  "url": "https://facebook.com/groups/centralvirginialand/permalink/2982018785467281/?sale_post_id=2982018785467281",
+  "headline": "50 acres in Rocky Mount \u2014 with mountain views, with a barn, wooded",
+  "features": [
+   "with mountain views",
+   "with a barn",
+   "wooded",
+   "with pasture"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/2982018785467281/map.jpg",
+  "map": true
  },
  {
   "id": "1877145413733929",
@@ -1302,10 +1574,10 @@
   "price": 299900,
   "acres": 0.43,
   "price_per_acre": 697442,
-  "location": "Location not stated, VA",
+  "location": "Tappahannock, VA (Essex County)",
   "approx": true,
-  "lat": null,
-  "lon": null,
+  "lat": 37.9283181,
+  "lon": -76.8600383,
   "kind": "house",
   "sold": false,
   "owner_financing": false,
@@ -1313,10 +1585,12 @@
   "posted": 1797045833,
   "forum": "VA Real Estate - Virginia Homes and Land For Sale",
   "url": "https://facebook.com/groups/virginiahomesforsale/permalink/1859563375081989/",
-  "headline": "Home on 0.43 acres in Location not stated",
+  "headline": "Home on 0.43 acres in Tappahannock",
   "features": [],
+  "state": "VA",
   "images": [],
-  "state": "VA"
+  "image": "img/1859563375081989/map.jpg",
+  "map": true
  },
  {
   "id": "1859531255085201",
@@ -1324,21 +1598,27 @@
   "price": 369000,
   "acres": null,
   "price_per_acre": null,
-  "location": "Location not stated, VA",
+  "location": "Clarksville, VA (Mecklenburg County)",
   "approx": true,
-  "lat": null,
-  "lon": null,
-  "kind": "land",
+  "lat": 36.6247476,
+  "lon": -78.5564425,
+  "kind": "house",
   "sold": false,
   "owner_financing": false,
   "from_comments": false,
   "posted": 1797043124,
   "forum": "VA Real Estate - Virginia Homes and Land For Sale",
   "url": "https://facebook.com/groups/virginiahomesforsale/permalink/1859531255085201/",
-  "headline": "369,000 \u2022 4 Beds 3 Baths - House",
-  "features": [],
+  "headline": "in Clarksville \u2014 with creek frontage, with a spring, fenced",
+  "features": [
+   "with creek frontage",
+   "with a spring",
+   "fenced"
+  ],
+  "state": "VA",
   "images": [],
-  "state": "VA"
+  "image": "img/1859531255085201/map.jpg",
+  "map": true
  },
  {
   "id": "2981113815557778",
@@ -1432,6 +1712,40 @@
   "images": [],
   "state": "VA",
   "image": "img/1859477865090540/map.jpg",
+  "map": true
+ },
+ {
+  "id": "2981074155561744",
+  "title": "1 ACRE IN SOUTH HILL, VA | $25,000",
+  "price": 25000,
+  "acres": 1.0,
+  "price_per_acre": 25000,
+  "location": "Mecklenburg County, VA",
+  "approx": true,
+  "lat": 36.6798483,
+  "lon": -78.314746,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797037587,
+  "forum": "Rural Land For Sale In Virginia",
+  "url": "https://facebook.com/groups/centralvirginialand/permalink/2981074155561744/",
+  "also_posted_in": [
+   {
+    "forum": "Virginia/Carolina Land, Farms, & Country Homes For Sale",
+    "posted": 1797037677,
+    "url": "https://facebook.com/groups/864382053229948/permalink/1131425386525612/"
+   }
+  ],
+  "headline": "1 acres in Mecklenburg County \u2014 with septic in place, with road frontage",
+  "features": [
+   "with septic in place",
+   "with road frontage"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/2981074155561744/map.jpg",
   "map": true
  },
  {
@@ -1970,6 +2284,41 @@
   "image": "img/1454812443032892/1.jpg"
  },
  {
+  "id": "1875957510519386",
+  "title": "Dear Santa, we found everything on the list at Lovey\u2019s Farm.",
+  "price": 3500000,
+  "acres": 92.5,
+  "price_per_acre": 37838,
+  "location": "Walnut Cove, NC",
+  "approx": true,
+  "lat": 36.295415,
+  "lon": -80.1417121,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797011395,
+  "forum": "North Carolina For Sale & Rent, Land, Farms, Homes",
+  "url": "https://facebook.com/groups/1445087320273076/permalink/1875957510519386/",
+  "also_posted_in": [
+   {
+    "forum": "North Carolina Land and Farms For Sale",
+    "posted": 1797011431,
+    "url": "https://facebook.com/groups/321448383751445/permalink/1191689193394022/"
+   }
+  ],
+  "headline": "92.5 acres in Walnut Cove \u2014 with a well in place, with a barn, with a spring",
+  "features": [
+   "with a well in place",
+   "with a barn",
+   "with a spring"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1875957510519386/map.jpg",
+  "map": true
+ },
+ {
   "id": "1070279819428823",
   "title": "Shelby Land",
   "price": null,
@@ -2023,6 +2372,34 @@
   "map": true
  },
  {
+  "id": "1070266226096849",
+  "title": "WHAT'S ON YOUR LAND CHECKLIST?",
+  "price": 110000,
+  "acres": 10.2,
+  "price_per_acre": 10784,
+  "location": "Rocky Mount, NC (Nash County)",
+  "approx": true,
+  "lat": 35.9423833,
+  "lon": -77.7956949,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797009402,
+  "forum": "NC Off-Market Land Deals",
+  "url": "https://facebook.com/groups/803743792749095/permalink/1070266226096849/",
+  "headline": "10.2 acres in Rocky Mount \u2014 with septic in place, partly cleared, wooded",
+  "features": [
+   "with septic in place",
+   "partly cleared",
+   "wooded"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1070266226096849/map.jpg",
+  "map": true
+ },
+ {
   "id": "1191658223397119",
   "title": "\ud83d\udea8 PRICE REDUCED | MOTIVATED SELLERS! \ud83d\udea8",
   "price": null,
@@ -2044,6 +2421,57 @@
   "state": "NC",
   "images": [],
   "image": "img/1191658223397119/map.jpg",
+  "map": true
+ },
+ {
+  "id": "2980656892270137",
+  "title": "Investors and First Time Homebuyers! 701 Lincoln Rd. Galax, VA 24333 Offered at $235,000",
+  "price": 235000,
+  "acres": 19.0,
+  "price_per_acre": 12368,
+  "location": "Galax, VA",
+  "approx": true,
+  "lat": 36.6612387,
+  "lon": -80.9239671,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797007560,
+  "forum": "Rural Land For Sale In Virginia",
+  "url": "https://facebook.com/groups/centralvirginialand/permalink/2980656892270137/",
+  "headline": "19 acres in Galax \u2014 on the river, with road frontage",
+  "features": [
+   "on the river",
+   "with road frontage"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/2980656892270137/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1131016716566479",
+  "title": "\ud83d\udea8 PRICE IMPROVEMENT | $230,000",
+  "price": 230000,
+  "acres": 5.38,
+  "price_per_acre": 42751,
+  "location": "Traphill, NC",
+  "approx": true,
+  "lat": 36.3464519,
+  "lon": -81.0326381,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797004391,
+  "forum": "Virginia/Carolina Land, Farms, & Country Homes For Sale",
+  "url": "https://facebook.com/groups/864382053229948/permalink/1131016716566479/",
+  "headline": "5.38 acres in Traphill",
+  "features": [],
+  "state": "NC",
+  "images": [],
+  "image": "img/1131016716566479/map.jpg",
   "map": true
  },
  {
@@ -2455,10 +2883,10 @@
   "price": 449900,
   "acres": null,
   "price_per_acre": null,
-  "location": "Location not stated, NC",
+  "location": "Wilmington, NC",
   "approx": true,
-  "lat": null,
-  "lon": null,
+  "lat": 34.2352853,
+  "lon": -77.9487284,
   "kind": "house",
   "sold": false,
   "owner_financing": false,
@@ -2466,12 +2894,14 @@
   "posted": 1796936880,
   "forum": "North Carolina For Sale & Rent, Land, Farms, Homes",
   "url": "https://facebook.com/groups/1445087320273076/permalink/1875024760612661/",
-  "headline": "in Location not stated \u2014 wooded",
+  "headline": "in Wilmington \u2014 wooded",
   "features": [
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1875024760612661/map.jpg",
+  "map": true
  },
  {
   "id": "1190745110155097",
@@ -2783,10 +3213,16 @@
   "posted": 1796913206,
   "forum": "Rural Land For Sale In Virginia",
   "url": "https://facebook.com/groups/centralvirginialand/permalink/2979229582412868/",
-  "headline": "65 acres with Mountain View\u2019s of Buffalo and 360* horizon State road frontage creek barn springs and perc test",
-  "features": [],
-  "images": [],
-  "state": "VA"
+  "headline": "65 acres in Location not stated \u2014 with creek frontage, with mountain views, with a barn",
+  "features": [
+   "with creek frontage",
+   "with mountain views",
+   "with a barn",
+   "wooded",
+   "with road frontage"
+  ],
+  "state": "VA",
+  "images": []
  },
  {
   "id": "2979215922414234",
@@ -3010,10 +3446,10 @@
   "price": 100000,
   "acres": 14.8,
   "price_per_acre": 6757,
-  "location": "Location not stated, VA",
+  "location": "Halifax, VA",
   "approx": true,
-  "lat": null,
-  "lon": null,
+  "lat": 36.747244,
+  "lon": -78.9425634,
   "kind": "land",
   "sold": false,
   "owner_financing": false,
@@ -3021,13 +3457,41 @@
   "posted": 1796858512,
   "forum": "Rural Land For Sale In Virginia",
   "url": "https://facebook.com/groups/centralvirginialand/permalink/2978479412487885/",
-  "headline": "14.8 ACRES OF RURAL LAND \u2014 BOTH PARCELS FOR $100K CASH!",
-  "features": [],
+  "headline": "14.8 acres in Halifax \u2014 with road frontage",
+  "features": [
+   "with road frontage"
+  ],
+  "state": "VA",
   "images": [
    "img/2978479412487885/1.jpg"
   ],
-  "image": "img/2978479412487885/1.jpg",
-  "state": "VA"
+  "image": "img/2978479412487885/1.jpg"
+ },
+ {
+  "id": "1874004274048043",
+  "title": "EVALUATING LAND IN MARSHALL ACRES?",
+  "price": 85000,
+  "acres": 2.26,
+  "price_per_acre": 37611,
+  "location": "Jacksonville, NC (Onslow County)",
+  "approx": true,
+  "lat": 34.7509962,
+  "lon": -77.4309829,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796858488,
+  "forum": "North Carolina For Sale & Rent, Land, Farms, Homes",
+  "url": "https://facebook.com/groups/1445087320273076/permalink/1874004274048043/",
+  "headline": "2.26 acres in Jacksonville \u2014 with septic in place",
+  "features": [
+   "with septic in place"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1874004274048043/map.jpg",
+  "map": true
  },
  {
   "id": "2978448192491007",
@@ -3035,19 +3499,23 @@
   "price": 44000,
   "acres": 2.17,
   "price_per_acre": 20276,
-  "location": "Location not stated, VA",
-  "approx": true,
-  "lat": null,
-  "lon": null,
+  "location": "3 Crabbetown Road Heathsville Va. 22473",
+  "approx": false,
+  "lat": 37.9025121,
+  "lon": -76.4496772,
   "kind": "land",
   "sold": false,
   "owner_financing": false,
-  "from_comments": true,
+  "from_comments": false,
   "posted": 1796855856,
   "forum": "Rural Land For Sale In Virginia",
   "url": "https://facebook.com/groups/centralvirginialand/permalink/2978448192491007/",
-  "headline": "Gorgeous lot ready to be built on! $44,000 \ud83e\udd80\u2693\ufe0f\ud83c\udf08Located in the HIGHLY SOUGHT AFTER area of The Northern Neck of",
-  "features": [],
+  "headline": "2.17 acres in 3 Crabbetown Road Heathsville Va. 22473 \u2014 with a well in place, with septic in place",
+  "features": [
+   "with a well in place",
+   "with septic in place"
+  ],
+  "state": "VA",
   "images": [
    "img/2978448192491007/1.jpg",
    "img/2978448192491007/2.jpg",
@@ -3057,8 +3525,7 @@
    "img/2978448192491007/6.jpg",
    "img/2978448192491007/7.jpg"
   ],
-  "image": "img/2978448192491007/1.jpg",
-  "state": "VA"
+  "image": "img/2978448192491007/1.jpg"
  },
  {
   "id": "2978442862491540",
@@ -3565,6 +4032,32 @@
   "state": "VA"
  },
  {
+  "id": "1189395786956696",
+  "title": "MARSHALL ACRES / 3.37 ACRES",
+  "price": 129900,
+  "acres": 3.37,
+  "price_per_acre": 38546,
+  "location": "Jacksonville, NC (Onslow County)",
+  "approx": true,
+  "lat": 34.7509962,
+  "lon": -77.4309829,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796829293,
+  "forum": "North Carolina Land and Farms For Sale",
+  "url": "https://facebook.com/groups/321448383751445/permalink/1189395786956696/",
+  "headline": "3.37 acres in Jacksonville \u2014 partly cleared",
+  "features": [
+   "partly cleared"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1189395786956696/map.jpg",
+  "map": true
+ },
+ {
   "id": "1452631246584345",
   "title": "FOR SALE BY OWNER: Home or Church on 5.61 Acres, Goodview VA (Bedford County), $449,900",
   "price": 449900,
@@ -3843,6 +4336,32 @@
   "map": true
  },
  {
+  "id": "1188641763698765",
+  "title": "MARSHALL ACRES / 2.26 ACRES",
+  "price": 85000,
+  "acres": 2.26,
+  "price_per_acre": 37611,
+  "location": "Jacksonville, NC (Onslow County)",
+  "approx": true,
+  "lat": 34.7509962,
+  "lon": -77.4309829,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796771464,
+  "forum": "North Carolina Land and Farms For Sale",
+  "url": "https://facebook.com/groups/321448383751445/permalink/1188641763698765/",
+  "headline": "2.26 acres in Jacksonville \u2014 partly cleared",
+  "features": [
+   "partly cleared"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1188641763698765/map.jpg",
+  "map": true
+ },
+ {
   "id": "988165814061538",
   "title": "2 Southeastern NC properties for sale",
   "price": null,
@@ -3869,6 +4388,30 @@
   "state": "NC",
   "images": [],
   "image": "img/988165814061538/map.jpg",
+  "map": true
+ },
+ {
+  "id": "988134287398024",
+  "title": "I have 10.50 Acres FOR SALE AGRICULTURAL/RESIDENTAL HOMESTEAD  LAND,  UNRESTRICTED (So come enjoy Hunting, 4 W",
+  "price": 579900,
+  "acres": 10.5,
+  "price_per_acre": 55229,
+  "location": "Cabin, NC",
+  "approx": true,
+  "lat": 34.9643316,
+  "lon": -77.8024788,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796768165,
+  "forum": "North Carolina For Sale By Owner, Land, Farms, Homes",
+  "url": "https://facebook.com/groups/506215258923265/permalink/988134287398024/",
+  "headline": "I have 10.50 Acres FOR SALE AGRICULTURAL/RESIDENTAL HOMESTEAD  LAND,  UNRESTRICTED (So come enjoy Hunting, 4 W",
+  "features": [],
+  "state": "NC",
+  "images": [],
+  "image": "img/988134287398024/map.jpg",
   "map": true
  },
  {
@@ -3900,6 +4443,32 @@
   "state": "NC",
   "images": [],
   "image": "img/1188567133706228/map.jpg",
+  "map": true
+ },
+ {
+  "id": "2236697313552671",
+  "title": "\u2728 NEW LAND LISTING IN BEDFORD COUNTY \u2728",
+  "price": 67500,
+  "acres": 6.08,
+  "price_per_acre": 11102,
+  "location": "VA 24121",
+  "approx": true,
+  "lat": 37.1675414,
+  "lon": -79.6396282,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796761975,
+  "forum": "Virginia Farms and Land - For Sale, Rent, Owner Finance Etc.",
+  "url": "https://facebook.com/groups/486356365253450/permalink/2236697313552671/",
+  "headline": "6.08 acres in VA 24121 \u2014 with creek frontage",
+  "features": [
+   "with creek frontage"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/2236697313552671/map.jpg",
   "map": true
  },
  {
@@ -4141,6 +4710,82 @@
   "map": true
  },
  {
+  "id": "1188306353732306",
+  "title": "46.99 +/- UNRESTRICTED ACRES IN BURNSVILLE, NC",
+  "price": 524900,
+  "acres": null,
+  "price_per_acre": null,
+  "location": "Yancey County, NC",
+  "approx": true,
+  "lat": 35.8875402,
+  "lon": -82.3035673,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796745227,
+  "forum": "North Carolina Land and Farms For Sale",
+  "url": "https://facebook.com/groups/321448383751445/permalink/1188306353732306/",
+  "headline": "in Yancey County \u2014 with mountain views, partly cleared, with road frontage",
+  "features": [
+   "with mountain views",
+   "partly cleared",
+   "with road frontage"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/1188306353732306/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1188272643735677",
+  "title": "BRING YOUR BUILDER AND YOUR IDEAS. \ud83c\udfd7\ufe0f",
+  "price": 110000,
+  "acres": 10.2,
+  "price_per_acre": 10784,
+  "location": "Rocky Mount, NC (Nash County)",
+  "approx": true,
+  "lat": 35.9423833,
+  "lon": -77.7956949,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796743031,
+  "forum": "North Carolina Land and Farms For Sale",
+  "url": "https://facebook.com/groups/321448383751445/permalink/1188272643735677/",
+  "headline": "BRING YOUR BUILDER AND YOUR IDEAS. \ud83c\udfd7\ufe0f",
+  "features": [],
+  "state": "NC",
+  "images": [],
+  "image": "img/1188272643735677/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1188168337079441",
+  "title": "Turnkey 4-House (40x500) Broiler Farm in Cleveland County, NC \u2013 Back on Market!",
+  "price": 300000,
+  "acres": null,
+  "price_per_acre": null,
+  "location": "Cleveland County, NC",
+  "approx": true,
+  "lat": 35.330702,
+  "lon": -81.5507523,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796736586,
+  "forum": "North Carolina Land and Farms For Sale",
+  "url": "https://facebook.com/groups/321448383751445/permalink/1188168337079441/",
+  "headline": "Turnkey 4-House (40x500) Broiler Farm in Cleveland County, NC \u2013 Back on Market!",
+  "features": [],
+  "state": "NC",
+  "images": [],
+  "image": "img/1188168337079441/map.jpg",
+  "map": true
+ },
+ {
   "id": "1187928567103418",
   "title": "Looking for about 5 acres in nc. Not to build. Just camp and hunt",
   "price": null,
@@ -4215,15 +4860,43 @@
   "map": true
  },
  {
+  "id": "1187556710473937",
+  "title": "\ud83c\udf3f 26.94 ACRES FOR SALE IN ROCKY MOUNT, NC",
+  "price": 329900,
+  "acres": 26.94,
+  "price_per_acre": 12246,
+  "location": "NC 27803",
+  "approx": true,
+  "lat": 35.9177767,
+  "lon": -77.8442001,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796688726,
+  "forum": "North Carolina Land and Farms For Sale",
+  "url": "https://facebook.com/groups/321448383751445/permalink/1187556710473937/",
+  "headline": "26.94 acres in NC 27803 \u2014 with a pond, with septic in place, partly cleared",
+  "features": [
+   "with a pond",
+   "with septic in place",
+   "partly cleared"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/1187556710473937/map.jpg",
+  "map": true
+ },
+ {
   "id": "987061960838590",
   "title": "Land inventory available in North Carolina areas",
   "price": null,
   "acres": 8.0,
   "price_per_acre": null,
-  "location": "North Carolina, NC",
+  "location": "Lincolnton, NC",
   "approx": true,
-  "lat": 35.9050354,
-  "lon": -79.0477533,
+  "lat": 35.473745,
+  "lon": -81.2545251,
   "kind": "land",
   "sold": false,
   "owner_financing": false,
@@ -4236,6 +4909,34 @@
   "state": "NC",
   "images": [],
   "image": "img/987061960838590/map.jpg",
+  "map": true
+ },
+ {
+  "id": "2235551540333915",
+  "title": "1078 McGhee Rd, Woodlawn, VA 24381",
+  "price": 135000,
+  "acres": 26.0,
+  "price_per_acre": 5192,
+  "location": "Woodlawn, VA (Because Carroll County)",
+  "approx": true,
+  "lat": 38.7309415,
+  "lon": -77.1127241,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796674685,
+  "forum": "Virginia Farms and Land - For Sale, Rent, Owner Finance Etc.",
+  "url": "https://facebook.com/groups/486356365253450/permalink/2235551540333915/",
+  "headline": "26 acres in Woodlawn \u2014 with creek frontage, with a well in place, with septic in place",
+  "features": [
+   "with creek frontage",
+   "with a well in place",
+   "with septic in place"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/2235551540333915/map.jpg",
   "map": true
  },
  {
@@ -4272,10 +4973,10 @@
   "price": null,
   "acres": 10.0,
   "price_per_acre": null,
-  "location": "Location not stated, VA",
+  "location": "LEESBURG, VA",
   "approx": true,
-  "lat": null,
-  "lon": null,
+  "lat": 39.1154506,
+  "lon": -77.5645607,
   "kind": "land",
   "sold": false,
   "owner_financing": false,
@@ -4283,13 +4984,15 @@
   "posted": 1796665260,
   "forum": "Virginia/Carolina Land, Farms, & Country Homes For Sale",
   "url": "https://facebook.com/groups/864382053229948/permalink/1126760243658793/",
-  "headline": "10 acres in Location not stated \u2014 with a barn, fenced",
+  "headline": "10 acres in LEESBURG \u2014 with a barn, fenced",
   "features": [
    "with a barn",
    "fenced"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1126760243658793/map.jpg",
+  "map": true
  },
  {
   "id": "986904790854307",
@@ -4369,6 +5072,32 @@
   "state": "NC",
   "images": [],
   "image": "img/986818167529636/map.jpg",
+  "map": true
+ },
+ {
+  "id": "986790877532365",
+  "title": "Two adjacent wooded lots in Pineland Estates, Carthage. 2.41 acres together. Buy one lot for $40,000 or both f",
+  "price": 40000,
+  "acres": 2.41,
+  "price_per_acre": 16598,
+  "location": "Moore County, NC",
+  "approx": true,
+  "lat": 35.3054614,
+  "lon": -79.4761236,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796656825,
+  "forum": "North Carolina For Sale By Owner, Land, Farms, Homes",
+  "url": "https://facebook.com/groups/506215258923265/permalink/986790877532365/",
+  "headline": "2.41 acres in Moore County \u2014 wooded",
+  "features": [
+   "wooded"
+  ],
+  "state": "NC",
+  "images": [],
+  "image": "img/986790877532365/map.jpg",
   "map": true
  },
  {
@@ -4509,6 +5238,30 @@
   "map": true
  },
  {
+  "id": "986084457603007",
+  "title": "Looking for R/A zoned land in NC",
+  "price": 579900,
+  "acres": 10.5,
+  "price_per_acre": 55229,
+  "location": "NC\nHey, NC",
+  "approx": true,
+  "lat": 35.2906501,
+  "lon": -80.8333801,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": true,
+  "posted": 1796598584,
+  "forum": "North Carolina For Sale By Owner, Land, Farms, Homes",
+  "url": "https://facebook.com/groups/506215258923265/permalink/986084457603007/",
+  "headline": "Looking for R/A zoned land in NC",
+  "features": [],
+  "state": "NC",
+  "images": [],
+  "image": "img/986084457603007/map.jpg",
+  "map": true
+ },
+ {
   "id": "cmt-986084457603007-15955",
   "title": "Price is $ 579,900",
   "price": 579900,
@@ -4579,6 +5332,30 @@
   "state": "NC",
   "images": [],
   "image": "img/985772464300873/map.jpg",
+  "map": true
+ },
+ {
+  "id": "985681550976631",
+  "title": "45 Minutes from the Outer Banks @ 2930 Riverneck Rd. - Columbia, NC **  Has all utilities, no restrictions and",
+  "price": 170000,
+  "acres": null,
+  "price_per_acre": null,
+  "location": "Columbia, NC",
+  "approx": true,
+  "lat": 35.9176633,
+  "lon": -76.2521521,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796566844,
+  "forum": "North Carolina For Sale By Owner, Land, Farms, Homes",
+  "url": "https://facebook.com/groups/506215258923265/permalink/985681550976631/",
+  "headline": "45 Minutes from the Outer Banks @ 2930 Riverneck Rd. - Columbia, NC **  Has all utilities, no restrictions and",
+  "features": [],
+  "state": "NC",
+  "images": [],
+  "image": "img/985681550976631/map.jpg",
   "map": true
  },
  {
@@ -4681,6 +5458,86 @@
   "state": "VA",
   "images": [],
   "image": "img/1511747347481222/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1759705012169640",
+  "title": "Open House Sunday, December 6, 1:00 to 3:00 PM. Now offered at $349,500.",
+  "price": 349500,
+  "acres": 5.1,
+  "price_per_acre": 68529,
+  "location": "Dillwyn, VA",
+  "approx": true,
+  "lat": 37.5425324,
+  "lon": -78.4573605,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796485640,
+  "forum": "Horse properties for sale in Virginia",
+  "url": "https://facebook.com/groups/1498733478266796/permalink/1759705012169640/",
+  "also_posted_in": [
+   {
+    "forum": "Horse properties for sale in Virginia",
+    "posted": 1796429156,
+    "url": "https://facebook.com/groups/1498733478266796/permalink/1758959695577505/"
+   },
+   {
+    "forum": "Horse properties for sale in Virginia",
+    "posted": 1796402940,
+    "url": "https://facebook.com/groups/1498733478266796/permalink/1758654232274718/"
+   },
+   {
+    "forum": "Horse properties for sale in Virginia",
+    "posted": 1796313697,
+    "url": "https://facebook.com/groups/1498733478266796/permalink/1757505982389543/"
+   },
+   {
+    "forum": "Virginia/Carolina Land, Farms, & Country Homes For Sale",
+    "posted": 1796485853,
+    "url": "https://facebook.com/groups/864382053229948/permalink/1124394617228689/"
+   }
+  ],
+  "headline": "5.1 acres in Dillwyn \u2014 partly cleared, fenced",
+  "features": [
+   "partly cleared",
+   "fenced"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/1759705012169640/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1123728070628677",
+  "title": "8.22-acre Salisbury homestead open house Dec 5",
+  "price": 815000,
+  "acres": 8.22,
+  "price_per_acre": 99148,
+  "location": "Salisbury, NC",
+  "approx": true,
+  "lat": 35.6709727,
+  "lon": -80.4742261,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796440664,
+  "forum": "Virginia/Carolina Land, Farms, & Country Homes For Sale",
+  "url": "https://facebook.com/groups/864382053229948/permalink/1123728070628677/",
+  "also_posted_in": [
+   {
+    "forum": "Virginia/Carolina Land, Farms, & Country Homes For Sale",
+    "posted": 1796440419,
+    "url": "https://facebook.com/groups/864382053229948/permalink/1123725483962269/"
+   }
+  ],
+  "headline": "Home on 8.22 acres in Salisbury",
+  "features": [],
+  "state": "NC",
+  "images": [],
+  "image": "img/1123728070628677/map.jpg",
   "map": true
  },
  {
@@ -4997,6 +5854,39 @@
   "map": true
  },
  {
+  "id": "1744386673701474",
+  "title": "OPEN HOUSE | PRICE IMPROVEMENT!",
+  "price": 359900,
+  "acres": 5.0,
+  "price_per_acre": 71980,
+  "location": "Dillwyn, VA",
+  "approx": true,
+  "lat": 37.5425324,
+  "lon": -78.4573605,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1795271407,
+  "forum": "Horse properties for sale in Virginia",
+  "url": "https://facebook.com/groups/1498733478266796/permalink/1744386673701474/",
+  "also_posted_in": [
+   {
+    "forum": "Horse properties for sale in Virginia",
+    "posted": 1795120297,
+    "url": "https://facebook.com/groups/1498733478266796/permalink/1742556997217775/"
+   }
+  ],
+  "headline": "5 acres in Dillwyn \u2014 partly cleared",
+  "features": [
+   "partly cleared"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/1744386673701474/map.jpg",
+  "map": true
+ },
+ {
   "id": "1166828729213402",
   "title": "17 acres in prime location in Hoke County! Extensive dual road frontage, mostly cleared land with existing wel",
   "price": null,
@@ -5024,6 +5914,36 @@
   "state": "NC",
   "images": [],
   "image": "img/1166828729213402/map.jpg",
+  "map": true
+ },
+ {
+  "id": "2214070912481978",
+  "title": "STUNNING 10-ACRE FARMLAND WITH POND, PASTURE, VIEWS, WOODS",
+  "price": 109900,
+  "acres": 10.0,
+  "price_per_acre": 10990,
+  "location": "VA 24137",
+  "approx": true,
+  "lat": 36.9707131,
+  "lon": -79.6300581,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": true,
+  "from_comments": false,
+  "posted": 1794949485,
+  "forum": "Virginia Farms and Land - For Sale, Rent, Owner Finance Etc.",
+  "url": "https://facebook.com/groups/486356365253450/permalink/2214070912481978/",
+  "headline": "10 acres in VA 24137 \u2014 with a pond, with creek frontage, on the river",
+  "features": [
+   "with a pond",
+   "with creek frontage",
+   "on the river",
+   "wooded",
+   "owner financing offered"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/2214070912481978/map.jpg",
   "map": true
  },
  {
@@ -5128,6 +6048,32 @@
   "map": true
  },
  {
+  "id": "1737550831051725",
+  "title": "PRICE IMPROVEMENT! NOW $353,900! \ud83d\udc34",
+  "price": 353900,
+  "acres": 5.0,
+  "price_per_acre": 70780,
+  "location": "Dillwyn, VA",
+  "approx": true,
+  "lat": 37.5425324,
+  "lon": -78.4573605,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1794685066,
+  "forum": "Horse properties for sale in Virginia",
+  "url": "https://facebook.com/groups/1498733478266796/permalink/1737550831051725/",
+  "headline": "5 acres in Dillwyn \u2014 fenced",
+  "features": [
+   "fenced"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/1737550831051725/map.jpg",
+  "map": true
+ },
+ {
   "id": "1737399094400232",
   "title": "Open house today 11/14 and tomorrow 11/15 1 to 3 PM, 18780 Lincoln Rd Purcellville Virginia come visit you mig",
   "price": null,
@@ -5146,8 +6092,59 @@
   "url": "https://facebook.com/groups/1498733478266796/permalink/1737399094400232/",
   "headline": "Home on 11 acres in Location not stated",
   "features": [],
+  "state": "VA",
+  "images": []
+ },
+ {
+  "id": "2210629676159435",
+  "title": "JUST LISTED | 3883 Laurel Branch Road | Kenbridge, VA",
+  "price": null,
+  "acres": 12.24,
+  "price_per_acre": null,
+  "location": "Kenbridge, VA (Lunenburg County)",
+  "approx": true,
+  "lat": 36.9621887,
+  "lon": -78.125259,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1794672735,
+  "forum": "Virginia Farms and Land - For Sale, Rent, Owner Finance Etc.",
+  "url": "https://facebook.com/groups/486356365253450/permalink/2210629676159435/",
+  "headline": "12.24 acres in Kenbridge \u2014 with a pond, wooded",
+  "features": [
+   "with a pond",
+   "wooded"
+  ],
+  "state": "VA",
   "images": [],
-  "state": "VA"
+  "image": "img/2210629676159435/map.jpg",
+  "map": true
+ },
+ {
+  "id": "2197846707437732",
+  "title": "6-Bedroom Keysville Home on 10+ Acres!",
+  "price": 325000,
+  "acres": 10.217,
+  "price_per_acre": 31810,
+  "location": "Keysville, VA",
+  "approx": true,
+  "lat": 37.0404287,
+  "lon": -78.4833277,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1793636254,
+  "forum": "Virginia Farms and Land - For Sale, Rent, Owner Finance Etc.",
+  "url": "https://facebook.com/groups/486356365253450/permalink/2197846707437732/",
+  "headline": "Home on 10.217 acres in Keysville",
+  "features": [],
+  "state": "VA",
+  "images": [],
+  "image": "img/2197846707437732/map.jpg",
+  "map": true
  },
  {
   "id": "2694345704302193",
@@ -5193,6 +6190,32 @@
   "state": "VA",
   "images": [],
   "image": "img/2691336951269735/map.jpg",
+  "map": true
+ },
+ {
+  "id": "2191702358052167",
+  "title": "LAST ONE!** Two 13-acre tracts just went under contract and this is the last one available. It's 13.65 acres o",
+  "price": null,
+  "acres": 13.0,
+  "price_per_acre": null,
+  "location": "Ferrum, VA",
+  "approx": true,
+  "lat": 36.9284455,
+  "lon": -80.012028,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1793110652,
+  "forum": "Virginia Farms and Land - For Sale, Rent, Owner Finance Etc.",
+  "url": "https://facebook.com/groups/486356365253450/permalink/2191702358052167/",
+  "headline": "13 acres in Ferrum \u2014 wooded",
+  "features": [
+   "wooded"
+  ],
+  "state": "VA",
+  "images": [],
+  "image": "img/2191702358052167/map.jpg",
   "map": true
  },
  {
