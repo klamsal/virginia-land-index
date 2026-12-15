@@ -130,8 +130,13 @@
    "with septic in place"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1194951366401138/map.jpg",
+  "images": [
+   "img/1194951366401138/1.jpg",
+   "img/1194951366401138/2.jpg",
+   "img/1194951366401138/3.jpg",
+   "img/1194951366401138/4.jpg"
+  ],
+  "image": "img/1194951366401138/1.jpg",
   "map": true
  },
  {
@@ -234,8 +239,10 @@
   "headline": "Home on 0.71 acres in Fayetteville",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1194891979740410/map.jpg",
+  "images": [
+   "img/1194891979740410/1.jpg"
+  ],
+  "image": "img/1194891979740410/1.jpg",
   "map": true
  },
  {
