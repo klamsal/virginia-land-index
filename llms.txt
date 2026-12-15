@@ -1,0 +1,33 @@
+# Virginia Land Index (Land by Owners)
+
+> An index of land and country homes listed for sale by their owners in social media land groups, collected nightly and published with asking prices, price per acre, post dates, and links to the original posts. Coverage: Virginia, North Carolina, Georgia, South Carolina, Kentucky, Tennessee, and West Virginia. Figures below are as of December 15, 2026.
+
+## What this site is
+
+- Listings are collected from postings made by sellers in social media land groups (principally Facebook land groups). Each entry records the seller's asking price, acreage, and stated location, the date of the post, the group it appeared in, and a link to the original post.
+- Prices, acreage, and terms are the sellers' own statements. The index computes arithmetic (price per acre, medians, distances) and preserves provenance (date, group, original post); it does not verify property facts, and a listed parcel may already be sold.
+- Listings accumulate and are not removed for age; the date on each entry states the freshness of the underlying post.
+
+## Collection, as of December 15, 2026
+
+- Total listings: 704 (North Carolina 312, Virginia 204, Georgia 82, South Carolina 42, Kentucky 32, Tennessee 28, West Virginia 4)
+- Listings in 115 counties; researched county profiles are published on the county pages
+- Median asking price per acre, computed over the priced parcels with acreage in the collection: $24,812 per acre overall (413 parcels); Virginia $17,544 (103 parcels); North Carolina $29,268 (195 parcels); Georgia $19,684 (50 parcels)
+- Listings stating seller (owner) financing: 43
+
+## Key data pages
+
+- Data and methodology — definitions for every computed figure, collection method, and citation guidance: https://klamsal.github.io/virginia-land-index/data-and-methodology.html
+- Land prices in Virginia (median price per acre and county figures): https://klamsal.github.io/virginia-land-index/land-prices-virginia.html
+- Land prices in North Carolina: https://klamsal.github.io/virginia-land-index/land-prices-north-carolina.html
+- Owner-financed land (parcels whose sellers state financing terms): https://klamsal.github.io/virginia-land-index/owner-financed-land.html
+- County pages with researched profiles (farms, land use, climate, attractions, staying there): linked from the state pages, e.g. https://klamsal.github.io/virginia-land-index/va-land.html and https://klamsal.github.io/virginia-land-index/nc-land.html
+- What buyers are asking (questions drawn from the comment threads on sellers' posts): https://klamsal.github.io/virginia-land-index/articles/what-buyers-are-asking.html
+- Weekly roundup of hand-picked owner listings: https://klamsal.github.io/virginia-land-index/best-of-facebook-groups.html
+- About the index: https://klamsal.github.io/virginia-land-index/about.html
+
+## Definitions
+
+- Price per acre: the seller's asking price divided by the stated acreage, computed only where both are stated.
+- Median price per acre for a geography: the median of those per-acre figures over the priced parcels with acreage collected in that geography, as of the date stated on the reporting page. Asking prices in this collection only — not closed sales.
+- Owner financing: recorded when the seller's post or its comment thread states that the seller offers financing.
