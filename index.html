@@ -83,6 +83,8 @@
   <button data-state="MD">Maryland</button>
   <button data-state="TN">Tennessee</button>
   <button data-state="WV">West Virginia</button>
+  <button data-state="SC">South Carolina</button>
+  <button data-state="GA">Georgia</button>
 </nav>
 <nav class="chips" id="chips">
   <button data-chip="all" class="on">All listings</button>
@@ -180,7 +182,8 @@ function render() {
   const rows = current();
   $('count').textContent = rows.length + ' listings' + (anchor ? ' · distance from ' + anchor.label : '');
   if (!rows.length && stateTab !== 'VA') {
-    $('feed').innerHTML = '<div class="soonpanel"><h3>North Carolina is next</h3><p>The North Carolina groups are surveyed — including a 54,000-member for-sale-by-owner group — and the first scrape is queued. Listings will appear here, in this same feed, with the same dates, sources, and links to the original posts.</p></div>';
+    const NAMES = {NC:'North Carolina', MD:'Maryland', TN:'Tennessee', WV:'West Virginia', SC:'South Carolina', GA:'Georgia'};
+    $('feed').innerHTML = '<div class="soonpanel"><h3>' + (NAMES[stateTab] || stateTab) + ' is next</h3><p>The ' + (NAMES[stateTab] || stateTab) + ' groups are surveyed and in the nightly sweep — listings will appear here, in this same feed, with the same dates, sources, and links to the original posts, as soon as the first posts clear the filters.</p></div>';
     if (map) { Object.values(markers).forEach(m => map.removeLayer(m)); markers = {}; }
     return;
   }
