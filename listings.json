@@ -19,8 +19,10 @@
   "headline": "Looking for Land to Build Your Dream Home? This Could Be the Opportunity You've Been Waiting For!",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1862418308129829/map.jpg",
+  "images": [
+   "img/1862418308129829/1.jpg"
+  ],
+  "image": "img/1862418308129829/1.jpg",
   "map": true
  },
  {
@@ -517,8 +519,10 @@
    "with septic in place"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1073370212453117/map.jpg",
+  "images": [
+   "img/1073370212453117/1.jpg"
+  ],
+  "image": "img/1073370212453117/1.jpg",
   "map": true
  },
  {
@@ -6007,6 +6011,7 @@
    "img/1740464874093654/29.jpg",
    "img/1740464874093654/3.jpg",
    "img/1740464874093654/30.jpg",
+   "img/1740464874093654/31.jpg",
    "img/1740464874093654/4.jpg",
    "img/1740464874093654/5.jpg",
    "img/1740464874093654/6.jpg",
