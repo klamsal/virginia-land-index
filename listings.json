@@ -627,8 +627,10 @@
    "perc tested"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1073687359088069/map.jpg",
+  "images": [
+   "img/1073687359088069/1.jpg"
+  ],
+  "image": "img/1073687359088069/1.jpg",
   "map": true
  },
  {
@@ -652,8 +654,13 @@
   "headline": "We own this vacant 21.05-acre tract in Yadkin County.",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1879374763510994/map.jpg",
+  "images": [
+   "img/1879374763510994/1.jpg",
+   "img/1879374763510994/2.jpg",
+   "img/1879374763510994/3.jpg",
+   "img/1879374763510994/4.jpg"
+  ],
+  "image": "img/1879374763510994/1.jpg",
   "map": true
  },
  {
@@ -680,8 +687,13 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1195047786391496/map.jpg",
+  "images": [
+   "img/1195047786391496/1.jpg",
+   "img/1195047786391496/2.jpg",
+   "img/1195047786391496/3.jpg",
+   "img/1195047786391496/4.jpg"
+  ],
+  "image": "img/1195047786391496/1.jpg",
   "map": true
  },
  {
@@ -707,8 +719,10 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1195038843059057/map.jpg",
+  "images": [
+   "img/1195038843059057/1.jpg"
+  ],
+  "image": "img/1195038843059057/1.jpg",
   "map": true
  },
  {
@@ -739,8 +753,10 @@
   "headline": "Home on 0.374 acres in Shelby",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1862460174792309/map.jpg",
+  "images": [
+   "img/1862460174792309/1.jpg"
+  ],
+  "image": "img/1862460174792309/1.jpg",
   "map": true
  },
  {
@@ -2789,8 +2805,19 @@
   "headline": "3-bed home on 2.6 acres in Jacksonville \u2014 bonus room, LVP floors throughout, fireplace in the primary bath \u2014 w",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1876764323772038/map.jpg",
+  "images": [
+   "img/1876764323772038/1.jpg",
+   "img/1876764323772038/10.jpg",
+   "img/1876764323772038/2.jpg",
+   "img/1876764323772038/3.jpg",
+   "img/1876764323772038/4.jpg",
+   "img/1876764323772038/5.jpg",
+   "img/1876764323772038/6.jpg",
+   "img/1876764323772038/7.jpg",
+   "img/1876764323772038/8.jpg",
+   "img/1876764323772038/9.jpg"
+  ],
+  "image": "img/1876764323772038/1.jpg",
   "map": true
  },
  {
@@ -2839,8 +2866,10 @@
   "headline": "14 acres in Swansea",
   "features": [],
   "state": "SC",
-  "images": [],
-  "image": "img/1070843429372462/map.jpg",
+  "images": [
+   "img/1070843429372462/1.jpg"
+  ],
+  "image": "img/1070843429372462/1.jpg",
   "map": true
  },
  {
