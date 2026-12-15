@@ -6413,8 +6413,13 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1191847826711492/map.jpg",
+  "images": [
+   "img/1191847826711492/1.jpg",
+   "img/1191847826711492/2.jpg",
+   "img/1191847826711492/3.jpg",
+   "img/1191847826711492/4.jpg"
+  ],
+  "image": "img/1191847826711492/1.jpg",
   "map": true
  },
  {
@@ -6530,8 +6535,10 @@
    "perc tested"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1191830283379913/map.jpg",
+  "images": [
+   "img/1191830283379913/1.jpg"
+  ],
+  "image": "img/1191830283379913/1.jpg",
   "map": true
  },
  {
