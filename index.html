@@ -22,6 +22,49 @@
     <p class="hero-lib"><a href="counties.html">437 counties — farms, climate, and where to stay →</a></p>
   </div>
 </section>
+<div class="toolbar">
+<nav class="states" id="states">
+  <button data-state="VA" class="on">Virginia</button>
+  <button data-state="NC">North Carolina</button>
+  <button data-state="MD">Maryland</button>
+  <button data-state="TN">Tennessee</button>
+  <button data-state="WV">West Virginia</button>
+  <button data-state="SC">South Carolina</button>
+  <button data-state="GA">Georgia</button>
+  <button data-state="KY">Kentucky</button>
+</nav>
+<nav class="chips" id="chips">
+  <button data-chip="all" class="on">All listings</button>
+  <button data-chip="week">Posted this week</button>
+  <button data-chip="fin">Owner financing</button>
+  <button data-chip="big">20+ acres</button>
+  <button data-chip="cheap">Under $10K / acre</button>
+  <button data-chip="house">Land with a house</button>
+</nav>
+<div class="bar">
+  <input type="text" id="anchor" placeholder="Distance from… a town, address, or workplace">
+  <button class="go" id="goAnchor">Set anchor</button>
+  <select id="maxDist">
+    <option value="">Any distance</option>
+    <option value="15">Within 15 mi</option>
+    <option value="30">Within 30 mi</option>
+    <option value="45">Within 45 mi</option>
+    <option value="60">Within 60 mi</option>
+    <option value="100">Within 100 mi</option>
+  </select>
+  <select id="sort">
+    <option value="new">Newest first</option>
+    <option value="dist">Nearest to anchor</option>
+    <option value="ppa">Lowest $/acre</option>
+    <option value="price">Lowest price</option>
+  </select>
+  <button class="view on" id="vFeed">Feed</button>
+  <button class="view" id="vMap">Map</button>
+</div>
+</div>
+<div class="count" id="count">Loading listings…</div>
+<main id="feed"></main>
+<div id="mapwrap"><div id="map"></div></div>
 <section class="county-strip-sec">
   <div class="county-strip-head"><h2>Counties</h2><a href="counties.html">All 437 counties →</a></div>
   <div class="hier" id="hier-counties" data-default="VA">
@@ -81,49 +124,7 @@
   select(codes.indexOf(h) >= 0 ? h : (codes.indexOf('VA') >= 0 ? 'VA' : codes[0]), false);
 })();
 </script>
-<div class="toolbar">
-<nav class="states" id="states">
-  <button data-state="VA" class="on">Virginia</button>
-  <button data-state="NC">North Carolina</button>
-  <button data-state="MD">Maryland</button>
-  <button data-state="TN">Tennessee</button>
-  <button data-state="WV">West Virginia</button>
-  <button data-state="SC">South Carolina</button>
-  <button data-state="GA">Georgia</button>
-  <button data-state="KY">Kentucky</button>
-</nav>
-<nav class="chips" id="chips">
-  <button data-chip="all" class="on">All listings</button>
-  <button data-chip="week">Posted this week</button>
-  <button data-chip="fin">Owner financing</button>
-  <button data-chip="big">20+ acres</button>
-  <button data-chip="cheap">Under $10K / acre</button>
-  <button data-chip="house">Land with a house</button>
-</nav>
-<div class="bar">
-  <input type="text" id="anchor" placeholder="Distance from… a town, address, or workplace">
-  <button class="go" id="goAnchor">Set anchor</button>
-  <select id="maxDist">
-    <option value="">Any distance</option>
-    <option value="15">Within 15 mi</option>
-    <option value="30">Within 30 mi</option>
-    <option value="45">Within 45 mi</option>
-    <option value="60">Within 60 mi</option>
-    <option value="100">Within 100 mi</option>
-  </select>
-  <select id="sort">
-    <option value="new">Newest first</option>
-    <option value="dist">Nearest to anchor</option>
-    <option value="ppa">Lowest $/acre</option>
-    <option value="price">Lowest price</option>
-  </select>
-  <button class="view on" id="vFeed">Feed</button>
-  <button class="view" id="vMap">Map</button>
-</div>
-</div>
-<div class="count" id="count">Loading listings…</div>
-<main id="feed"></main>
-<div id="mapwrap"><div id="map"></div></div>
+
 <footer class="sitefoot">
   <div class="foot-cols">
     <div><h4>Browse the land</h4>
@@ -271,6 +272,18 @@ $('goAnchor').onclick = async () => {
 };
 ['maxDist', 'sort'].forEach(id => $(id).onchange = render);
 fetch('listings.json', { cache: 'no-store' }).then(r => r.json()).then(d => { LISTINGS = d; render(); });
+</script>
+
+<script>
+// The county section follows the state picked in the listings tabs above
+// it: a tab click also selects that state in the county selector (when
+// the county selector has that state). One-way only — the county
+// selector never changes the listings feed.
+document.getElementById('states').addEventListener('click', function (e) {
+  var b = e.target.closest('button'); if (!b || !b.dataset.state) return;
+  var t = document.querySelector('#hier-counties .statesel button[data-cstate="' + b.dataset.state + '"]');
+  if (t && !t.classList.contains('on')) t.click();
+});
 </script>
 </body>
 </html>
