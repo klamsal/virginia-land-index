@@ -409,6 +409,30 @@ nav.chips button.on { background: var(--ink-home); color: #fff; border-color: va
 .hero-lib { margin: 14px 0 0; font-size: 14.5px; }
 .hero-lib a { color: #eaf3ea; font-weight: 600; }
 
+/* ---------- hierarchical state -> county browsing (homepage section +
+   counties hub): ONE shared component. The .statesel row picks a state;
+   the matching .cpanel shows that state's counties only. Panels are
+   hidden ONLY by the .off class, which the inline script adds — with
+   JavaScript disabled no panel is hidden and every state stays visible,
+   stacked, as the graceful fallback. ---------- */
+.statesel { display: flex; gap: 2px 16px; flex-wrap: wrap; padding: 8px 0 6px; }
+.statesel button {
+  border: none; background: none; font-family: var(--serif);
+  font-size: 19px; font-weight: 700; padding: 4px 4px 5px; cursor: pointer;
+  color: var(--mut); border-bottom: 3px solid transparent; text-align: left;
+}
+.statesel button .scounts {
+  display: block; font-family: var(--sans); font-size: 11px; font-weight: 600;
+  letter-spacing: .5px; text-transform: uppercase; color: var(--mut); padding-top: 1px;
+}
+.statesel button:hover { color: var(--ink); }
+.statesel button.on { color: var(--ink); border-bottom-color: var(--acc); }
+.statesel button.on .scounts { color: var(--acc); }
+.cpanel.off { display: none; }
+.cpanel-more { margin: 4px 0 0; font-family: var(--sans); font-size: 14px; font-weight: 600; }
+.cpanel-more a { text-decoration: none; }
+.cpanel-more a:hover { text-decoration: underline; }
+
 /* listing-page county profile teaser */
 .cteaser {
   display: flex; gap: 16px; align-items: center;
