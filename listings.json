@@ -6640,8 +6640,13 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1070367229420082/map.jpg",
+  "images": [
+   "img/1070367229420082/1.jpg",
+   "img/1070367229420082/2.jpg",
+   "img/1070367229420082/3.jpg",
+   "img/1070367229420082/4.jpg"
+  ],
+  "image": "img/1070367229420082/1.jpg",
   "map": true
  },
  {
