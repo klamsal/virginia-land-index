@@ -12,23 +12,32 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="home">
-<header class="masthead"><a class="brand" href="index.html">Virginia Land Index</a><nav><a href="index.html">Browse</a><a href="best-of-facebook-groups.html">Roundup</a><a href="articles.html">Articles</a><a href="about.html">About</a></nav></header>
+<header class="masthead"><a class="brand" href="index.html">Virginia Land Index</a><nav><a href="index.html">Browse</a><a href="counties.html">Counties</a><a href="best-of-facebook-groups.html">Roundup</a><a href="articles.html">Articles</a><a href="about.html">About</a></nav></header>
 <section class="hero">
   <div class="hero-in">
     <div class="hero-kick">The Virginia Land Index · Updated nightly</div>
     <h1>Land the listing sites don't carry.</h1>
     <p>Parcels posted by their owners in Facebook land groups across the Southeast — collected, mapped, and dated here, most of them before they ever reach Zillow. Every entry links to the original post.</p>
     <a class="hero-cta" href="best-of-facebook-groups.html">★ Best of Those Listed by Owners in Social Media — this week's picks</a>
+    <p class="hero-lib"><a href="counties.html">437 county profiles — farms, climate, and where to stay →</a></p>
   </div>
 </section>
-<!-- Stats band: the figures below are pre-filled at build time and
-     refreshed on every load from stats.json, which card.py recomputes
-     from listings.json on each nightly pass. -->
-<section class="statband home-stats">
-  <div><span class="n" id="stListings">704</span><span class="l">Listings in the index</span></div>
-  <div><span class="n" id="stStates">7</span><span class="l">States covered</span></div>
-  <div><span class="n" id="stCounties">115</span><span class="l">Counties covered</span></div>
-  <div><span class="n" id="stOwner">100%</span><span class="l">Listed by their owners</span></div>
+<section class="county-strip-sec">
+  <div class="county-strip-head"><h2>Browse by county</h2><a href="counties.html">All 437 county profiles →</a></div>
+  <div class="cstrip">
+      <a class="ccard" href="county-onslow-county-nc.html"><img src="img/county/nc-onslow-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Onslow County</span><span class="ccard-sub">County seat: Jacksonville · 14 listings · $36,656 per acre median</span></span></a>
+      <a class="ccard" href="county-nash-county-nc.html"><img src="img/county/nc-nash-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Nash County</span><span class="ccard-sub">County seat: Nashville · 12 listings · $12,246 per acre median</span></span></a>
+      <a class="ccard" href="county-cumberland-county-nc.html"><img src="img/county/nc-cumberland-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Cumberland County</span><span class="ccard-sub">County seat: Fayetteville · 8 listings · $11,475 per acre median</span></span></a>
+      <a class="ccard" href="county-halifax-county-va.html"><img src="img/county/va-halifax-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Halifax County</span><span class="ccard-sub">County seat: Halifax · 5 listings · $12,931 per acre median</span></span></a>
+      <a class="ccard" href="county-moore-county-nc.html"><img src="img/county/nc-moore-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Moore County</span><span class="ccard-sub">County seat: Carthage · 4 listings · $29,268 per acre median</span></span></a>
+      <a class="ccard" href="county-jackson-county-ga.html"><img src="img/county/ga-jackson-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Jackson County</span><span class="ccard-sub">County seat: Jefferson · 4 listings · $166,240 per acre median</span></span></a>
+      <a class="ccard" href="county-lee-county-nc.html"><img src="img/county/nc-lee-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Lee County</span><span class="ccard-sub">County seat: Sanford · 4 listings · $66,966 per acre median</span></span></a>
+      <a class="ccard" href="county-pittsylvania-county-va.html"><img src="img/county/va-pittsylvania-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Pittsylvania County</span><span class="ccard-sub">County seat: Chatham · 4 listings · $4,441 per acre median</span></span></a>
+      <a class="ccard" href="county-stokes-county-nc.html"><img src="img/county/nc-stokes-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Stokes County</span><span class="ccard-sub">County seat: Danbury · 4 listings · $412,621 per acre median</span></span></a>
+      <a class="ccard" href="county-ashe-county-nc.html"><img src="img/county/nc-ashe-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Ashe County</span><span class="ccard-sub">County seat: Jefferson · 4 listings · $6,956 per acre median</span></span></a>
+      <a class="ccard" href="county-bledsoe-county-tn.html"><img src="img/county/tn-bledsoe-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Bledsoe County</span><span class="ccard-sub">County seat: Pikeville · 4 listings · $45,804 per acre median</span></span></a>
+      <a class="ccard" href="county-albemarle-county-va.html"><img src="img/county/va-albemarle-county.jpg" alt="" loading="lazy"><span class="ccard-body"><span class="ccard-name">Albemarle County</span><span class="ccard-sub">County seat: Charlottesville · 3 listings · $8,902 per acre median</span></span></a>
+  </div>
 </section>
 <div class="toolbar">
 <nav class="states" id="states">
@@ -220,12 +229,6 @@ $('goAnchor').onclick = async () => {
 };
 ['maxDist', 'sort'].forEach(id => $(id).onchange = render);
 fetch('listings.json', { cache: 'no-store' }).then(r => r.json()).then(d => { LISTINGS = d; render(); });
-fetch('stats.json', { cache: 'no-store' }).then(r => r.json()).then(s => {
-  $('stListings').textContent = s.listings.toLocaleString();
-  $('stStates').textContent = s.states;
-  $('stCounties').textContent = s.counties;
-  $('stOwner').textContent = s.owner_listed_pct + '%';
-}).catch(() => {});
 </script>
 </body>
 </html>
