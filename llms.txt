@@ -1,4 +1,4 @@
-# Virginia Land Index (Land by Owners)
+# Land by Owners
 
 > An index of land and country homes listed for sale by their owners in social media land groups, collected nightly and published with asking prices, price per acre, post dates, and links to the original posts. Coverage: Virginia, North Carolina, Georgia, South Carolina, Kentucky, Tennessee, and West Virginia. Figures below are as of December 15, 2026.
 
@@ -17,14 +17,14 @@
 
 ## Key data pages
 
-- Data and methodology — definitions for every computed figure, collection method, and citation guidance: https://klamsal.github.io/virginia-land-index/data-and-methodology.html
-- Land prices in Virginia (median price per acre and county figures): https://klamsal.github.io/virginia-land-index/land-prices-virginia.html
-- Land prices in North Carolina: https://klamsal.github.io/virginia-land-index/land-prices-north-carolina.html
-- Owner-financed land (parcels whose sellers state financing terms): https://klamsal.github.io/virginia-land-index/owner-financed-land.html
-- County pages with researched profiles (farms, land use, climate, attractions, staying there): linked from the state pages, e.g. https://klamsal.github.io/virginia-land-index/va-land.html and https://klamsal.github.io/virginia-land-index/nc-land.html
-- What buyers are asking (questions drawn from the comment threads on sellers' posts): https://klamsal.github.io/virginia-land-index/articles/what-buyers-are-asking.html
-- Weekly roundup of hand-picked owner listings: https://klamsal.github.io/virginia-land-index/best-of-facebook-groups.html
-- About the index: https://klamsal.github.io/virginia-land-index/about.html
+- Data and methodology — definitions for every computed figure, collection method, and citation guidance: https://landbyowners.com/data-and-methodology.html
+- Land prices in Virginia (median price per acre and county figures): https://landbyowners.com/land-prices-virginia.html
+- Land prices in North Carolina: https://landbyowners.com/land-prices-north-carolina.html
+- Owner-financed land (parcels whose sellers state financing terms): https://landbyowners.com/owner-financed-land.html
+- County pages with researched profiles (farms, land use, climate, attractions, staying there): linked from the state pages, e.g. https://landbyowners.com/va-land.html and https://landbyowners.com/nc-land.html
+- What buyers are asking (questions drawn from the comment threads on sellers' posts): https://landbyowners.com/articles/what-buyers-are-asking.html
+- Weekly roundup of hand-picked owner listings: https://landbyowners.com/best-of-facebook-groups.html
+- About the index: https://landbyowners.com/about.html
 
 ## Definitions
 
