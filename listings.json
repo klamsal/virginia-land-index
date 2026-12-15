@@ -1,5 +1,31 @@
 [
  {
+  "id": "1160647776324602",
+  "title": "7.13 Acres in Pikeville, TN + Brand-New 3/2 Manufactured Home on \u2014 $299,500",
+  "price": 299500,
+  "acres": 7.13,
+  "price_per_acre": 42006,
+  "location": "Pikeville, TN (Bledsoe County)",
+  "approx": true,
+  "lat": 35.6054921,
+  "lon": -85.1892276,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797282582,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1160647776324602/",
+  "headline": "7.13 acres in Pikeville \u2014 with septic in place",
+  "features": [
+   "with septic in place"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1160647776324602/map.jpg",
+  "map": true
+ },
+ {
   "id": "1862418308129829",
   "title": "Looking for Land to Build Your Dream Home? This Could Be the Opportunity You've Been Waiting For!",
   "price": null,
@@ -22,8 +48,7 @@
   "images": [
    "img/1862418308129829/1.jpg"
   ],
-  "image": "img/1862418308129829/1.jpg",
-  "map": true
+  "image": "img/1862418308129829/1.jpg"
  },
  {
   "id": "1862397234798603",
@@ -136,8 +161,7 @@
    "img/1194951366401138/3.jpg",
    "img/1194951366401138/4.jpg"
   ],
-  "image": "img/1194951366401138/1.jpg",
-  "map": true
+  "image": "img/1194951366401138/1.jpg"
  },
  {
   "id": "1862372634801063",
@@ -242,8 +266,7 @@
   "images": [
    "img/1194891979740410/1.jpg"
   ],
-  "image": "img/1194891979740410/1.jpg",
-  "map": true
+  "image": "img/1194891979740410/1.jpg"
  },
  {
   "id": "1073475362442602",
@@ -416,7 +439,14 @@
    "with a barn"
   ],
   "state": "NC",
-  "images": []
+  "images": [
+   "img/1194814816414793/1.jpg",
+   "img/1194814816414793/2.jpg",
+   "img/1194814816414793/3.jpg",
+   "img/1194814816414793/4.jpg",
+   "img/1194814816414793/5.jpg"
+  ],
+  "image": "img/1194814816414793/1.jpg"
  },
  {
   "id": "1194811883081753",
@@ -529,8 +559,7 @@
   "images": [
    "img/1073370212453117/1.jpg"
   ],
-  "image": "img/1073370212453117/1.jpg",
-  "map": true
+  "image": "img/1073370212453117/1.jpg"
  },
  {
   "id": "2057822288215307",
@@ -790,6 +819,34 @@
   "map": true
  },
  {
+  "id": "29614608228156174",
+  "title": "OWNER FINANCING AVAILABLE \u2013 5 bed / 4 bath home near Chattanooga (Apison, TN) \u2013 $639,888",
+  "price": 639888,
+  "acres": null,
+  "price_per_acre": null,
+  "location": "Apison, TN",
+  "approx": true,
+  "lat": 35.023964,
+  "lon": -85.0238375,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": true,
+  "from_comments": false,
+  "posted": 1797178938,
+  "forum": "Tennessee Homesteading",
+  "url": "https://facebook.com/groups/2643487675694928/permalink/29614608228156174/",
+  "headline": "in Apison \u2014 with mountain views, wooded, owner financing offered",
+  "features": [
+   "with mountain views",
+   "wooded",
+   "owner financing offered"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/29614608228156174/map.jpg",
+  "map": true
+ },
+ {
   "id": "1133237613011056",
   "title": "20 Wooded Acres in Ashe County, NC | $109,000",
   "price": 109000,
@@ -996,6 +1053,35 @@
   "images": []
  },
  {
+  "id": "1158726506516729",
+  "title": "3.24 acre Tullahoma lot for $68k cash",
+  "price": 68000,
+  "acres": 3.24,
+  "price_per_acre": 20988,
+  "location": "Tullahoma, TN",
+  "approx": true,
+  "lat": 35.3624915,
+  "lon": -86.2099766,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797129408,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1158726506516729/",
+  "headline": "3.24 acres in Tullahoma \u2014 with a well in place, with septic in place, partly cleared",
+  "features": [
+   "with a well in place",
+   "with septic in place",
+   "partly cleared",
+   "perc tested"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1158726506516729/map.jpg",
+  "map": true
+ },
+ {
   "id": "2056349488362587",
   "title": "Family Compound Anyone? No HOA",
   "price": 629500,
@@ -1114,10 +1200,10 @@
   "price": 298000,
   "acres": null,
   "price_per_acre": null,
-  "location": "Clarksville, VA (Mecklenburg County)",
-  "approx": true,
-  "lat": 36.6247476,
-  "lon": -78.5564425,
+  "location": "3414 Queensbury Rd | Clarksville, TN 37042",
+  "approx": false,
+  "lat": 36.6380077,
+  "lon": -87.3881607,
   "kind": "house",
   "sold": false,
   "owner_financing": false,
@@ -1125,11 +1211,11 @@
   "posted": 1797105791,
   "forum": "VA Real Estate - Virginia Homes and Land For Sale",
   "url": "https://facebook.com/groups/virginiahomesforsale/permalink/1860360198335640/",
-  "headline": "in Clarksville \u2014 fenced",
+  "headline": "in TN 37042 \u2014 fenced",
   "features": [
    "fenced"
   ],
-  "state": "VA",
+  "state": "TN",
   "images": [],
   "image": "img/1860360198335640/map.jpg",
   "map": true
@@ -1347,30 +1433,6 @@
   "map": true
  },
  {
-  "id": "1071355215987950",
-  "title": "Seeking 0.5-2 acre manufactured home lot in NC",
-  "price": null,
-  "acres": 2.0,
-  "price_per_acre": null,
-  "location": "NC\nLooking, NC (Burke County)",
-  "approx": true,
-  "lat": 35.303146,
-  "lon": -80.8229806,
-  "kind": "land",
-  "sold": false,
-  "owner_financing": false,
-  "from_comments": true,
-  "posted": 1797094541,
-  "forum": "NC Off-Market Land Deals",
-  "url": "https://facebook.com/groups/803743792749095/permalink/1071355215987950/",
-  "headline": "Seeking 0.5-2 acre manufactured home lot in NC",
-  "features": [],
-  "state": "NC",
-  "images": [],
-  "image": "img/1071355215987950/map.jpg",
-  "map": true
- },
- {
   "id": "1877009143747556",
   "title": "4.73 acres in the gated Bull Mountain community near Millers Creek, NC.",
   "price": 29900,
@@ -1405,6 +1467,34 @@
   "state": "NC",
   "images": [],
   "image": "img/1877009143747556/map.jpg",
+  "map": true
+ },
+ {
+  "id": "29603635282586802",
+  "title": "FOR SALE BY OWNER - 2 Homes, Pool & Year-Round Creek on 12.6 Acres, Pikeville TN (Bledsoe County) - Option to ",
+  "price": 624999,
+  "acres": 12.6,
+  "price_per_acre": 49603,
+  "location": "Pikeville, TN (Bledsoe County)",
+  "approx": true,
+  "lat": 35.6054921,
+  "lon": -85.1892276,
+  "kind": "house",
+  "sold": false,
+  "owner_financing": true,
+  "from_comments": false,
+  "posted": 1797092079,
+  "forum": "Tennessee Homesteading",
+  "url": "https://facebook.com/groups/2643487675694928/permalink/29603635282586802/",
+  "headline": "12.6 acres in Pikeville \u2014 with creek frontage, with septic in place, owner financing offered",
+  "features": [
+   "with creek frontage",
+   "with septic in place",
+   "owner financing offered"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/29603635282586802/map.jpg",
   "map": true
  },
  {
@@ -1559,10 +1649,10 @@
   "price": 369000,
   "acres": null,
   "price_per_acre": null,
-  "location": "Clarksville, VA (Mecklenburg County)",
-  "approx": true,
-  "lat": 36.6247476,
-  "lon": -78.5564425,
+  "location": "836 Cherry Blossom Ln, Clarksville, TN 37040",
+  "approx": false,
+  "lat": 36.6229549,
+  "lon": -87.2810001,
   "kind": "house",
   "sold": false,
   "owner_financing": false,
@@ -1576,7 +1666,7 @@
    "with a spring",
    "fenced"
   ],
-  "state": "VA",
+  "state": "TN",
   "images": [],
   "image": "img/1859531255085201/map.jpg",
   "map": true
@@ -1804,6 +1894,34 @@
   "map": true
  },
  {
+  "id": "1070567352733403",
+  "title": "Unrestricted Land for Sale \u2013 Knoxville, TN!",
+  "price": 33745,
+  "acres": 1.36,
+  "price_per_acre": 24812,
+  "location": "Knoxville, TN",
+  "approx": true,
+  "lat": 35.9603948,
+  "lon": -83.9210261,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": true,
+  "from_comments": false,
+  "posted": 1797033126,
+  "forum": "NC Off-Market Land Deals",
+  "url": "https://facebook.com/groups/803743792749095/permalink/1070567352733403/",
+  "headline": "1.36 acres in Knoxville \u2014 with septic in place, wooded, owner financing offered",
+  "features": [
+   "with septic in place",
+   "wooded",
+   "owner financing offered"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1070567352733403/map.jpg",
+  "map": true
+ },
+ {
   "id": "1191956470033961",
   "title": "Garysburg, NC",
   "price": 100000,
@@ -1853,30 +1971,6 @@
   "state": "NC",
   "images": [],
   "image": "img/1876201363828334/map.jpg",
-  "map": true
- },
- {
-  "id": "1191940676702207",
-  "title": "Hi! Looking for 1-2 acres in Goldsboro .. outside city limits. Have anything?",
-  "price": null,
-  "acres": 2.0,
-  "price_per_acre": null,
-  "location": "Goldsboro, NC",
-  "approx": true,
-  "lat": 35.3848841,
-  "lon": -77.9927651,
-  "kind": "land",
-  "sold": false,
-  "owner_financing": false,
-  "from_comments": false,
-  "posted": 1797030236,
-  "forum": "North Carolina Land and Farms For Sale",
-  "url": "https://facebook.com/groups/321448383751445/permalink/1191940676702207/",
-  "headline": "Hi! Looking for 1-2 acres in Goldsboro .. outside city limits. Have anything?",
-  "features": [],
-  "state": "NC",
-  "images": [],
-  "image": "img/1191940676702207/map.jpg",
   "map": true
  },
  {
@@ -2303,7 +2397,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2980710368931456/map.jpg",
+  "map": true
  },
  {
   "id": "1070279819428823",
@@ -2435,6 +2531,32 @@
   "state": "VA",
   "images": [],
   "image": "img/2980656892270137/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1070204532769685",
+  "title": "Many new listings coming.",
+  "price": null,
+  "acres": 14.0,
+  "price_per_acre": null,
+  "location": "Murfreesboro, TN",
+  "approx": true,
+  "lat": 35.8460396,
+  "lon": -86.3921096,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1797005084,
+  "forum": "NC Off-Market Land Deals",
+  "url": "https://facebook.com/groups/803743792749095/permalink/1070204532769685/",
+  "headline": "14 acres in Murfreesboro \u2014 with a spring",
+  "features": [
+   "with a spring"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1070204532769685/map.jpg",
   "map": true
  },
  {
@@ -2720,30 +2842,6 @@
   "map": true
  },
  {
-  "id": "990400457171407",
-  "title": "Looking for 1-5 acres that perk. No preference on where in the state. Just want to be rural and able to build.",
-  "price": null,
-  "acres": 5.0,
-  "price_per_acre": null,
-  "location": "Hyco Lake, NC",
-  "approx": true,
-  "lat": 36.4583912,
-  "lon": -79.1705282,
-  "kind": "land",
-  "sold": false,
-  "owner_financing": false,
-  "from_comments": true,
-  "posted": 1796964169,
-  "forum": "North Carolina For Sale By Owner, Land, Farms, Homes",
-  "url": "https://facebook.com/groups/506215258923265/permalink/990400457171407/",
-  "headline": "Looking for 1-5 acres that perk. No preference on where in the state. Just want to be rural and able to build.",
-  "features": [],
-  "state": "NC",
-  "images": [],
-  "image": "img/990400457171407/map.jpg",
-  "map": true
- },
- {
   "id": "1875197660595371",
   "title": "Who wants to take advantage of 100% bonus depreciation before the end of the year?",
   "price": 290000,
@@ -2785,7 +2883,9 @@
   "headline": "Home on 3.41 acres in Eden",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1875195973928873/map.jpg",
+  "map": true
  },
  {
   "id": "2979703695698790",
@@ -4345,6 +4445,36 @@
   "map": true
  },
  {
+  "id": "1154325173623529",
+  "title": "25.72 Smokies acres with river views and owner financing",
+  "price": null,
+  "acres": 25.72,
+  "price_per_acre": null,
+  "location": "Hartford, TN (Cocke County)",
+  "approx": true,
+  "lat": 35.8167646,
+  "lon": -83.1432066,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": true,
+  "from_comments": false,
+  "posted": 1796772769,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1154325173623529/",
+  "headline": "25.72 acres in Hartford \u2014 with creek frontage, on the river, with mountain views",
+  "features": [
+   "with creek frontage",
+   "on the river",
+   "with mountain views",
+   "with a barn",
+   "wooded"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1154325173623529/map.jpg",
+  "map": true
+ },
+ {
   "id": "1188641763698765",
   "title": "MARSHALL ACRES / 2.26 ACRES",
   "price": 85000,
@@ -4661,6 +4791,39 @@
   "map": true
  },
  {
+  "id": "1154065153649531",
+  "title": "132 Old Stover Rd, Monroe | $167,900",
+  "price": 167900,
+  "acres": 9.3,
+  "price_per_acre": 18054,
+  "location": "Monroe, TN",
+  "approx": true,
+  "lat": 35.4397238,
+  "lon": -84.239964,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796750614,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1154065153649531/",
+  "also_posted_in": [
+   {
+    "forum": "Tennessee Off Market Land",
+    "posted": 1796314564,
+    "url": "https://facebook.com/groups/638437678545617/permalink/1148524590870254/"
+   }
+  ],
+  "headline": "9.3 acres in Monroe \u2014 with septic in place",
+  "features": [
+   "with septic in place"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1154065153649531/map.jpg",
+  "map": true
+ },
+ {
   "id": "1188381910391417",
   "title": "LOOKING FOR 12+ ACRES WITH OVER 1,200 FT OF ROAD FRONTAGE?",
   "price": 145500,
@@ -4744,6 +4907,33 @@
   "state": "NC",
   "images": [],
   "image": "img/1188306353732306/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1153980223658024",
+  "title": "1,250 Acre Timber Tract :  Anderson County TN : $895,000",
+  "price": 895000,
+  "acres": 250.0,
+  "price_per_acre": 3580,
+  "location": "Anderson County, TN",
+  "approx": true,
+  "lat": 36.1063226,
+  "lon": -84.1849939,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796744979,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1153980223658024/",
+  "headline": "250 acres in Anderson County \u2014 on the river, wooded",
+  "features": [
+   "on the river",
+   "wooded"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1153980223658024/map.jpg",
   "map": true
  },
  {
@@ -4841,6 +5031,37 @@
   "images": [],
   "image": "img/987408104137309/map.jpg",
   "map": true
+ },
+ {
+  "id": "1153460347043345",
+  "title": "2023 cabin homestead with high tunnels for $380k",
+  "price": 380000,
+  "acres": null,
+  "price_per_acre": null,
+  "location": "Location not stated, TN",
+  "approx": true,
+  "lat": null,
+  "lon": null,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": true,
+  "posted": 1796706118,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1153460347043345/",
+  "also_posted_in": [
+   {
+    "forum": "Tennessee Off Market Land",
+    "posted": 1796706177,
+    "url": "https://facebook.com/groups/638437678545617/permalink/1153461583709888/"
+   }
+  ],
+  "headline": "in Location not stated \u2014 with a spring",
+  "features": [
+   "with a spring"
+  ],
+  "state": "TN",
+  "images": []
  },
  {
   "id": "987326104145509",
@@ -5192,10 +5413,10 @@
   "price": 2250,
   "acres": 7.2,
   "price_per_acre": 312,
-  "location": "WV, VA",
+  "location": "Jonesville, VA (Lee County)",
   "approx": true,
-  "lat": 39.6348398,
-  "lon": -79.9542095,
+  "lat": 36.6889777,
+  "lon": -83.1110047,
   "kind": "land",
   "sold": false,
   "owner_financing": false,
@@ -5428,6 +5649,36 @@
   "map": true
  },
  {
+  "id": "1151585423897504",
+  "title": "VACANT LAND \u2013 no home. 2.6 wooded acres in a quiet hollow on Daugherty Capley Rd / McFarlin Rd, Bon Aqua (Hick",
+  "price": 23900,
+  "acres": 2.6,
+  "price_per_acre": 9192,
+  "location": "Hickman County, TN",
+  "approx": true,
+  "lat": 35.794948,
+  "lon": -87.4646163,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796561062,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1151585423897504/",
+  "headline": "2.6 acres in Hickman County \u2014 with creek frontage, with septic in place, wooded",
+  "features": [
+   "with creek frontage",
+   "with septic in place",
+   "wooded",
+   "with road frontage",
+   "perc tested"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1151585423897504/map.jpg",
+  "map": true
+ },
+ {
   "id": "1185179410711667",
   "title": "\ud83c\udf32 Wooded homesite in Pender County \u2013 just $22,000",
   "price": 22000,
@@ -5528,6 +5779,30 @@
   "state": "VA",
   "images": [],
   "image": "img/1759705012169640/map.jpg",
+  "map": true
+ },
+ {
+  "id": "cmt-1150417790680934-43577",
+  "title": "I have 6 acres in Coker creek for sale $75,000",
+  "price": 75000,
+  "acres": 6.0,
+  "price_per_acre": 12500,
+  "location": "Coker, TN",
+  "approx": true,
+  "lat": 35.2656328,
+  "lon": -84.2857542,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": true,
+  "posted": 1796470973,
+  "forum": "Tennessee Off Market Land (comment)",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1150417790680934/",
+  "headline": "I have 6 acres in Coker creek for sale $75,000",
+  "features": [],
+  "state": "TN",
+  "images": [],
+  "image": "img/cmt-1150417790680934-43577/map.jpg",
   "map": true
  },
  {
@@ -5640,6 +5915,61 @@
   "image": "img/1123189960682488/1.jpg"
  },
  {
+  "id": "1148782814177765",
+  "title": "Stop scrolling. Pull onto the paved road and take in 13.07 wooded and open acres in Shelby County, about 20 mi",
+  "price": 127000,
+  "acres": 13.0,
+  "price_per_acre": 9769,
+  "location": "Memphis, TN (Shelby County)",
+  "approx": true,
+  "lat": 35.146026,
+  "lon": -90.0517786,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796336856,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1148782814177765/",
+  "headline": "13 acres in Memphis \u2014 wooded",
+  "features": [
+   "wooded"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1148782814177765/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1148643550858358",
+  "title": "LAKE-AREA HOMESITE | 4.09 acres in Crystal Cove, Rockwood TN | $39,900",
+  "price": 39900,
+  "acres": 4.09,
+  "price_per_acre": 9756,
+  "location": "Crystal Cove, TN",
+  "approx": true,
+  "lat": 35.6938329,
+  "lon": -88.797351,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796323676,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1148643550858358/",
+  "headline": "4.09 acres in Crystal Cove \u2014 with mountain views, with a well in place, with septic in place",
+  "features": [
+   "with mountain views",
+   "with a well in place",
+   "with septic in place",
+   "wooded"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1148643550858358/map.jpg",
+  "map": true
+ },
+ {
   "id": "2046454689352067",
   "title": "I have land for sale in Autryville and Red Springs, and I'd love to help you take a closer look.",
   "price": 49900,
@@ -5716,6 +6046,63 @@
   "map": true
  },
  {
+  "id": "1145626564493390",
+  "title": "\ud83c\udf3f\ud83c\udfd4\ufe0f 5.43 ACRES OF EAST TENNESSEE PARADISE! \ud83c\udfd4\ufe0f\ud83c\udf3f",
+  "price": null,
+  "acres": 5.43,
+  "price_per_acre": null,
+  "location": "Greeneville, TN",
+  "approx": true,
+  "lat": 36.1631981,
+  "lon": -82.8310464,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1796070429,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1145626564493390/",
+  "headline": "5.43 acres in Greeneville \u2014 with a pond, with mountain views, partly cleared",
+  "features": [
+   "with a pond",
+   "with mountain views",
+   "partly cleared",
+   "fenced"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1145626564493390/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1145331207856259",
+  "title": "We are in the Memphis area for a couple days and looking at property. We are looking at couple properties in P",
+  "price": 60000,
+  "acres": 8.5,
+  "price_per_acre": 7059,
+  "location": "Perry, TN",
+  "approx": true,
+  "lat": 35.6337989,
+  "lon": -87.8498777,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": true,
+  "from_comments": true,
+  "posted": 1796047978,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1145331207856259/",
+  "headline": "8.5 acres in Perry \u2014 wooded, with road frontage, owner financing offered",
+  "features": [
+   "wooded",
+   "with road frontage",
+   "owner financing offered"
+  ],
+  "state": "TN",
+  "images": [],
+  "image": "img/1145331207856259/map.jpg",
+  "map": true
+ },
+ {
   "id": "2040629409934595",
   "title": "\ud83d\udcb2 $199,990 | \ud83d\udcd0 7.12 Acres | \ud83d\udccd Sanford, NC",
   "price": 199990,
@@ -5764,6 +6151,30 @@
   "state": "NC",
   "images": [],
   "image": "img/1176550834907858/map.jpg",
+  "map": true
+ },
+ {
+  "id": "1142264381496275",
+  "title": "Your chance to own almost 10 beautiful acres in the Appalachian Mountains of East TN! Close to the VA Creeper ",
+  "price": null,
+  "acres": 10.0,
+  "price_per_acre": null,
+  "location": "Boone, NC",
+  "approx": true,
+  "lat": 36.2187873,
+  "lon": -81.684004,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1795792554,
+  "forum": "Tennessee Off Market Land",
+  "url": "https://facebook.com/groups/638437678545617/permalink/1142264381496275/",
+  "headline": "Your chance to own almost 10 beautiful acres in the Appalachian Mountains of East TN! Close to the VA Creeper",
+  "features": [],
+  "state": "NC",
+  "images": [],
+  "image": "img/1142264381496275/map.jpg",
   "map": true
  },
  {
@@ -6277,10 +6688,10 @@
   "map": true
  },
  {
-  "id": "2685235201879910",
-  "title": "Hello everyone",
+  "id": "2684654095271354",
+  "title": "Hello i\u2019m looking for owner financed unrestricted land that could be used for a hobbyfarm in north carolina, t",
   "price": null,
-  "acres": 2.0,
+  "acres": 5.0,
   "price_per_acre": null,
   "location": "Location not stated, VA",
   "approx": true,
@@ -6288,34 +6699,12 @@
   "lon": null,
   "kind": "land",
   "sold": false,
-  "owner_financing": false,
-  "from_comments": true,
-  "posted": 1792687977,
-  "forum": null,
-  "url": "https://facebook.com/groups/2466354610434638/permalink/2685235201879910/",
-  "headline": "Hello everyone",
-  "features": [],
-  "state": "VA",
-  "images": []
- },
- {
-  "id": "2684654095271354",
-  "title": "Hello i\u2019m looking for owner financed unrestricted land that could be used for a hobbyfarm in north carolina, t",
-  "price": null,
-  "acres": 5.0,
-  "price_per_acre": null,
-  "location": "Tennessee, VA",
-  "approx": true,
-  "lat": 36.6005145,
-  "lon": -83.6550209,
-  "kind": "land",
-  "sold": false,
   "owner_financing": true,
   "from_comments": true,
   "posted": 1792643409,
   "forum": null,
   "url": "https://facebook.com/groups/2466354610434638/permalink/2684654095271354/",
-  "headline": "5 acres in Tennessee \u2014 owner financing offered",
+  "headline": "5 acres in Location not stated \u2014 owner financing offered",
   "features": [
    "owner financing offered"
   ],
@@ -6375,6 +6764,30 @@
   "state": "VA",
   "images": [],
   "image": "img/2176804376208632/map.jpg",
+  "map": true
+ },
+ {
+  "id": "2172894259932977",
+  "title": "Offered at $2,000,000! 114 ACRES ON DAMASCUS RD GAITHERSBURG, MD 20882. Its sister farm, 7511 Damascus Road, i",
+  "price": 2000000,
+  "acres": 114.0,
+  "price_per_acre": 17544,
+  "location": "MD 20882",
+  "approx": true,
+  "lat": 39.2121527,
+  "lon": -77.1595823,
+  "kind": "land",
+  "sold": false,
+  "owner_financing": false,
+  "from_comments": false,
+  "posted": 1791390408,
+  "forum": "Virginia Farms and Land - For Sale, Rent, Owner Finance Etc.",
+  "url": "https://facebook.com/groups/486356365253450/permalink/2172894259932977/",
+  "headline": "Offered at $2,000,000! 114 ACRES ON DAMASCUS RD GAITHERSBURG, MD 20882. Its sister farm, 7511 Damascus Road, i",
+  "features": [],
+  "state": "VA",
+  "images": [],
+  "image": "img/2172894259932977/map.jpg",
   "map": true
  }
 ]
