@@ -4408,8 +4408,13 @@
    "wooded"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1193256849903923/map.jpg",
+  "images": [
+   "img/1193256849903923/1.jpg",
+   "img/1193256849903923/2.jpg",
+   "img/1193256849903923/3.jpg",
+   "img/1193256849903923/4.jpg"
+  ],
+  "image": "img/1193256849903923/1.jpg",
   "map": true
  },
  {
@@ -4947,8 +4952,10 @@
   "headline": "For Sale | Murchison Off Ln & 123 Rio Off Ln in Lillington | Lots from $27,500",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1192802499949358/map.jpg",
+  "images": [
+   "img/1192802499949358/1.jpg"
+  ],
+  "image": "img/1192802499949358/1.jpg",
   "map": true
  },
  {
@@ -14710,7 +14717,9 @@
    "with a well in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1182169354346006/map.jpg",
+  "map": true
  },
  {
   "id": "2969762280026265",
@@ -14738,7 +14747,9 @@
    "owner financing offered"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2969762280026265/map.jpg",
+  "map": true
  },
  {
   "id": "1182054924357449",
@@ -14763,7 +14774,9 @@
    "owner financing offered"
   ],
   "state": "TN",
-  "images": []
+  "images": [],
+  "image": "img/1182054924357449/map.jpg",
+  "map": true
  },
  {
   "id": "2969713136697846",
@@ -14786,7 +14799,9 @@
   "headline": "Home on 0.2 acres in Richmond",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2969713136697846/map.jpg",
+  "map": true
  },
  {
   "id": "1866153848166419",
@@ -14821,7 +14836,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1866153848166419/map.jpg",
+  "map": true
  },
  {
   "id": "1866108971504240",
@@ -14847,7 +14864,9 @@
    "with road frontage"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1866108971504240/map.jpg",
+  "map": true
  },
  {
   "id": "2969566353379191",
@@ -14870,7 +14889,9 @@
   "headline": "Home for sale in Waynesboro",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2969566353379191/map.jpg",
+  "map": true
  },
  {
   "id": "1181913817704893",
@@ -14895,7 +14916,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1181913817704893/map.jpg",
+  "map": true
  },
  {
   "id": "1181891871040421",
@@ -14918,7 +14941,9 @@
   "headline": "Looking for old farmland in northern Stokes County (or NE Surry), minimum 20 acres, for home and small farm. T",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1181891871040421/map.jpg",
+  "map": true
  },
  {
   "id": "2969507983385028",
@@ -14945,7 +14970,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2969507983385028/map.jpg",
+  "map": true
  },
  {
   "id": "1866023048179499",
@@ -14971,7 +14998,9 @@
    "fenced"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1866023048179499/map.jpg",
+  "map": true
  },
  {
   "id": "2969459650056528",
@@ -14994,7 +15023,9 @@
   "headline": "Home on 0.75 acres in Winchester",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2969459650056528/map.jpg",
+  "map": true
  },
  {
   "id": "1181808221048786",
@@ -15047,7 +15078,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1865945228187281/map.jpg",
+  "map": true
  },
  {
   "id": "1181755804387361",
@@ -15073,7 +15106,9 @@
    "with septic in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1181755804387361/map.jpg",
+  "map": true
  },
  {
   "id": "1181737187722556",
@@ -15096,7 +15131,9 @@
   "headline": "CORNER HOMESITE \u2022 1.38 ACRES \u2022 RUTHERFORDTON, NC",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1181737187722556/map.jpg",
+  "map": true
  },
  {
   "id": "1181671264395815",
@@ -15121,7 +15158,9 @@
    "partly cleared"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1181671264395815/map.jpg",
+  "map": true
  },
  {
   "id": "1181668627729412",
@@ -15144,7 +15183,9 @@
   "headline": "11.12 COMMERCIAL ACRES FOR JUST $125,000?!",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1181668627729412/map.jpg",
+  "map": true
  },
  {
   "id": "2229782940910775",
@@ -15197,7 +15238,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1181585761071032/map.jpg",
+  "map": true
  },
  {
   "id": "1865735144874956",
@@ -15220,7 +15263,9 @@
   "headline": "Home on 0.63 acres in NC",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1865735144874956/map.jpg",
+  "map": true
  },
  {
   "id": "1181563324406609",
@@ -15243,7 +15288,9 @@
   "headline": "2288 Ed Clapp Road, Siler City  |  0 PIney Grove Church Road, Siler @[100064513701589:2048:City]",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1181563324406609/map.jpg",
+  "map": true
  },
  {
   "id": "2969090630093430",
@@ -15291,7 +15338,9 @@
   "headline": "Home with an in-law suite on over 5 acres in Rocky Point \u2014 three bedrooms each with its own full bath \u2014 want m",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1865625691552568/map.jpg",
+  "map": true
  },
  {
   "id": "1865106444937826",
@@ -15316,7 +15365,9 @@
    "with septic in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1865106444937826/map.jpg",
+  "map": true
  },
  {
   "id": "1180957964467145",
@@ -15339,7 +15390,9 @@
   "headline": "10.20 ACRES | $110,000 | NASH COUNTY",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1180957964467145/map.jpg",
+  "map": true
  },
  {
   "id": "1180900154472926",
@@ -15364,7 +15417,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1180900154472926/map.jpg",
+  "map": true
  },
  {
   "id": "1865044328277371",
@@ -15389,7 +15444,9 @@
    "with a well in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1865044328277371/map.jpg",
+  "map": true
  },
  {
   "id": "1180869091142699",
@@ -15414,7 +15471,9 @@
    "with septic in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1180869091142699/map.jpg",
+  "map": true
  },
  {
   "id": "1865014878280316",
@@ -15440,7 +15499,9 @@
    "with a well in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1865014878280316/map.jpg",
+  "map": true
  },
  {
   "id": "1180861481143460",
@@ -15463,7 +15524,9 @@
   "headline": "0.36 Acre Lot - Salisbury, NC 28147 \u2014 $27,900",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1180861481143460/map.jpg",
+  "map": true
  },
  {
   "id": "1180856101143998",
@@ -15488,7 +15551,9 @@
    "with a barn"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1180856101143998/map.jpg",
+  "map": true
  },
  {
   "id": "1180855321144076",
@@ -15539,7 +15604,9 @@
   "headline": "Home on 13.67 acres in Jacksonville",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1864959824952488/map.jpg",
+  "map": true
  },
  {
   "id": "2968248373510989",
@@ -15562,7 +15629,9 @@
   "headline": "CHECK THIS RURAL ACREAGE OUT!",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2968248373510989/map.jpg",
+  "map": true
  },
  {
   "id": "1180742244488717",
@@ -15590,7 +15659,9 @@
    "with pasture"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1180742244488717/map.jpg",
+  "map": true
  },
  {
   "id": "2968205483515278",
@@ -15613,7 +15684,9 @@
   "headline": "Home on 80 acres in Vernon Hill",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2968205483515278/map.jpg",
+  "map": true
  },
  {
   "id": "1180710947825180",
@@ -15638,7 +15711,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1180710947825180/map.jpg",
+  "map": true
  },
  {
   "id": "1864765201638617",
@@ -15661,7 +15736,9 @@
   "headline": "JUST LISTED \u2013 The Brinkley!",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1864765201638617/map.jpg",
+  "map": true
  },
  {
   "id": "1864567481658389",
@@ -15684,7 +15761,9 @@
   "headline": "Home on over 5 acres in Richlands \u2014 covered porch, detached garage with workshop + bonus room \u2014 want more info",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1864567481658389/map.jpg",
+  "map": true
  },
  {
   "id": "1864116871703450",
@@ -15707,7 +15786,9 @@
   "headline": "Home for sale in Parkton",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1864116871703450/map.jpg",
+  "map": true
  },
  {
   "id": "1864070385041432",
@@ -15733,7 +15814,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1864070385041432/map.jpg",
+  "map": true
  },
  {
   "id": "1179867034576238",
@@ -15758,7 +15841,9 @@
    "with a well in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1179867034576238/map.jpg",
+  "map": true
  },
  {
   "id": "cmt-1179867034576238-58785",
@@ -15781,7 +15866,9 @@
   "headline": "Join us for an exclusive PUBLIC OPEN HOUSE at this beautiful 8.22-acre homestead in Salisbury, NC!",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/cmt-1179867034576238-58785/map.jpg",
+  "map": true
  },
  {
   "id": "1179830244579917",
@@ -15804,7 +15891,9 @@
   "headline": "Almost 7 acres (6.9)  Located 10 minutes outside of Burgaw, NC in Willard.",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1179830244579917/map.jpg",
+  "map": true
  },
  {
   "id": "3787637318084287",
@@ -15854,7 +15943,9 @@
   "headline": "FRANKLIN, NC \u2013 0.70 ACRES",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1179770151252593/map.jpg",
+  "map": true
  },
  {
   "id": "1179762751253333",
@@ -15881,7 +15972,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1179762751253333/map.jpg",
+  "map": true
  },
  {
   "id": "1145626564493390",
@@ -15936,7 +16029,9 @@
    "with septic in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1179726954590246/map.jpg",
+  "map": true
  },
  {
   "id": "1179722054590736",
@@ -15959,7 +16054,9 @@
   "headline": "88 acres in Wake Forest",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1179722054590736/map.jpg",
+  "map": true
  },
  {
   "id": "1863841991730938",
@@ -15982,7 +16079,9 @@
   "headline": "1325 Kershaw Loop #233",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1863841991730938/map.jpg",
+  "map": true
  },
  {
   "id": "1179606261268982",
@@ -16005,7 +16104,9 @@
   "headline": "Raw land for sale by Owner in Stokes County, NC.",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1179606261268982/map.jpg",
+  "map": true
  },
  {
   "id": "1179544404608501",
@@ -16030,7 +16131,9 @@
    "on the river"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1179544404608501/map.jpg",
+  "map": true
  },
  {
   "id": "1179519174611024",
@@ -16055,7 +16158,9 @@
    "with creek frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1179519174611024/map.jpg",
+  "map": true
  },
  {
   "id": "1145331207856259",
@@ -16107,7 +16212,9 @@
   "headline": "Hi everyone! Looking for 20+ acres in Rowan county or Davidson county North Carolina. If there is a live able",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1179423254620616/map.jpg",
+  "map": true
  },
  {
   "id": "cmt-1179413067954968-93098",
@@ -16130,7 +16237,9 @@
   "headline": "I have 5.65 acres in Zebulon.  $250,000",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/cmt-1179413067954968-93098/map.jpg",
+  "map": true
  },
  {
   "id": "1863512511763886",
@@ -16153,7 +16262,9 @@
   "headline": "New to market in Capelsie Reserve, just outside Troy \ud83c\udf32",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1863512511763886/map.jpg",
+  "map": true
  },
  {
   "id": "1863490558432748",
@@ -16178,7 +16289,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1863490558432748/map.jpg",
+  "map": true
  },
  {
   "id": "1178980187998256",
@@ -16201,7 +16314,9 @@
   "headline": "Just a hard working family of 4 looking for a small slice of land (~2 acres) to recreate and hopefully become",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1178980187998256/map.jpg",
+  "map": true
  },
  {
   "id": "1862869955161475",
@@ -16226,7 +16341,9 @@
    "with a well in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1862869955161475/map.jpg",
+  "map": true
  },
  {
   "id": "1178664688029806",
@@ -16249,7 +16366,9 @@
   "headline": "Any vacant land 2-5 acres Lexington, Mount airy, lillington, Benson, Four oaks with owners financing I would l",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1178664688029806/map.jpg",
+  "map": true
  },
  {
   "id": "1862692288512575",
@@ -16279,7 +16398,9 @@
   "headline": "Shelby, NC 28150 Vacant Lot Available",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1862692288512575/map.jpg",
+  "map": true
  },
  {
   "id": "1862671198514684",
@@ -16308,7 +16429,9 @@
    "owner financing offered"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1862671198514684/map.jpg",
+  "map": true
  },
  {
   "id": "1862514855196985",
@@ -16341,7 +16464,9 @@
    "with septic in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1862514855196985/map.jpg",
+  "map": true
  },
  {
   "id": "1862438075204663",
@@ -16364,7 +16489,9 @@
   "headline": "A 2023 barndominium on over 4 acres in Chocowinity \u2014 metal construction, wood shiplap inside \u2014 want more infor",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1862438075204663/map.jpg",
+  "map": true
  },
  {
   "id": "1861999408581863",
@@ -16391,7 +16518,9 @@
    "with septic in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1861999408581863/map.jpg",
+  "map": true
  },
  {
   "id": "1177842814778660",
@@ -16420,7 +16549,9 @@
    "with a spring"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1177842814778660/map.jpg",
+  "map": true
  },
  {
   "id": "1861943121920825",
@@ -16445,7 +16576,9 @@
    "fenced"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1861943121920825/map.jpg",
+  "map": true
  },
  {
   "id": "1861942975254173",
@@ -16468,7 +16601,9 @@
   "headline": "Sometimes the right home is all about finding the features that fit your lifestyle.** If you\u2019re looking for si",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1861942975254173/map.jpg",
+  "map": true
  },
  {
   "id": "1177759751453633",
@@ -16491,7 +16626,9 @@
   "headline": "Vacant Lot for Sale in Leland, NC",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1177759751453633/map.jpg",
+  "map": true
  },
  {
   "id": "1177614228134852",
@@ -16514,7 +16651,9 @@
   "headline": "Anyone have land in Beaufort County, NC?",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1177614228134852/map.jpg",
+  "map": true
  },
  {
   "id": "1861589725289498",
@@ -16537,7 +16676,9 @@
   "headline": "Home on 10.48 acres in Cameron",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1861589725289498/map.jpg",
+  "map": true
  },
  {
   "id": "1177375501492058",
@@ -16562,7 +16703,9 @@
    "partly cleared"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1177375501492058/map.jpg",
+  "map": true
  },
  {
   "id": "1861303911984746",
@@ -16585,7 +16728,9 @@
   "headline": "Over 2 acres with NO CITY TAXES in Maysville \u2014 4 bedrooms all upstairs, gorgeous kitchen with center island \u2014",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1861303911984746/map.jpg",
+  "map": true
  },
  {
   "id": "1177227151506893",
@@ -16638,7 +16783,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1176907258205549/map.jpg",
+  "map": true
  },
  {
   "id": "1176777661551842",
@@ -16661,7 +16808,9 @@
   "headline": "10.50 Acres with 2 Homes For Sale By Owner",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1176777661551842/map.jpg",
+  "map": true
  },
  {
   "id": "1860769318704872",
@@ -16684,7 +16833,9 @@
   "headline": "Home on 67 acres in Gastonia",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1860769318704872/map.jpg",
+  "map": true
  },
  {
   "id": "1860726765375794",
@@ -16710,7 +16861,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1860726765375794/map.jpg",
+  "map": true
  },
  {
   "id": "1176628818233393",
@@ -16737,7 +16890,9 @@
    "perc tested"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1176628818233393/map.jpg",
+  "map": true
  },
  {
   "id": "2040629409934595",
@@ -16795,7 +16950,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1860560512059086/map.jpg",
+  "map": true
  },
  {
   "id": "1176524324910509",
@@ -16821,7 +16978,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1176524324910509/map.jpg",
+  "map": true
  },
  {
   "id": "1142264381496275",
@@ -16869,7 +17028,9 @@
   "headline": "Home on 0.34 acres in Lake Royale",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1859636055484865/map.jpg",
+  "map": true
  },
  {
   "id": "1859609158820888",
@@ -16917,7 +17078,9 @@
   "headline": "4 Acres on Pleasant Hill Rd \u2013 Trenton, NC (Jones Co.) \u2013 $65,000",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1175448705018071/map.jpg",
+  "map": true
  },
  {
   "id": "1175424065020535",
@@ -16944,7 +17107,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1175424065020535/map.jpg",
+  "map": true
  },
  {
   "id": "1175422448354030",
@@ -16969,7 +17134,9 @@
    "with a barn"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1175422448354030/map.jpg",
+  "map": true
  },
  {
   "id": "1175402568356018",
@@ -16995,7 +17162,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1175402568356018/map.jpg",
+  "map": true
  },
  {
   "id": "1174698668426408",
@@ -17022,7 +17191,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1174698668426408/map.jpg",
+  "map": true
  },
  {
   "id": "1858294778952326",
@@ -17132,7 +17303,9 @@
   "headline": "Fixer-upper on 2.45 acres in Supply \u2014 minutes from Holden Beach, brick fireplace, oversized 2-car garage \u2014 wan",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1858036762311461/map.jpg",
+  "map": true
  },
  {
   "id": "2037724400225096",
@@ -17184,7 +17357,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1857381582376979/map.jpg",
+  "map": true
  },
  {
   "id": "1857106459071158",
@@ -17211,7 +17386,9 @@
    "with pasture"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1857106459071158/map.jpg",
+  "map": true
  },
  {
   "id": "1857050319076772",
@@ -17240,7 +17417,9 @@
    "owner financing offered"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1857050319076772/map.jpg",
+  "map": true
  },
  {
   "id": "1139017505154296",
@@ -17290,7 +17469,9 @@
    "with creek frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1856893232425814/map.jpg",
+  "map": true
  },
  {
   "id": "1856889119092892",
@@ -17316,7 +17497,9 @@
    "with septic in place"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1856889119092892/map.jpg",
+  "map": true
  },
  {
   "id": "1856579325790538",
@@ -17349,7 +17532,9 @@
    "with septic in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1856579325790538/map.jpg",
+  "map": true
  },
  {
   "id": "1856554159126388",
@@ -17372,7 +17557,9 @@
   "headline": "Home for sale in Bryson City",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1856554159126388/map.jpg",
+  "map": true
  },
  {
   "id": "1856432622471875",
@@ -17395,7 +17582,9 @@
   "headline": "Home for sale in Wake Forest",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1856432622471875/map.jpg",
+  "map": true
  },
  {
   "id": "1856409395807531",
@@ -17466,7 +17655,9 @@
   "headline": "Home on 2 acres in Asheville",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1855988082516329/map.jpg",
+  "map": true
  },
  {
   "id": "2219837158572020",

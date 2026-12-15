@@ -21,6 +21,15 @@
     <a class="hero-cta" href="best-of-facebook-groups.html">★ Best of Those Listed by Owners in Social Media — this week's picks</a>
   </div>
 </section>
+<!-- Stats band: the figures below are pre-filled at build time and
+     refreshed on every load from stats.json, which card.py recomputes
+     from listings.json on each nightly pass. -->
+<section class="statband home-stats">
+  <div><span class="n" id="stListings">704</span><span class="l">Listings in the index</span></div>
+  <div><span class="n" id="stStates">7</span><span class="l">States covered</span></div>
+  <div><span class="n" id="stCounties">115</span><span class="l">Counties covered</span></div>
+  <div><span class="n" id="stOwner">100%</span><span class="l">Listed by their owners</span></div>
+</section>
 <div class="toolbar">
 <nav class="states" id="states">
   <button data-state="VA" class="on">Virginia</button>
@@ -73,7 +82,7 @@
       <a href="waterfront-land.html">Waterfront Land</a><a href="land-with-creek-or-pond.html">Creek or Pond</a><a href="land-with-utilities.html">Land With Utilities</a><a href="mountain-view-land.html">Mountain Views</a><a href="mountain-land-virginia.html">Mountain Land in Virginia</a><a href="hunting-land.html">Hunting Land</a><a href="farmland-for-sale.html">Farmland</a><a href="timberland-for-sale.html">Timberland</a><a href="recreational-land.html">Recreational Land</a><a href="land-to-build-on.html">Land to Build On</a>
     </div>
     <div><h4>Reading</h4>
-      <a href="best-of-facebook-groups.html">Best of Those Listed by Owners in Social Media</a><a href="best-of-archive.html">Roundup Archive</a><a href="articles.html">Articles &amp; Market Reports</a><a href="land-prices-virginia.html">What an Acre Costs in Virginia</a><a href="land-prices-north-carolina.html">What an Acre Costs in North Carolina</a><a href="houses-under-100k.html">Land With a House Under $100,000</a><a href="cheapest-land-by-the-acre.html">The Cheapest Land by the Acre</a><a href="price-drops.html">Price Drops</a><a href="about.html">About the Index</a>
+      <a href="best-of-facebook-groups.html">Best of Those Listed by Owners in Social Media</a><a href="best-of-archive.html">Roundup Archive</a><a href="articles.html">Articles &amp; Market Reports</a><a href="land-prices-virginia.html">What an Acre Costs in Virginia</a><a href="land-prices-north-carolina.html">What an Acre Costs in North Carolina</a><a href="houses-under-100k.html">Land With a House Under $100,000</a><a href="cheapest-land-by-the-acre.html">The Cheapest Land by the Acre</a><a href="price-drops.html">Price Drops</a><a href="about.html">About the Index</a><a href="privacy.html">Privacy Policy</a>
     </div>
   </div>
   <p class="foot-note">Listings are indexed from public posts; the date and forum on each entry say how fresh it is and where it came from. Locations are approximate where the post gave no street address. Always verify details with the seller.</p>
@@ -211,6 +220,12 @@ $('goAnchor').onclick = async () => {
 };
 ['maxDist', 'sort'].forEach(id => $(id).onchange = render);
 fetch('listings.json', { cache: 'no-store' }).then(r => r.json()).then(d => { LISTINGS = d; render(); });
+fetch('stats.json', { cache: 'no-store' }).then(r => r.json()).then(s => {
+  $('stListings').textContent = s.listings.toLocaleString();
+  $('stStates').textContent = s.states;
+  $('stCounties').textContent = s.counties;
+  $('stOwner').textContent = s.owner_listed_pct + '%';
+}).catch(() => {});
 </script>
 </body>
 </html>
