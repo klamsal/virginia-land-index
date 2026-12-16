@@ -1466,8 +1466,12 @@
   "headline": "Home on 0.19 acres in Fayetteville",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1074618058994999/map.jpg",
+  "images": [
+   "img/1074618058994999/1.jpg",
+   "img/1074618058994999/2.jpg",
+   "img/1074618058994999/3.jpg"
+  ],
+  "image": "img/1074618058994999/1.jpg",
   "map": true
  },
  {
@@ -1505,8 +1509,21 @@
    "perc tested"
   ],
   "state": "SC",
-  "images": [],
-  "image": "img/984741834500454/map.jpg",
+  "images": [
+   "img/984741834500454/1.jpg",
+   "img/984741834500454/10.jpg",
+   "img/984741834500454/11.jpg",
+   "img/984741834500454/12.jpg",
+   "img/984741834500454/2.jpg",
+   "img/984741834500454/3.jpg",
+   "img/984741834500454/4.jpg",
+   "img/984741834500454/5.jpg",
+   "img/984741834500454/6.jpg",
+   "img/984741834500454/7.jpg",
+   "img/984741834500454/8.jpg",
+   "img/984741834500454/9.jpg"
+  ],
+  "image": "img/984741834500454/1.jpg",
   "map": true
  },
  {
