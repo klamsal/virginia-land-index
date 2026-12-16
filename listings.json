@@ -403,8 +403,10 @@
    "wooded"
   ],
   "state": "VA",
-  "images": [],
-  "image": "img/1863693294668997/map.jpg",
+  "images": [
+   "img/1863693294668997/1.jpg"
+  ],
+  "image": "img/1863693294668997/1.jpg",
   "map": true
  },
  {
@@ -429,8 +431,13 @@
   "headline": "EVALUATING LAND IN NASH COUNTY?",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1880598303388640/map.jpg",
+  "images": [
+   "img/1880598303388640/1.jpg",
+   "img/1880598303388640/2.jpg",
+   "img/1880598303388640/3.jpg",
+   "img/1880598303388640/4.jpg"
+  ],
+  "image": "img/1880598303388640/1.jpg",
   "map": true
  },
  {
@@ -465,8 +472,10 @@
    "perc tested"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1196236596272615/map.jpg",
+  "images": [
+   "img/1196236596272615/1.jpg"
+  ],
+  "image": "img/1196236596272615/1.jpg",
   "map": true
  },
  {
@@ -557,8 +566,10 @@
   "headline": "HAMPTON ROADS WEEKLY HOUSING MARKET UPDATE | DECEMBER 14, 2026",
   "features": [],
   "state": "VA",
-  "images": [],
-  "image": "img/1863642738007386/map.jpg",
+  "images": [
+   "img/1863642738007386/1.jpg"
+  ],
+  "image": "img/1863642738007386/1.jpg",
   "map": true
  },
  {
@@ -585,8 +596,10 @@
    "wooded"
   ],
   "state": "VA",
-  "images": [],
-  "image": "img/1863638864674440/map.jpg",
+  "images": [
+   "img/1863638864674440/1.jpg"
+  ],
+  "image": "img/1863638864674440/1.jpg",
   "map": true
  },
  {
@@ -611,8 +624,10 @@
   "headline": "Home on 6 acres in Suffolk",
   "features": [],
   "state": "VA",
-  "images": [],
-  "image": "img/1863637051341288/map.jpg",
+  "images": [
+   "img/1863637051341288/1.jpg"
+  ],
+  "image": "img/1863637051341288/1.jpg",
   "map": true
  },
  {
@@ -640,8 +655,13 @@
    "partly cleared"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1196192419610366/map.jpg",
+  "images": [
+   "img/1196192419610366/1.jpg",
+   "img/1196192419610366/2.jpg",
+   "img/1196192419610366/3.jpg",
+   "img/1196192419610366/4.jpg"
+  ],
+  "image": "img/1196192419610366/1.jpg",
   "map": true
  },
  {
@@ -694,8 +714,17 @@
    "owner financing offered"
   ],
   "state": "VA",
-  "images": [],
-  "image": "img/1863603224678004/map.jpg",
+  "images": [
+   "img/1863603224678004/1.jpg",
+   "img/1863603224678004/2.jpg",
+   "img/1863603224678004/3.jpg",
+   "img/1863603224678004/4.jpg",
+   "img/1863603224678004/5.jpg",
+   "img/1863603224678004/6.jpg",
+   "img/1863603224678004/7.jpg",
+   "img/1863603224678004/8.jpg"
+  ],
+  "image": "img/1863603224678004/1.jpg",
   "map": true
  },
  {
@@ -756,7 +785,10 @@
   "headline": "403 Lodge Road Callao Va $300,000",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [
+   "img/1863585391346454/1.jpg"
+  ],
+  "image": "img/1863585391346454/1.jpg"
  },
  {
   "id": "1135564702778347",
@@ -782,7 +814,37 @@
    "with pasture"
   ],
   "state": "VA",
-  "images": []
+  "images": [
+   "img/1135564702778347/1.jpg",
+   "img/1135564702778347/10.jpg",
+   "img/1135564702778347/11.jpg",
+   "img/1135564702778347/12.jpg",
+   "img/1135564702778347/13.jpg",
+   "img/1135564702778347/14.jpg",
+   "img/1135564702778347/15.jpg",
+   "img/1135564702778347/16.jpg",
+   "img/1135564702778347/17.jpg",
+   "img/1135564702778347/18.jpg",
+   "img/1135564702778347/19.jpg",
+   "img/1135564702778347/2.jpg",
+   "img/1135564702778347/20.jpg",
+   "img/1135564702778347/21.jpg",
+   "img/1135564702778347/22.jpg",
+   "img/1135564702778347/23.jpg",
+   "img/1135564702778347/24.jpg",
+   "img/1135564702778347/25.jpg",
+   "img/1135564702778347/26.jpg",
+   "img/1135564702778347/27.jpg",
+   "img/1135564702778347/28.jpg",
+   "img/1135564702778347/3.jpg",
+   "img/1135564702778347/4.jpg",
+   "img/1135564702778347/5.jpg",
+   "img/1135564702778347/6.jpg",
+   "img/1135564702778347/7.jpg",
+   "img/1135564702778347/8.jpg",
+   "img/1135564702778347/9.jpg"
+  ],
+  "image": "img/1135564702778347/1.jpg"
  },
  {
   "id": "1074772388979566",
@@ -834,8 +896,22 @@
    "partly cleared"
   ],
   "state": "GA",
-  "images": [],
-  "image": "img/1835294111070680/map.jpg",
+  "images": [
+   "img/1835294111070680/1.jpg",
+   "img/1835294111070680/10.jpg",
+   "img/1835294111070680/11.jpg",
+   "img/1835294111070680/12.jpg",
+   "img/1835294111070680/13.jpg",
+   "img/1835294111070680/2.jpg",
+   "img/1835294111070680/3.jpg",
+   "img/1835294111070680/4.jpg",
+   "img/1835294111070680/5.jpg",
+   "img/1835294111070680/6.jpg",
+   "img/1835294111070680/7.jpg",
+   "img/1835294111070680/8.jpg",
+   "img/1835294111070680/9.jpg"
+  ],
+  "image": "img/1835294111070680/1.jpg",
   "map": true
  },
  {
@@ -860,7 +936,10 @@
   "headline": "Renovated with a 3 car garage! 1928 Lake Road Lottsburg Va only $270,000! Near boat marina!",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [
+   "img/1863570658014594/1.jpg"
+  ],
+  "image": "img/1863570658014594/1.jpg"
  },
  {
   "id": "1863564881348505",
@@ -935,8 +1014,10 @@
    "perc tested"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1196130096283265/map.jpg",
+  "images": [
+   "img/1196130096283265/1.jpg"
+  ],
+  "image": "img/1196130096283265/1.jpg",
   "map": true
  },
  {
@@ -964,8 +1045,10 @@
    "perc tested"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1074755495647922/map.jpg",
+  "images": [
+   "img/1074755495647922/1.jpg"
+  ],
+  "image": "img/1074755495647922/1.jpg",
   "map": true
  },
  {
@@ -1050,8 +1133,13 @@
    "owner financing offered"
   ],
   "state": "VA",
-  "images": [],
-  "image": "img/3852417421591214/map.jpg",
+  "images": [
+   "img/3852417421591214/1.jpg",
+   "img/3852417421591214/2.jpg",
+   "img/3852417421591214/3.jpg",
+   "img/3852417421591214/4.jpg"
+  ],
+  "image": "img/3852417421591214/1.jpg",
   "map": true
  },
  {
@@ -1104,8 +1192,26 @@
    "wooded"
   ],
   "state": "VA",
-  "images": [],
-  "image": "img/2403510607155456/map.jpg",
+  "images": [
+   "img/2403510607155456/1.jpg",
+   "img/2403510607155456/10.jpg",
+   "img/2403510607155456/11.jpg",
+   "img/2403510607155456/12.jpg",
+   "img/2403510607155456/13.jpg",
+   "img/2403510607155456/14.jpg",
+   "img/2403510607155456/15.jpg",
+   "img/2403510607155456/16.jpg",
+   "img/2403510607155456/17.jpg",
+   "img/2403510607155456/2.jpg",
+   "img/2403510607155456/3.jpg",
+   "img/2403510607155456/4.jpg",
+   "img/2403510607155456/5.jpg",
+   "img/2403510607155456/6.jpg",
+   "img/2403510607155456/7.jpg",
+   "img/2403510607155456/8.jpg",
+   "img/2403510607155456/9.jpg"
+  ],
+  "image": "img/2403510607155456/1.jpg",
   "map": true
  },
  {
@@ -1139,8 +1245,27 @@
    "wooded"
   ],
   "state": "SC",
-  "images": [],
-  "image": "img/984768634497774/map.jpg",
+  "images": [
+   "img/984768634497774/1.jpg",
+   "img/984768634497774/10.jpg",
+   "img/984768634497774/11.jpg",
+   "img/984768634497774/12.jpg",
+   "img/984768634497774/13.jpg",
+   "img/984768634497774/14.jpg",
+   "img/984768634497774/15.jpg",
+   "img/984768634497774/16.jpg",
+   "img/984768634497774/17.jpg",
+   "img/984768634497774/18.jpg",
+   "img/984768634497774/2.jpg",
+   "img/984768634497774/3.jpg",
+   "img/984768634497774/4.jpg",
+   "img/984768634497774/5.jpg",
+   "img/984768634497774/6.jpg",
+   "img/984768634497774/7.jpg",
+   "img/984768634497774/8.jpg",
+   "img/984768634497774/9.jpg"
+  ],
+  "image": "img/984768634497774/1.jpg",
   "map": true
  },
  {
@@ -1169,8 +1294,10 @@
    "fenced"
   ],
   "state": "VA",
-  "images": [],
-  "image": "img/1770852021054939/map.jpg",
+  "images": [
+   "img/1770852021054939/1.jpg"
+  ],
+  "image": "img/1770852021054939/1.jpg",
   "map": true
  },
  {
@@ -10963,8 +11090,10 @@
   "headline": "ATTENTION LANDOWNERS & FARMERS",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/2053713535292849/map.jpg",
+  "images": [
+   "img/2053713535292849/1.jpg"
+  ],
+  "image": "img/2053713535292849/1.jpg",
   "map": true
  },
  {
@@ -11229,8 +11358,29 @@
   "headline": "Home for sale in Charlotte",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/989239173954202/map.jpg",
+  "images": [
+   "img/989239173954202/1.jpg",
+   "img/989239173954202/10.jpg",
+   "img/989239173954202/11.jpg",
+   "img/989239173954202/12.jpg",
+   "img/989239173954202/13.jpg",
+   "img/989239173954202/14.jpg",
+   "img/989239173954202/15.jpg",
+   "img/989239173954202/16.jpg",
+   "img/989239173954202/17.jpg",
+   "img/989239173954202/18.jpg",
+   "img/989239173954202/19.jpg",
+   "img/989239173954202/2.jpg",
+   "img/989239173954202/20.jpg",
+   "img/989239173954202/3.jpg",
+   "img/989239173954202/4.jpg",
+   "img/989239173954202/5.jpg",
+   "img/989239173954202/6.jpg",
+   "img/989239173954202/7.jpg",
+   "img/989239173954202/8.jpg",
+   "img/989239173954202/9.jpg"
+  ],
+  "image": "img/989239173954202/1.jpg",
   "map": true
  },
  {
@@ -11773,8 +11923,13 @@
   "headline": "Home on 13.14 acres in Jacksonville",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1873844987397305/map.jpg",
+  "images": [
+   "img/1873844987397305/1.jpg",
+   "img/1873844987397305/2.jpg",
+   "img/1873844987397305/3.jpg",
+   "img/1873844987397305/4.jpg"
+  ],
+  "image": "img/1873844987397305/1.jpg",
   "map": true
  },
  {
