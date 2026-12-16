@@ -3213,7 +3213,7 @@
   "posted": 1797263288,
   "forum": "NC Off-Market Land Deals",
   "url": "https://facebook.com/groups/803743792749095/permalink/1073475362442602/",
-  "headline": "Hey Everyone!",
+  "headline": "100 acres in Location not stated",
   "features": [],
   "state": "NC",
   "images": [],
@@ -6912,8 +6912,13 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": [],
-  "image": "img/1070267952763343/map.jpg",
+  "images": [
+   "img/1070267952763343/1.jpg",
+   "img/1070267952763343/2.jpg",
+   "img/1070267952763343/3.jpg",
+   "img/1070267952763343/4.jpg"
+  ],
+  "image": "img/1070267952763343/1.jpg",
   "map": true
  },
  {
@@ -12585,7 +12590,7 @@
   "posted": 1796631603,
   "forum": null,
   "url": "https://facebook.com/groups/2466354610434638/permalink/2738483246555105/",
-  "headline": "Hello, I'm a newbie to this group. I'm looking for land in and around WV, Virginia, NC.",
+  "headline": "7.2 acres in Jonesville",
   "features": [],
   "state": "VA",
   "images": [],
@@ -12610,7 +12615,7 @@
   "posted": 1796631603,
   "forum": " (comment)",
   "url": "https://facebook.com/groups/2466354610434638/permalink/2738483246555105/",
-  "headline": "Welcome April! Two owner-financed ones in that area: a 7.2-acre mountain homesite near the Blue Ridge Parkway",
+  "headline": "7.2 acres in Fancy Gap",
   "features": [],
   "state": "VA",
   "images": [],
@@ -16617,7 +16622,7 @@
   "posted": 1796046283,
   "forum": "North Carolina Land and Farms For Sale",
   "url": "https://facebook.com/groups/321448383751445/permalink/1179423254620616/",
-  "headline": "Hi everyone! Looking for 20+ acres in Rowan county or Davidson county North Carolina. If there is a live able",
+  "headline": "75 acres in Rowan",
   "features": [],
   "state": "NC",
   "images": [],

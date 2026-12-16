@@ -1,6 +1,6 @@
 # Land by Owners
 
-> An index of land and country homes listed for sale by their owners in social media land groups, collected nightly and published with asking prices, price per acre, post dates, and links to the original posts. Coverage: Virginia, North Carolina, Georgia, South Carolina, Kentucky, Tennessee, and West Virginia. Figures below are as of December 15, 2026.
+> An index of land and country homes listed for sale by their owners in social media land groups, collected nightly and published with asking prices, price per acre, post dates, and links to the original posts. Coverage: the southeastern United States — Virginia, North Carolina, Georgia, South Carolina, Tennessee, Kentucky, and West Virginia. Figures below are as of December 15, 2026.
 
 ## What this site is
 
