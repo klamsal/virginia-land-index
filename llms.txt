@@ -1,6 +1,6 @@
 # Land by Owners
 
-> A database of land and country homes listed for sale by their owners in social media land groups, collected nightly and published with asking prices, price per acre, post dates, and links to the original posts. Coverage: the southeastern United States — Virginia, North Carolina, Georgia, South Carolina, Tennessee, Kentucky, and West Virginia. Figures below are as of December 15, 2026.
+> A database of land and country homes listed for sale by their owners in social media land groups, collected nightly and published with asking prices, price per acre, post dates, and links to the original posts. Coverage: the southeastern United States — Virginia, North Carolina, Georgia, South Carolina, Tennessee, Kentucky, and West Virginia. Figures below are as of December 16, 2026.
 
 ## What this site is
 
@@ -8,26 +8,49 @@
 - Prices, acreage, and terms are the sellers' own statements. The database computes arithmetic (price per acre, medians, distances) and preserves provenance (date, group, original post); it does not verify property facts, and a listed parcel may already be sold.
 - Listings accumulate and are not removed for age; the date on each entry states the freshness of the underlying post.
 
-## Collection, as of December 15, 2026
+## Collection, as of December 16, 2026
 
-- Total listings: 704 (North Carolina 312, Virginia 204, Georgia 82, South Carolina 42, Kentucky 32, Tennessee 28, West Virginia 4)
-- Listings in 115 counties; researched county profiles are published on the county pages
-- Median asking price per acre, computed over the priced parcels with acreage in the collection: $24,812 per acre overall (413 parcels); Virginia $17,544 (103 parcels); North Carolina $29,268 (195 parcels); Georgia $19,684 (50 parcels)
-- Listings stating seller (owner) financing: 43
+- Total listings: 772 (North Carolina 330, Virginia 219, Georgia 89, Tennessee 60, South Carolina 50, Kentucky 20, West Virginia 4), representing 724 unique parcels — repeat posts of the same parcel, identified by the MLS number the post states, are counted once in the site's statistics.
+- Researched profiles are published for 437 counties across the seven states (farms, land use, climate, attractions, and places to stay), on the county pages.
+- Median asking price per acre, computed over the unique parcels that state both a price and an acreage: $29,634 per acre. State medians and county figures are on the Southeast Land Price Snapshot; medians are shown only where at least five priced parcels support them.
+- Parcels whose sellers offer owner financing: 47 (6.5% of unique parcels).
+- Parcels posted with no asking price at all: 23.6% of unique parcels — in this market the price is often settled in the comment thread or by phone.
 
 ## Key data pages
 
+- Southeast Land Price Snapshot — the citable monthly figures: state medians, the cheapest counties with enough data to rank, owner-financing and no-price shares, and a how-to-cite block: https://landbyowners.com/southeast-land-price-snapshot.html
 - Data and methodology — definitions for every computed figure, collection method, and citation guidance: https://landbyowners.com/data-and-methodology.html
 - Land prices in Virginia (median price per acre and county figures): https://landbyowners.com/land-prices-virginia.html
 - Land prices in North Carolina: https://landbyowners.com/land-prices-north-carolina.html
 - Owner-financed land (parcels whose sellers state financing terms): https://landbyowners.com/owner-financed-land.html
-- County pages with researched profiles (farms, land use, climate, attractions, staying there): linked from the state pages, e.g. https://landbyowners.com/va-land.html and https://landbyowners.com/nc-land.html
+- County pages with researched profiles (farms, land use, climate, attractions, staying there): linked from the state pages, e.g. https://landbyowners.com/va-land.html and https://landbyowners.com/nc-land.html — all 437 counties are browsable from https://landbyowners.com/counties.html
+- The Land Glossary — 126 land terms defined, each with why it matters and, where the rule is state-shaped, the state note: https://landbyowners.com/glossary.html
 - What buyers are asking (questions drawn from the comment threads on sellers' posts): https://landbyowners.com/articles/what-buyers-are-asking.html
-- Weekly roundup of hand-picked owner listings: https://landbyowners.com/best-of-facebook-groups.html
+- Weekly roundup of hand-picked owner listings ("Best of Those Listed by Owners in Social Media"): https://landbyowners.com/best-of-facebook-groups.html
+- Submit or correct a listing — owners can add their own post to the database, or ask for a correction or removal, free: https://landbyowners.com/submit.html
+- Listed-in-the-database badge — a badge sellers and bloggers can embed to show a parcel is in the database: https://landbyowners.com/badge.html
 - About the database: https://landbyowners.com/about.html
+
+## Recent articles (December 2026)
+
+- Marketing Land For Sale By Owner: What Actually Works — how by-owner land sellers reach buyers, from the database's own evidence: https://landbyowners.com/articles/marketing-land-for-sale-by-owner.html
+- How to Tell If a By-Owner Land Seller Is Real — seller impersonation and vacant-land scams, and the checks that catch them: https://landbyowners.com/articles/how-to-tell-if-a-land-seller-is-real.html
+- Why the Cheapest Land Is Cheap — the cheapest parcels in the database compared with the rest, disclosure by disclosure: https://landbyowners.com/articles/why-the-cheapest-land-is-cheap.html
+- How to Make an Offer on Land Someone Is Selling Themselves: https://landbyowners.com/articles/how-to-make-an-offer-on-land.html
+- Can You Put a Manufactured Home on Land You Buy?: https://landbyowners.com/articles/can-you-put-a-manufactured-home-on-land.html
+- Can You Sell Part of Your Land? Subdivision, Splits, and Development Rights: https://landbyowners.com/articles/can-you-sell-part-of-your-land.html
+- What a "We Buy Land" Company Actually Pays — and When Taking the Offer Is Right: https://landbyowners.com/articles/should-you-sell-to-a-we-buy-land-company.html
+- Before You Sell Wooded Land: What the Timber on It Is Worth: https://landbyowners.com/articles/what-is-my-timber-worth.html
+- The Land Failed Its Perc Test. What Now?: https://landbyowners.com/articles/land-failed-perc-test.html
+- Got a Solar or Cell-Tower Lease Offer? Read the Option Agreement First: https://landbyowners.com/articles/solar-or-cell-tower-lease-offer.html
+- Buying Land With a Power Line or Pipeline Across It: https://landbyowners.com/articles/buying-land-with-a-utility-easement.html
+- Buying Land Together: Splitting a Purchase With Family or Friends: https://landbyowners.com/articles/buying-land-with-family-or-friends.html
+- What Vacant Land Costs You Every Year You Own It: https://landbyowners.com/articles/cost-of-owning-vacant-land.html
+- The full article library: https://landbyowners.com/articles.html
 
 ## Definitions
 
 - Price per acre: the seller's asking price divided by the stated acreage, computed only where both are stated.
 - Median price per acre for a geography: the median of those per-acre figures over the priced parcels with acreage collected in that geography, as of the date stated on the reporting page. Asking prices in this collection only — not closed sales.
 - Owner financing: recorded when the seller's post or its comment thread states that the seller offers financing.
+- Unique parcel: repeat posts of the same property, identified by the MLS number stated in the post, counted once in statistics; each post still has its own listing page.
