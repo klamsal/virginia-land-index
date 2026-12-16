@@ -1,11 +1,11 @@
 # Land by Owners
 
-> An index of land and country homes listed for sale by their owners in social media land groups, collected nightly and published with asking prices, price per acre, post dates, and links to the original posts. Coverage: the southeastern United States — Virginia, North Carolina, Georgia, South Carolina, Tennessee, Kentucky, and West Virginia. Figures below are as of December 15, 2026.
+> A database of land and country homes listed for sale by their owners in social media land groups, collected nightly and published with asking prices, price per acre, post dates, and links to the original posts. Coverage: the southeastern United States — Virginia, North Carolina, Georgia, South Carolina, Tennessee, Kentucky, and West Virginia. Figures below are as of December 15, 2026.
 
 ## What this site is
 
 - Listings are collected from postings made by sellers in social media land groups (principally Facebook land groups). Each entry records the seller's asking price, acreage, and stated location, the date of the post, the group it appeared in, and a link to the original post.
-- Prices, acreage, and terms are the sellers' own statements. The index computes arithmetic (price per acre, medians, distances) and preserves provenance (date, group, original post); it does not verify property facts, and a listed parcel may already be sold.
+- Prices, acreage, and terms are the sellers' own statements. The database computes arithmetic (price per acre, medians, distances) and preserves provenance (date, group, original post); it does not verify property facts, and a listed parcel may already be sold.
 - Listings accumulate and are not removed for age; the date on each entry states the freshness of the underlying post.
 
 ## Collection, as of December 15, 2026
@@ -24,7 +24,7 @@
 - County pages with researched profiles (farms, land use, climate, attractions, staying there): linked from the state pages, e.g. https://landbyowners.com/va-land.html and https://landbyowners.com/nc-land.html
 - What buyers are asking (questions drawn from the comment threads on sellers' posts): https://landbyowners.com/articles/what-buyers-are-asking.html
 - Weekly roundup of hand-picked owner listings: https://landbyowners.com/best-of-facebook-groups.html
-- About the index: https://landbyowners.com/about.html
+- About the database: https://landbyowners.com/about.html
 
 ## Definitions
 
