@@ -26,7 +26,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865667887804871/map.jpg",
+  "map": true
  },
  {
   "id": "1882615849853552",
@@ -64,7 +66,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1882615849853552/map.jpg",
+  "map": true
  },
  {
   "id": "1198251449404463",
@@ -95,7 +99,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1198251449404463/map.jpg",
+  "map": true
  },
  {
   "id": "2405797930260057",
@@ -133,7 +139,9 @@
    "wooded"
   ],
   "state": "KY",
-  "images": []
+  "images": [],
+  "image": "img/2405797930260057/map.jpg",
+  "map": true
  },
  {
   "id": "1865659474472379",
@@ -160,7 +168,9 @@
   "headline": "Come for the 11.56 acres \ud83c\udf33and take a look at what\u2019s out back. \u2600\ufe0f",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865659474472379/map.jpg",
+  "map": true
  },
  {
   "id": "1198243109405297",
@@ -187,7 +197,9 @@
   "headline": "I have a double lot that can be subdivided in Mount Airy North Carolina I\u2019m selling for $52,500. Price is flex",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1198243109405297/map.jpg",
+  "map": true
  },
  {
   "id": "1773088254164649",
@@ -216,7 +228,9 @@
    "partly cleared"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1773088254164649/map.jpg",
+  "map": true
  },
  {
   "id": "2988193938183099",
@@ -246,7 +260,9 @@
    "with road frontage"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2988193938183099/map.jpg",
+  "map": true
  },
  {
   "id": "1076829718773833",
@@ -273,7 +289,9 @@
   "headline": "Double lot in Mount Airy for $52,500",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1076829718773833/map.jpg",
+  "map": true
  },
  {
   "id": "2061180814546121",
@@ -303,7 +321,9 @@
    "with a barn"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/2061180814546121/map.jpg",
+  "map": true
  },
  {
   "id": "1865630374475289",
@@ -334,7 +354,9 @@
    "with pasture"
   ],
   "state": "MD",
-  "images": []
+  "images": [],
+  "image": "img/1865630374475289/map.jpg",
+  "map": true
  },
  {
   "id": "2988159624853197",
@@ -361,7 +383,9 @@
   "headline": "JUST LISTED! 5.04 ACRES NEAR BUGGS ISLAND LAKE!",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2988159624853197/map.jpg",
+  "map": true
  },
  {
   "id": "1198206739408934",
@@ -394,7 +418,9 @@
    "fenced"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1198206739408934/map.jpg",
+  "map": true
  },
  {
   "id": "1076790462111092",
@@ -421,7 +447,9 @@
   "headline": "SHARING A LAND LISTING",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1076790462111092/map.jpg",
+  "map": true
  },
  {
   "id": "1882557126526091",
@@ -451,7 +479,9 @@
    "partly cleared"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1882557126526091/map.jpg",
+  "map": true
  },
  {
   "id": "1865610864477240",
@@ -478,7 +508,9 @@
   "headline": "THE GIFT OF A NEW HOME AT A GREAT PRICE!",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865610864477240/map.jpg",
+  "map": true
  },
  {
   "id": "2405737970266053",
@@ -507,7 +539,9 @@
    "wooded"
   ],
   "state": "KY",
-  "images": []
+  "images": [],
+  "image": "img/2405737970266053/map.jpg",
+  "map": true
  },
  {
   "id": "1487399556131438",
@@ -536,7 +570,9 @@
    "wooded"
   ],
   "state": "KY",
-  "images": []
+  "images": [],
+  "image": "img/1487399556131438/map.jpg",
+  "map": true
  },
  {
   "id": "1865600194478307",
@@ -570,7 +606,9 @@
   "headline": "Home for sale in West Columbia",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865600194478307/map.jpg",
+  "map": true
  },
  {
   "id": "2294319204462546",
@@ -601,7 +639,9 @@
    "with septic in place"
   ],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/2294319204462546/map.jpg",
+  "map": true
  },
  {
   "id": "1487385529466174",
@@ -630,7 +670,9 @@
    "fenced"
   ],
   "state": "KY",
-  "images": []
+  "images": [],
+  "image": "img/1487385529466174/map.jpg",
+  "map": true
  },
  {
   "id": "1865585341146459",
@@ -659,7 +701,9 @@
    "with a pond"
   ],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/1865585341146459/map.jpg",
+  "map": true
  },
  {
   "id": "1865584717813188",
@@ -686,7 +730,9 @@
   "headline": "399,900 + 3% SELLER CREDIT!",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865584717813188/map.jpg",
+  "map": true
  },
  {
   "id": "1865578047813855",
@@ -715,7 +761,9 @@
    "fenced"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865578047813855/map.jpg",
+  "map": true
  },
  {
   "id": "1865559534482373",
@@ -744,7 +792,9 @@
    "wooded"
   ],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/1865559534482373/map.jpg",
+  "map": true
  },
  {
   "id": "1198140102748931",
@@ -777,7 +827,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1198140102748931/map.jpg",
+  "map": true
  },
  {
   "id": "1076696272120511",
@@ -807,7 +859,9 @@
    "with septic in place"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1076696272120511/map.jpg",
+  "map": true
  },
  {
   "id": "1882462079868929",
@@ -837,7 +891,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1882462079868929/map.jpg",
+  "map": true
  },
  {
   "id": "1865518234486503",
@@ -864,7 +920,9 @@
   "headline": "Home for sale in McDonough",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865518234486503/map.jpg",
+  "map": true
  },
  {
   "id": "1865516617819998",
@@ -925,7 +983,9 @@
   "headline": "Home for sale in Duluth",
   "features": [],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/2652335448605139/map.jpg",
+  "map": true
  },
  {
   "id": "1865497954488531",
@@ -955,7 +1015,9 @@
    "fenced"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865497954488531/map.jpg",
+  "map": true
  },
  {
   "id": "2988006778201815",
@@ -984,7 +1046,9 @@
    "with creek frontage"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2988006778201815/map.jpg",
+  "map": true
  },
  {
   "id": "1865483261156667",
@@ -1078,7 +1142,9 @@
    "wooded"
   ],
   "state": "WV",
-  "images": []
+  "images": [],
+  "image": "img/2987989741536852/map.jpg",
+  "map": true
  },
  {
   "id": "1865472747824385",
@@ -1105,7 +1171,9 @@
   "headline": "Home for sale in Clifton",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865472747824385/map.jpg",
+  "map": true
  },
  {
   "id": "2405597603613423",
@@ -1136,7 +1204,9 @@
    "fenced"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2405597603613423/map.jpg",
+  "map": true
  },
  {
   "id": "1198046242758317",
@@ -1178,7 +1248,9 @@
    "with road frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1198046242758317/map.jpg",
+  "map": true
  },
  {
   "id": "1882392403209230",
@@ -1207,7 +1279,9 @@
    "fenced"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1882392403209230/map.jpg",
+  "map": true
  },
  {
   "id": "1837138947552863",
@@ -1236,7 +1310,9 @@
    "with a barn"
   ],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/1837138947552863/map.jpg",
+  "map": true
  },
  {
   "id": "2652256715279679",
@@ -1292,7 +1368,9 @@
    "with a pond"
   ],
   "state": "KY",
-  "images": []
+  "images": [],
+  "image": "img/2405547010285149/map.jpg",
+  "map": true
  },
  {
   "id": "2294135531147580",
@@ -1325,7 +1403,9 @@
    "perc tested"
   ],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/2294135531147580/map.jpg",
+  "map": true
  },
  {
   "id": "1837105064222918",
@@ -1359,7 +1439,9 @@
   "headline": "This little guest house has a story. \ud83d\udc9b Back when Lion Gate Farm hosted weddings, it was part of the venue. Tod",
   "features": [],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/1837105064222918/map.jpg",
+  "map": true
  },
  {
   "id": "29662166666733663",
@@ -1390,7 +1472,9 @@
    "owner financing offered"
   ],
   "state": "TN",
-  "images": []
+  "images": [],
+  "image": "img/29662166666733663/map.jpg",
+  "map": true
  },
  {
   "id": "1865377471167246",
@@ -1419,7 +1503,9 @@
    "partly cleared"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865377471167246/map.jpg",
+  "map": true
  },
  {
   "id": "1865366701168323",
@@ -1449,7 +1535,9 @@
    "fenced"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1865366701168323/map.jpg",
+  "map": true
  },
  {
   "id": "1865364194501907",
@@ -1537,7 +1625,9 @@
   "headline": "Lot for sale in York, SC",
   "features": [],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/986526127655358/map.jpg",
+  "map": true
  },
  {
   "id": "2060890437908492",
@@ -1569,7 +1659,9 @@
    "with a spring"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/2060890437908492/map.jpg",
+  "map": true
  },
  {
   "id": "1076483635475108",
@@ -1598,7 +1690,9 @@
    "partly cleared"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1076483635475108/map.jpg",
+  "map": true
  },
  {
   "id": "3267100900149541",
@@ -1632,7 +1726,9 @@
   "headline": "LAND FOR SALE | SIMPSONVILLE, SC",
   "features": [],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/3267100900149541/map.jpg",
+  "map": true
  },
  {
   "id": "1882219573226513",
@@ -1688,7 +1784,9 @@
   "headline": "Home for sale in Bunnlevel North Carolina",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1197878272775114/map.jpg",
+  "map": true
  },
  {
   "id": "1076470675476404",
@@ -1715,7 +1813,9 @@
   "headline": "Home for sale in Bunnlevel North Carolina",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1076470675476404/map.jpg",
+  "map": true
  },
  {
   "id": "1882173753231095",
@@ -1742,7 +1842,9 @@
   "headline": "Home on 3.57 acres in Hubert",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1882173753231095/map.jpg",
+  "map": true
  },
  {
   "id": "1864801034558223",
@@ -1905,7 +2007,9 @@
   "headline": "Looking for around 100 acres or more in Halifax or Mecklenburg counties",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2987108188291674/map.jpg",
+  "map": true
  },
  {
   "id": "1864724877899172",
@@ -2451,7 +2555,9 @@
    "fenced"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/3250066708513593/map.jpg",
+  "map": true
  },
  {
   "id": "1075815628875242",
@@ -3422,7 +3528,9 @@
    "with pasture"
   ],
   "state": "TN",
-  "images": []
+  "images": [],
+  "image": "img/3249842651869332/map.jpg",
+  "map": true
  },
  {
   "id": "3371208623080068",
@@ -4912,7 +5020,9 @@
   "headline": "Home for sale in Hilton Head",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1880602456721558/map.jpg",
+  "map": true
  },
  {
   "id": "1863693294668997",
@@ -5316,7 +5426,9 @@
    "with pasture"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2985805885088571/map.jpg",
+  "map": true
  },
  {
   "id": "2985799931755833",
@@ -13473,7 +13585,9 @@
   "headline": "SHARING A LAND LISTING",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1876029043845566/map.jpg",
+  "map": true
  },
  {
   "id": "1070367229420082",
@@ -26705,7 +26819,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1857999638981840/map.jpg",
+  "map": true
  },
  {
   "id": "2037724400225096",
@@ -29418,7 +29534,9 @@
    "perc tested"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1806615724120232/map.jpg",
+  "map": true
  },
  {
   "id": "3155080664684899",
