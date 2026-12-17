@@ -26,7 +26,15 @@
   "state": "VA",
   "images": [
    "img/1864801034558223/1.jpg",
-   "img/1864801034558223/3.jpg"
+   "img/1864801034558223/10.jpg",
+   "img/1864801034558223/2.jpg",
+   "img/1864801034558223/3.jpg",
+   "img/1864801034558223/4.jpg",
+   "img/1864801034558223/5.jpg",
+   "img/1864801034558223/6.jpg",
+   "img/1864801034558223/7.jpg",
+   "img/1864801034558223/8.jpg",
+   "img/1864801034558223/9.jpg"
   ],
   "image": "img/1864801034558223/1.jpg"
  },
@@ -82,7 +90,11 @@
   "headline": "2.30 Acres for sale (Shannondale off Gate 1)",
   "features": [],
   "state": "WV",
-  "images": []
+  "images": [
+   "img/2987146698287823/1.jpg"
+  ],
+  "image": "img/2987146698287823/1.jpg",
+  "map": true
  },
  {
   "id": "2404858900353960",
@@ -119,7 +131,11 @@
    "with a barn"
   ],
   "state": "GA",
-  "images": []
+  "images": [
+   "img/2404858900353960/1.jpg"
+  ],
+  "image": "img/2404858900353960/1.jpg",
+  "map": true
  },
  {
   "id": "1864724877899172",
@@ -173,7 +189,9 @@
   "headline": "SHARING A LAND LISTING",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1197319796164295/map.jpg",
+  "map": true
  },
  {
   "id": "1864715777900082",
@@ -290,7 +308,9 @@
    "perc tested"
   ],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/1187830790395621/map.jpg",
+  "map": true
  },
  {
   "id": "2404803163692867",
@@ -319,7 +339,9 @@
    "fenced"
   ],
   "state": "KY",
-  "images": []
+  "images": [],
+  "image": "img/2404803163692867/map.jpg",
+  "map": true
  },
  {
   "id": "2293393194555147",
@@ -349,7 +371,9 @@
    "wooded"
   ],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/2293393194555147/map.jpg",
+  "map": true
  },
  {
   "id": "3266273966898901",
@@ -378,7 +402,9 @@
    "with pasture"
   ],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/3266273966898901/map.jpg",
+  "map": true
  },
  {
   "id": "1864678474570479",
@@ -405,7 +431,9 @@
   "headline": "NEW PHOTOS! Fully renovated with a chef's kitchen in Virginia Beach \u2728",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864678474570479/map.jpg",
+  "map": true
  },
  {
   "id": "1864677194570607",
@@ -432,7 +460,9 @@
   "headline": "Home for sale in Hampton",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864677194570607/map.jpg",
+  "map": true
  },
  {
   "id": "1864675621237431",
@@ -459,7 +489,9 @@
   "headline": "Home for sale in Chesapeake",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864675621237431/map.jpg",
+  "map": true
  },
  {
   "id": "3854044754761814",
@@ -490,7 +522,9 @@
    "owner financing offered"
   ],
   "state": "TN",
-  "images": []
+  "images": [],
+  "image": "img/3854044754761814/map.jpg",
+  "map": true
  },
  {
   "id": "1864657574572569",
@@ -517,7 +551,9 @@
   "headline": "Home for sale in Alexandria",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864657574572569/map.jpg",
+  "map": true
  },
  {
   "id": "1881576273290843",
@@ -546,7 +582,9 @@
    "partly cleared"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1881576273290843/map.jpg",
+  "map": true
  },
  {
   "id": "1075815628875242",
@@ -580,7 +618,9 @@
   "headline": "Fayetteville double lot $42,500 800k build potential",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1075815628875242/map.jpg",
+  "map": true
  },
  {
   "id": "1197225889507019",
@@ -607,7 +647,9 @@
   "headline": "I have a double lot that can be subdivided in Fayetteville North Carolina I\u2019m selling for $42,500. After build",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1197225889507019/map.jpg",
+  "map": true
  },
  {
   "id": "1864630691241924",
@@ -634,7 +676,9 @@
   "headline": "Home on 0.09 acres in HOPEWELL",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864630691241924/map.jpg",
+  "map": true
  },
  {
   "id": "2404732520366598",
@@ -661,7 +705,9 @@
   "headline": "Home for sale in Louisville",
   "features": [],
   "state": "KY",
-  "images": []
+  "images": [],
+  "image": "img/2404732520366598/map.jpg",
+  "map": true
  },
  {
   "id": "1864623717909288",
@@ -690,7 +736,9 @@
    "with a well in place"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864623717909288/map.jpg",
+  "map": true
  },
  {
   "id": "2404731637033353",
@@ -719,7 +767,9 @@
    "with road frontage"
   ],
   "state": "KY",
-  "images": []
+  "images": [],
+  "image": "img/2404731637033353/map.jpg",
+  "map": true
  },
  {
   "id": "3853967218102901",
@@ -750,7 +800,9 @@
    "wooded"
   ],
   "state": "TN",
-  "images": []
+  "images": [],
+  "image": "img/3853967218102901/map.jpg",
+  "map": true
  },
  {
   "id": "1864612641243729",
@@ -779,7 +831,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864612641243729/map.jpg",
+  "map": true
  },
  {
   "id": "2986973668305126",
@@ -808,7 +862,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2986973668305126/map.jpg",
+  "map": true
  },
  {
   "id": "1075786702211468",
@@ -837,7 +893,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1075786702211468/map.jpg",
+  "map": true
  },
  {
   "id": "1136578146010336",
@@ -867,7 +925,9 @@
    "perc tested"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1136578146010336/map.jpg",
+  "map": true
  },
  {
   "id": "1881512359963901",
@@ -931,7 +991,9 @@
   "headline": "5.2 Unzoned Acres \u2013 French Rd, Honea Path (Greenville County)",
   "features": [],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/985829621058342/map.jpg",
+  "map": true
  },
  {
   "id": "2651343995370951",
@@ -958,7 +1020,9 @@
   "headline": "HOUSE HACKING OPPORTUNITY IN PORTSMOUTH, VA!",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2651343995370951/map.jpg",
+  "map": true
  },
  {
   "id": "1187696597075707",
@@ -988,7 +1052,9 @@
    "fenced"
   ],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/1187696597075707/map.jpg",
+  "map": true
  },
  {
   "id": "2986924864976673",
@@ -1024,7 +1090,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2986924864976673/map.jpg",
+  "map": true
  },
  {
   "id": "1881483623300108",
@@ -1056,7 +1124,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1881483623300108/map.jpg",
+  "map": true
  },
  {
   "id": "2651312135374137",
@@ -1083,7 +1153,9 @@
   "headline": "Home for sale in Grovetown",
   "features": [],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/2651312135374137/map.jpg",
+  "map": true
  },
  {
   "id": "3371312659736331",
@@ -1110,7 +1182,9 @@
   "headline": "ACT NOW FINANCING AVAILABLE JUST UNTIL THE END OF MONTH",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/3371312659736331/map.jpg",
+  "map": true
  },
  {
   "id": "1197136852849256",
@@ -1140,7 +1214,9 @@
    "owner financing offered"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1197136852849256/map.jpg",
+  "map": true
  },
  {
   "id": "2986878338314659",
@@ -1169,7 +1245,9 @@
    "on the river"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/2986878338314659/map.jpg",
+  "map": true
  },
  {
   "id": "2293225227905277",
@@ -1223,7 +1301,9 @@
   "headline": "Mobile home lot in Trinity NC for $19,500",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1075695158887289/map.jpg",
+  "map": true
  },
  {
   "id": "1864511297920530",
@@ -1253,7 +1333,9 @@
    "fenced"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864511297920530/map.jpg",
+  "map": true
  },
  {
   "id": "3853814411451515",
@@ -1280,7 +1362,9 @@
   "headline": "Home on 0.46 acres in Orangeburg",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/3853814411451515/map.jpg",
+  "map": true
  },
  {
   "id": "1864486487923011",
@@ -1334,7 +1418,9 @@
   "headline": "Looking for a North Carolina land opportunity under $25K? This 0.65-acre Surratt Dr parcel in Denton is now $2",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1075657512224387/map.jpg",
+  "map": true
  },
  {
   "id": "3371221183078812",
@@ -1363,7 +1449,9 @@
    "wooded"
   ],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/3371221183078812/map.jpg",
+  "map": true
  },
  {
   "id": "3371208623080068",
@@ -1402,7 +1490,9 @@
   "headline": "Home on 0.46 acres in Orangeburg",
   "features": [],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/3371208623080068/map.jpg",
+  "map": true
  },
  {
   "id": "2404554027051114",
@@ -1429,7 +1519,9 @@
   "headline": "COMING SOON | KINGSTON SPRINGS, TN",
   "features": [],
   "state": "TN",
-  "images": []
+  "images": [],
+  "image": "img/2404554027051114/map.jpg",
+  "map": true
  },
  {
   "id": "1197037819525826",
@@ -1468,7 +1560,9 @@
   "headline": "LAND FOR SALE \u2013 FRANKLIN, NC",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1197037819525826/map.jpg",
+  "map": true
  },
  {
   "id": "1864446014593725",
@@ -1495,7 +1589,9 @@
   "headline": "Home on 0.5 acres in McDonough",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864446014593725/map.jpg",
+  "map": true
  },
  {
   "id": "2404536437052873",
@@ -1522,7 +1618,9 @@
   "headline": "NEW LISTING!!! @[100057089994702:2048:Cedar Hill Properties]",
   "features": [],
   "state": "KY",
-  "images": []
+  "images": [],
+  "image": "img/2404536437052873/map.jpg",
+  "map": true
  },
  {
   "id": "3265873906938907",
@@ -1559,7 +1657,9 @@
    "perc tested"
   ],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/3265873906938907/map.jpg",
+  "map": true
  },
  {
   "id": "1075610278895777",
@@ -1647,7 +1747,9 @@
    "wooded"
   ],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/2293109811250152/map.jpg",
+  "map": true
  },
  {
   "id": "1162464129476300",
@@ -1676,7 +1778,9 @@
    "with septic in place"
   ],
   "state": "TN",
-  "images": []
+  "images": [],
+  "image": "img/1162464129476300/map.jpg",
+  "map": true
  },
  {
   "id": "2293090574585409",
@@ -1707,7 +1811,9 @@
    "fenced"
   ],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/2293090574585409/map.jpg",
+  "map": true
  },
  {
   "id": "3853661094800180",
@@ -1736,7 +1842,9 @@
    "with mountain views"
   ],
   "state": "WV",
-  "images": []
+  "images": [],
+  "image": "img/3853661094800180/map.jpg",
+  "map": true
  },
  {
   "id": "1075566395566832",
@@ -1763,7 +1871,9 @@
   "headline": "Home on 13.67 acres in Jacksonville",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1075566395566832/map.jpg",
+  "map": true
  },
  {
   "id": "1196971019532506",
@@ -1790,7 +1900,9 @@
   "headline": "Home on 13.67 acres in Jacksonville",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1196971019532506/map.jpg",
+  "map": true
  },
  {
   "id": "1881282889986848",
@@ -1819,7 +1931,9 @@
    "with a barn"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1881282889986848/map.jpg",
+  "map": true
  },
  {
   "id": "1187469170431783",
@@ -1875,7 +1989,9 @@
    "on the river"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864334417938218/map.jpg",
+  "map": true
  },
  {
   "id": "2292993637928436",
@@ -1905,7 +2021,9 @@
    "with road frontage"
   ],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/2292993637928436/map.jpg",
+  "map": true
  },
  {
   "id": "1075474608909344",
@@ -1934,7 +2052,9 @@
    "wooded"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1075474608909344/map.jpg",
+  "map": true
  },
  {
   "id": "3370985679769029",
@@ -1963,7 +2083,9 @@
    "wooded"
   ],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/3370985679769029/map.jpg",
+  "map": true
  },
  {
   "id": "985550527752918",
@@ -1992,7 +2114,9 @@
    "wooded"
   ],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/985550527752918/map.jpg",
+  "map": true
  },
  {
   "id": "1196810432881898",
@@ -2052,7 +2176,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864206857950974/map.jpg",
+  "map": true
  },
  {
   "id": "1864206731284320",
@@ -2082,7 +2208,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864206731284320/map.jpg",
+  "map": true
  },
  {
   "id": "1881119043336566",
@@ -2111,7 +2239,9 @@
    "with creek frontage"
   ],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/1881119043336566/map.jpg",
+  "map": true
  },
  {
   "id": "1864193181285675",
@@ -2140,7 +2270,9 @@
    "wooded"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1864193181285675/map.jpg",
+  "map": true
  },
  {
   "id": "1075351732254965",
@@ -2197,7 +2329,9 @@
    "wooded"
   ],
   "state": "TN",
-  "images": []
+  "images": [],
+  "image": "img/3249416928578571/map.jpg",
+  "map": true
  },
  {
   "id": "995453879999398",
@@ -2224,7 +2358,9 @@
   "headline": "Looking for at least 1-acre of land for sale in Nash County!!!",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/995453879999398/map.jpg",
+  "map": true
  },
  {
   "id": "1863905241314469",
@@ -2251,7 +2387,9 @@
   "headline": "Home on 5.78 acres in Spotsylvania",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1863905241314469/map.jpg",
+  "map": true
  },
  {
   "id": "1863890037982656",
@@ -2280,7 +2418,9 @@
    "on the river"
   ],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1863890037982656/map.jpg",
+  "map": true
  },
  {
   "id": "1863885724649754",
@@ -2307,7 +2447,9 @@
   "headline": "Home on 1.03 acres in King George",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1863885724649754/map.jpg",
+  "map": true
  },
  {
   "id": "1863867097984950",
@@ -2334,7 +2476,9 @@
   "headline": "City or county? \ud83c\udfe1 Here's one difference a lot of buyers don't think about: real estate taxes.",
   "features": [],
   "state": "VA",
-  "images": []
+  "images": [],
+  "image": "img/1863867097984950/map.jpg",
+  "map": true
  },
  {
   "id": "1075032368953568",
@@ -2543,7 +2687,9 @@
    "perc tested"
   ],
   "state": "TN",
-  "images": []
+  "images": [],
+  "image": "img/1161816106207769/map.jpg",
+  "map": true
  },
  {
   "id": "1863717407999919",
@@ -4001,7 +4147,9 @@
   "headline": "Beautiful property available! SHELBY COUNTY, KY",
   "features": [],
   "state": "KY",
-  "images": []
+  "images": [],
+  "image": "img/2403463783826805/map.jpg",
+  "map": true
  },
  {
   "id": "1195969616299313",
@@ -12800,7 +12948,9 @@
   "headline": "2012 Suzuki king quad",
   "features": [],
   "state": "NC",
-  "images": []
+  "images": [],
+  "image": "img/2979703695698790/map.jpg",
+  "map": true
  },
  {
   "id": "2239019169987152",
@@ -26109,7 +26259,9 @@
   "headline": "Home for sale in SC 29907",
   "features": [],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/2466838577059248/map.jpg",
+  "map": true
  },
  {
   "id": "1635644928342565",
@@ -26199,7 +26351,9 @@
   "headline": "Townhome land in Snellville, GA (Gwinnett) for any builders or developers",
   "features": [],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/1633266781913713/map.jpg",
+  "map": true
  },
  {
   "id": "2464316917311414",
@@ -26226,7 +26380,9 @@
   "headline": "Home for sale in SC",
   "features": [],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/2464316917311414/map.jpg",
+  "map": true
  },
  {
   "id": "1633024351937956",
@@ -26760,7 +26916,9 @@
   "headline": "Home for sale in SC",
   "features": [],
   "state": "SC",
-  "images": []
+  "images": [],
+  "image": "img/2456422841434155/map.jpg",
+  "map": true
  },
  {
   "id": "2191702358052167",
@@ -27592,7 +27750,9 @@
    "with a spring"
   ],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/18353537053014755/map.jpg",
+  "map": true
  },
  {
   "id": "17977090495942608",
@@ -27622,6 +27782,8 @@
    "with road frontage"
   ],
   "state": "GA",
-  "images": []
+  "images": [],
+  "image": "img/17977090495942608/map.jpg",
+  "map": true
  }
 ]
