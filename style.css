@@ -286,6 +286,13 @@ body.home {
   color: var(--ink-home);
   background: #faf8f4;
 }
+/* homepage video banner: ambient muted loop above the hero
+   (hand-maintained index.html, 2026-12-17) */
+.hero-video { line-height: 0; background: #0a120c; }
+.hero-video video {
+  display: block; width: 100%; height: min(56.25vw, 440px);
+  object-fit: cover;
+}
 .hero {
   background: linear-gradient(rgba(10,18,12,.58), rgba(10,18,12,.30) 48%, rgba(10,18,12,.66)),
     url('img/2980422728960220/1.jpg') center 40%/cover;
