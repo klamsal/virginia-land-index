@@ -1,0 +1,11 @@
+<svg viewBox="0 0 760 480" role="img" aria-label="Price per acre diagram — the worked example: a $120,000 parcel of 40 acres is $3,000 per acre" style="width:100%;height:auto;display:block;background:#f7f4ec;border:1px solid #ddd5bf;border-radius:12px">
+<title>Price per acre diagram — the worked example: a $120,000 parcel of 40 acres is $3,000 per acre</title>
+<rect x="110" y="70" width="540" height="240" rx="14" fill="#2e5d3a" fill-opacity="0.07" stroke="#2e5d3a" stroke-width="2"/>
+<g font-family="Fraunces, Georgia, serif" fill="#22252a" text-anchor="middle">
+<text x="380" y="150" font-size="26" font-weight="600">The worked example</text>
+<text x="380" y="216" font-size="34" font-weight="700" fill="#1d5c2e">$120,000 ÷ 40 acres</text>
+<text x="380" y="272" font-size="34" font-weight="700">= $3,000 per acre</text>
+</g>
+<text x="380" y="368" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="16" font-style="italic" fill="#5c6068">The comparison number — it prices every acre evenly, though the homesite</text>
+<text x="380" y="392" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="16" font-style="italic" fill="#5c6068">acres and the back swamp are rarely worth the same.</text>
+</svg>

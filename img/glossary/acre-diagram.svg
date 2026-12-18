@@ -1,0 +1,17 @@
+<svg viewBox="0 0 760 480" role="img" aria-label="Acre diagram — one acre drawn as a square 208.7 feet on each side, 43,560 square feet" style="width:100%;height:auto;display:block;background:#f7f4ec;border:1px solid #ddd5bf;border-radius:12px">
+<title>Acre diagram — one acre drawn as a square 208.7 feet on each side, 43,560 square feet</title>
+<rect x="230" y="70" width="300" height="300" fill="#2e5d3a" fill-opacity="0.10" stroke="#2e5d3a" stroke-width="2.5"/>
+<g stroke="#1d5c2e" stroke-width="1.6">
+<line x1="230" y1="42" x2="530" y2="42"/>
+<line x1="230" y1="34" x2="230" y2="50"/><line x1="530" y1="34" x2="530" y2="50"/>
+<line x1="562" y1="70" x2="562" y2="370"/>
+<line x1="554" y1="70" x2="570" y2="70"/><line x1="554" y1="370" x2="570" y2="370"/>
+</g>
+<g font-family="Fraunces, Georgia, serif" fill="#22252a">
+<text x="380" y="30" text-anchor="middle" font-size="17" font-weight="600">208.7 ft</text>
+<text x="582" y="226" font-size="17" font-weight="600">208.7 ft</text>
+<text x="380" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#1d5c2e">ONE ACRE</text>
+<text x="380" y="240" text-anchor="middle" font-size="19">43,560 square feet</text>
+</g>
+<text x="380" y="428" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="15.5" font-style="italic" fill="#5c6068">A square acre: 208.7 ft × 208.7 ft — a little less than a football field, end zones excluded.</text>
+</svg>

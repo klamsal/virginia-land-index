@@ -1,0 +1,21 @@
+<svg viewBox="0 0 760 480" role="img" aria-label="Tax parcel ID diagram — a sample parcel number broken into its digit groups, each group narrowing the location" style="width:100%;height:auto;display:block;background:#f7f4ec;border:1px solid #ddd5bf;border-radius:12px">
+<title>Tax parcel ID diagram — a sample parcel number broken into its digit groups, each group narrowing the location</title>
+<g font-family="Fraunces, Georgia, serif" font-weight="700" fill="#f7f4ec" text-anchor="middle">
+<rect x="90" y="120" width="120" height="90" rx="10" fill="#2e5d3a"/><text x="150" y="178" font-size="34">17</text>
+<rect x="240" y="120" width="120" height="90" rx="10" fill="#2e5d3a"/><text x="300" y="178" font-size="34">00</text>
+<rect x="390" y="120" width="140" height="90" rx="10" fill="#2e5d3a"/><text x="460" y="178" font-size="34">042</text>
+<rect x="560" y="120" width="140" height="90" rx="10" fill="#1d5c2e"/><text x="630" y="178" font-size="34">013</text>
+</g>
+<g font-family="Newsreader, Georgia, serif" font-size="15.5" font-style="italic" fill="#5c6068" text-anchor="middle">
+<text x="150" y="240">district</text>
+<text x="300" y="240">map</text>
+<text x="460" y="240">block</text>
+<text x="630" y="240">the parcel itself</text>
+</g>
+<g font-family="Fraunces, Georgia, serif" fill="#22252a" text-anchor="middle">
+<text x="380" y="86" font-size="20" font-weight="600">One parcel, one number</text>
+<text x="380" y="316" font-size="17">Each group narrows the location — the format is the county's own</text>
+<text x="380" y="342" font-size="17">and changes across state lines.</text>
+</g>
+<text x="380" y="420" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="15.5" font-style="italic" fill="#5c6068">Used on tax bills, GIS maps, and assessment records. It identifies the parcel for taxes — not for title.</text>
+</svg>

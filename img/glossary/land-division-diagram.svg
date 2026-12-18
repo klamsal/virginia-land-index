@@ -1,0 +1,27 @@
+<svg viewBox="0 0 760 480" role="img" aria-label="Land division diagram — a 40-acre parent parcel divided into four lots along a new road" style="width:100%;height:auto;display:block;background:#f7f4ec;border:1px solid #ddd5bf;border-radius:12px">
+<title>Land division diagram — a 40-acre parent parcel divided into four lots along a new road</title>
+<rect x="60" y="110" width="240" height="240" fill="#2e5d3a" fill-opacity="0.10" stroke="#2e5d3a" stroke-width="2.5"/>
+<g font-family="Fraunces, Georgia, serif" fill="#22252a">
+<text x="180" y="222" text-anchor="middle" font-size="19" font-weight="600">Parent parcel</text>
+<text x="180" y="248" text-anchor="middle" font-size="16">40 acres</text>
+<text x="180" y="88" text-anchor="middle" font-size="17" font-weight="600">Before</text>
+<text x="580" y="88" text-anchor="middle" font-size="17" font-weight="600">After division</text>
+</g>
+<g stroke="#22252a" fill="#22252a">
+<line x1="330" y1="230" x2="398" y2="230" stroke-width="2.5"/>
+<polygon points="410,230 394,222 394,238"/>
+</g>
+<g stroke="#2e5d3a" stroke-width="2.5" fill="#2e5d3a" fill-opacity="0.10">
+<rect x="440" y="110" width="280" height="104"/>
+<rect x="440" y="246" width="132" height="104"/>
+<rect x="588" y="246" width="132" height="104"/>
+</g>
+<rect x="440" y="214" width="280" height="32" fill="#ddd5bf"/>
+<g font-family="Fraunces, Georgia, serif" fill="#22252a" font-size="16" font-weight="600">
+<text x="580" y="168" text-anchor="middle">Lot 1 · 12 ac</text>
+<text x="506" y="304" text-anchor="middle">Lot 2 · 9 ac</text>
+<text x="654" y="304" text-anchor="middle">Lot 3 · 9 ac</text>
+</g>
+<text x="580" y="236" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="14.5" font-style="italic" fill="#5c6068">new road</text>
+<text x="380" y="428" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="15.5" font-style="italic" fill="#5c6068">Each new lot needs its own legal access and must meet the county's size and frontage rules.</text>
+</svg>

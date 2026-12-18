@@ -1,0 +1,20 @@
+<svg viewBox="0 0 760 480" role="img" aria-label="Topography diagram — contour lines around a hill, close together where the slope is steep and wide apart where it is gentle" style="width:100%;height:auto;display:block;background:#f7f4ec;border:1px solid #ddd5bf;border-radius:12px">
+<title>Topography diagram — contour lines around a hill, close together where the slope is steep and wide apart where it is gentle</title>
+<g fill="none" stroke="#2e5d3a" stroke-width="1.8">
+<path d="M 120 330 C 140 210, 260 120, 400 118 C 540 116, 640 210, 636 320 C 632 410, 520 440, 390 438 C 250 436, 104 424, 120 330 Z"/>
+<path d="M 168 322 C 184 236, 282 162, 398 160 C 512 158, 592 226, 588 312 C 584 382, 500 402, 392 400 C 272 398, 154 396, 168 322 Z"/>
+<path d="M 216 312 C 230 254, 306 202, 396 200 C 486 198, 544 246, 540 306 C 536 356, 476 366, 394 364 C 300 362, 204 360, 216 312 Z" stroke-width="2.6"/>
+<path d="M 262 302 C 274 262, 330 232, 394 231 C 458 230, 498 258, 494 298 C 490 332, 448 336, 396 335 C 330 334, 252 332, 262 302 Z"/>
+<path d="M 306 294 C 316 268, 352 254, 394 254 C 436 254, 458 268, 452 292 C 447 312, 428 314, 395 313 C 352 312, 298 314, 306 294 Z"/>
+</g>
+<g font-family="Fraunces, Georgia, serif" font-size="15" font-weight="600" fill="#1d5c2e">
+<text x="238" y="196">1,200 ft</text>
+<text x="330" y="246">1,300 ft</text>
+</g>
+<g font-family="Fraunces, Georgia, serif" fill="#22252a">
+<text x="395" y="290" text-anchor="middle" font-size="17" font-weight="700">1,400 ft</text>
+</g>
+<path d="M 96 150 C 200 138, 320 148, 420 140" fill="none" stroke="#8fb0c4" stroke-width="3" opacity="0.8"/>
+<text x="96" y="128" font-family="Newsreader, Georgia, serif" font-size="15" font-style="italic" fill="#5c6068">lines spread wide — gentle ground</text>
+<text x="470" y="452" font-family="Newsreader, Georgia, serif" font-size="15" font-style="italic" fill="#5c6068">lines crowd together — steep ground</text>
+</svg>
