@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://landbyowners.com/articles/land-glossary.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/articles/contract-for-deed.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/articles/seller-financing-for-land.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -199,15 +199,15 @@
 <url><loc>https://landbyowners.com/articles/closing-costs-for-land-in-texas.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/articles/closing-costs-for-land-in-new-york.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/articles/closing-costs-for-land-in-alabama.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/1031-exchange.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/glossary-hero-farmland-creek.webp</image:loc></image:image></url>
+<url><loc>https://landbyowners.com/glossary/1031-exchange.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/1031-exchange-flowchart.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/abstract-of-title.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/acre.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/amortization.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/appraisal.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/appraised-value.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/earnest-money.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/easement.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/easement.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/easement-driveway-crossing-parcel.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/easement-by-necessity.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/assessed-value.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/tax-lien.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -219,17 +219,17 @@
 <url><loc>https://landbyowners.com/glossary/buildable.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/capital-gains-on-land.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/chain-of-title.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/closing.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/closing.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/closing-process-flowchart.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/closing-costs.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/cloud-on-title.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/comps.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/conservation-easement.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/conservation-reserve-program.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/conservation-use-assessment.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/contingency.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/contingency.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/contingency-contract-checklist.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/contract-for-deed.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/cost-basis.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/deed.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/deed.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/deed-document-seal-courthouse.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/deed-of-trust.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/deed-restrictions.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/deeded-access.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -240,7 +240,7 @@
 <url><loc>https://landbyowners.com/glossary/due-diligence-period.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/agricultural-lease.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/flood-insurance.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/flood-zone.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/flood-zone.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/flood-zone-flooded-creek-bottom.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/foreclosure.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/forfeiture.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/fsa-farm-number.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -256,7 +256,7 @@
 <url><loc>https://landbyowners.com/glossary/heirs-property.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/title-commitment.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/title-insurance.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/title-search.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/title-search.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/title-search-flowchart.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/joint-tenancy.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/land-clearing.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/land-division.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -284,10 +284,10 @@
 <url><loc>https://landbyowners.com/glossary/owner-financing.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/partition-sale.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/pasture.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/perc-test.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/perc-test.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/perc-test-flowchart.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/plat.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/prescriptive-easement.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/present-use-value.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/present-use-value.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/present-use-value-working-farm.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/price-per-acre.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/probate.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/land-purchase-agreement.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -302,10 +302,10 @@
 <url><loc>https://landbyowners.com/glossary/road-frontage.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/road-maintenance-agreement.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/rollback-taxes.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/escrow.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/escrow.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/escrow-flowchart.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/seller-financing.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/seller-disclosure.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/septic-system.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/septic-system.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/septic-system-cross-section.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/setback.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/settlement-statement.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/severed-mineral-rights.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -316,15 +316,15 @@
 <url><loc>https://landbyowners.com/glossary/spring.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/stepped-up-basis.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/stumpage.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/subdivision.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/survey-pin.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/subdivision.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/subdivision-flowchart.webp</image:loc></image:image></url>
+<url><loc>https://landbyowners.com/glossary/survey-pin.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/survey-pin-capped-iron-pin.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/unrestricted-land.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/hunting-lease.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/use-value-taxation.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/variance.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/water-frontage.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/glossary/water-table.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://landbyowners.com/glossary/wetlands.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://landbyowners.com/glossary/wetlands.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://landbyowners.com/img/glossary/wetlands-marsh-cattails.webp</image:loc></image:image></url>
 <url><loc>https://landbyowners.com/glossary/zoning.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/farm-stays.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://landbyowners.com/farm-stays-hart-county-ga.html</loc><lastmod>2026-12-14</lastmod></url>

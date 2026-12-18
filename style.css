@@ -569,6 +569,12 @@ body.home {
 .hero-cta { display: inline-block; background: #fff; color: var(--ink-home); font-weight: 700; font-size: 14.5px; padding: 10px 18px; border-radius: 999px; text-decoration: none; }
 .hero-cta:hover { background: var(--acc); color: #fff; }
 @media (max-width: 640px) { .hero h1 { font-size: 38px; } .hero { height: auto; min-height: 82vh; min-height: 82svh; } }
+/* farm stays banner: the farm stay hero loop (21:9, 1280x548) as a quiet
+   full-bleed strip above the Best Farm Stays pages' copy — same wiring as
+   the homepage hero, no copy over it (county_stays.py, 2026-12-17) */
+.stays-hero { position: relative; overflow: hidden; background: #0a120c; height: clamp(200px, 28vw, 400px); }
+.stays-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 640px) { .stays-hero { height: 200px; } }
 /* homepage stats band: the shared .statband type as a quiet strip under
    the hero; figures are computed by card.py into stats.json */
 .home-stats {
