@@ -17658,8 +17658,13 @@
   "headline": "11.75 ACRES | $187,000 | NASH COUNTY",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1189682026928072/map.jpg",
+  "images": [
+   "img/1189682026928072/1.jpg",
+   "img/1189682026928072/2.jpg",
+   "img/1189682026928072/3.jpg",
+   "img/1189682026928072/4.jpg"
+  ],
+  "image": "img/1189682026928072/1.jpg",
   "map": true
  },
  {
