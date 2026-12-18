@@ -823,8 +823,10 @@
    "partly cleared"
   ],
   "state": "VA",
-  "images": [],
-  "image": "img/1773088254164649/map.jpg",
+  "images": [
+   "img/1773088254164649/1.jpg"
+  ],
+  "image": "img/1773088254164649/1.jpg",
   "map": true
  },
  {
@@ -855,8 +857,17 @@
    "with road frontage"
   ],
   "state": "VA",
-  "images": [],
-  "image": "img/2988193938183099/map.jpg",
+  "images": [
+   "img/2988193938183099/1.jpg",
+   "img/2988193938183099/2.jpg",
+   "img/2988193938183099/3.jpg",
+   "img/2988193938183099/4.jpg",
+   "img/2988193938183099/5.jpg",
+   "img/2988193938183099/6.jpg",
+   "img/2988193938183099/7.jpg",
+   "img/2988193938183099/8.jpg"
+  ],
+  "image": "img/2988193938183099/1.jpg",
   "map": true
  },
  {
