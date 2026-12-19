@@ -12238,8 +12238,10 @@
   "headline": "Location Sanford nc",
   "features": [],
   "state": "NC",
-  "images": [],
-  "image": "img/1006263282164616/map.jpg",
+  "images": [
+   "img/1006263282164616/1.jpg"
+  ],
+  "image": "img/1006263282164616/1.jpg",
   "map": true
  },
  {
