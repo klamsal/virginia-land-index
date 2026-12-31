@@ -736,3 +736,24 @@ nav.chips button.on { background: var(--ink-home); color: #fff; border-color: va
   .cteaser-img { width: 100%; }
   .cteaser-img img { width: 100%; height: auto; aspect-ratio: 16/9; }
 }
+
+/* ---- article-first home page ---- */
+.h2-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.h2-hero{background:var(--paper);border-bottom:1px solid var(--line);padding:64px 0 52px}
+.h2-eyebrow{font:800 12px var(--sans);letter-spacing:2.2px;text-transform:uppercase;color:var(--acc);margin:0 0 10px}
+.h2-hero h1{font-family:var(--serif);font-size:clamp(34px,5.4vw,56px);line-height:1.05;margin:0 0 14px;max-width:15em;color:var(--ink-home)}
+.h2-hero p{font:18px/1.6 var(--sans);color:var(--mut);max-width:40em;margin:0 0 22px}
+.h2-hero .h2-eyebrow{font:800 12px var(--sans);color:var(--acc);margin:0 0 10px}
+.h2-btn{display:inline-block;background:var(--acc);color:#fff;font:700 15px var(--sans);padding:11px 20px;border-radius:8px;text-decoration:none;margin:0 8px 8px 0}
+.h2-btn:hover{background:var(--acc-deep);color:#fff}.h2-btn.alt{background:transparent;color:var(--acc);border:1.5px solid var(--acc)}
+.h2-sec{padding-top:40px}.h2-sec h2{font-family:var(--serif);font-size:30px;margin:0 0 16px}
+.h2-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.h2-card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:var(--ink)}
+.h2-card:hover{border-color:var(--acc);box-shadow:0 4px 22px rgba(30,30,20,.10)}
+.h2-card strong{font-family:var(--serif);font-size:21px;line-height:1.2}.h2-card span{font:14.5px/1.5 var(--sans);color:var(--mut)}
+.h2-card .h2-k{font:800 11.5px var(--sans);letter-spacing:1.4px;text-transform:uppercase;color:var(--acc)}
+.h2-cols{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.h2-col h3{font-family:var(--serif);font-size:20px;margin:0 0 8px;border-bottom:2px solid var(--acc);padding-bottom:4px}
+.h2-col a,.h2-links a{display:block;font:15px/1.4 var(--sans);margin:7px 0;color:var(--acc)}
+.h2-links{display:grid;gap:0 24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.h2-main{padding-bottom:40px}

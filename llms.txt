@@ -1,56 +1,78 @@
 # Land by Owners
 
-> A database of land and country homes listed for sale by their owners in social media land groups, collected nightly and published with asking prices, price per acre, post dates, and links to the original posts. Coverage: the southeastern United States — Virginia, North Carolina, Georgia, South Carolina, Tennessee, Kentucky, and West Virginia. Figures below are as of December 16, 2026.
+> Independent, plain-English guides to buying and selling rural land in the United States: financing, perc tests and septic, surveys, easements, taxes, closing costs, and state-by-state transfer rules for all 50 states. Land by Owners does not list or sell land.
 
-## What this site is
+## Main sections
 
-- Listings are collected from postings made by sellers in social media land groups (principally Facebook land groups). Each entry records the seller's asking price, acreage, and stated location, the date of the post, the group it appeared in, and a link to the original post.
-- Prices, acreage, and terms are the sellers' own statements. The database computes arithmetic (price per acre, medians, distances) and preserves provenance (date, group, original post); it does not verify property facts, and a listed parcel may already be sold.
-- Listings accumulate and are not removed for age; the date on each entry states the freshness of the underlying post.
+- All articles: https://landbyowners.com/articles.html
+- State land guides (all 50 states: deeds, recording, transfer taxes, disclosures, who closes): https://landbyowners.com/state-guides.html
+- How to sell land by owner, state requirements in one table: https://landbyowners.com/sell-land-by-owner.html
+- County profiles (437 Southeast counties: history, farms, land use, climate, getting there): https://landbyowners.com/counties.html
+- Land glossary, A to Z: https://landbyowners.com/glossary.html
+- County tax sale watch: https://landbyowners.com/tax-sales.html
+- Farm stays: https://landbyowners.com/farm-stays.html
 
-## Collection, as of December 16, 2026
+## Articles
 
-- Total listings: 772 (North Carolina 330, Virginia 219, Georgia 89, Tennessee 60, South Carolina 50, Kentucky 20, West Virginia 4), representing 724 unique parcels — repeat posts of the same parcel, identified by the MLS number the post states, are counted once in the site's statistics.
-- Researched profiles are published for 437 counties across the seven states (farms, land use, climate, attractions, and places to stay), on the county pages.
-- Median asking price per acre, computed over the unique parcels that state both a price and an acreage: $29,634 per acre. State medians and county figures are on the Southeast Land Price Snapshot; medians are shown only where at least five priced parcels support them.
-- Parcels whose sellers offer owner financing: 47 (6.5% of unique parcels).
-- Parcels posted with no asking price at all: 23.6% of unique parcels — in this market the price is often settled in the comment thread or by phone.
-
-## Key data pages
-
-- Southeast Land Price Snapshot — the citable monthly figures: state medians, the cheapest counties with enough data to rank, owner-financing and no-price shares, and a how-to-cite block: https://landbyowners.com/southeast-land-price-snapshot.html
-- Data and methodology — definitions for every computed figure, collection method, and citation guidance: https://landbyowners.com/data-and-methodology.html
-- Land prices in Virginia (median price per acre and county figures): https://landbyowners.com/land-prices-virginia.html
-- Land prices in North Carolina: https://landbyowners.com/land-prices-north-carolina.html
-- Owner-financed land (parcels whose sellers state financing terms): https://landbyowners.com/owner-financed-land.html
-- County pages with researched profiles (farms, land use, climate, attractions, staying there): linked from the state pages, e.g. https://landbyowners.com/va-land.html and https://landbyowners.com/nc-land.html — all 437 counties are browsable from https://landbyowners.com/counties.html
-- The Land Glossary — 126 land terms defined, each with why it matters and, where the rule is state-shaped, the state note: https://landbyowners.com/glossary.html
-- What buyers are asking (questions drawn from the comment threads on sellers' posts): https://landbyowners.com/articles/what-buyers-are-asking.html
-- Weekly roundup of hand-picked owner listings ("Best of Those Listed by Owners in Social Media"): https://landbyowners.com/best-of-facebook-groups.html
-- Submit or correct a listing — owners can add their own post to the database, or ask for a correction or removal, free: https://landbyowners.com/submit.html
-- Listed-in-the-database badge — a badge sellers and bloggers can embed to show a parcel is in the database: https://landbyowners.com/badge.html
-- About the database: https://landbyowners.com/about.html
-
-## Recent articles (December 2026)
-
-- Marketing Land For Sale By Owner: What Actually Works — how by-owner land sellers reach buyers, from the database's own evidence: https://landbyowners.com/articles/marketing-land-for-sale-by-owner.html
-- How to Tell If a By-Owner Land Seller Is Real — seller impersonation and vacant-land scams, and the checks that catch them: https://landbyowners.com/articles/how-to-tell-if-a-land-seller-is-real.html
-- Why the Cheapest Land Is Cheap — the cheapest parcels in the database compared with the rest, disclosure by disclosure: https://landbyowners.com/articles/why-the-cheapest-land-is-cheap.html
-- How to Make an Offer on Land Someone Is Selling Themselves: https://landbyowners.com/articles/how-to-make-an-offer-on-land.html
-- Can You Put a Manufactured Home on Land You Buy?: https://landbyowners.com/articles/can-you-put-a-manufactured-home-on-land.html
-- Can You Sell Part of Your Land? Subdivision, Splits, and Development Rights: https://landbyowners.com/articles/can-you-sell-part-of-your-land.html
-- What a "We Buy Land" Company Actually Pays — and When Taking the Offer Is Right: https://landbyowners.com/articles/should-you-sell-to-a-we-buy-land-company.html
-- Before You Sell Wooded Land: What the Timber on It Is Worth: https://landbyowners.com/articles/what-is-my-timber-worth.html
-- The Land Failed Its Perc Test. What Now?: https://landbyowners.com/articles/land-failed-perc-test.html
-- Got a Solar or Cell-Tower Lease Offer? Read the Option Agreement First: https://landbyowners.com/articles/solar-or-cell-tower-lease-offer.html
+- 1031 Exchanges for Vacant Land: What the IRS Actually Allows: https://landbyowners.com/articles/1031-exchanges-for-vacant-land.html
+- Buyer Wants Restrictions on My Land: The Seller's Side of Deed Restrictions: https://landbyowners.com/articles/buyer-wants-restrictions-on-my-land.html
+- Buying Heirs' Property: Land With a Dozen Owners: https://landbyowners.com/articles/buying-heirs-property.html
+- Buying Land at a Tax Sale: What You Actually Buy, State by State: https://landbyowners.com/articles/buying-land-at-a-tax-sale.html
+- Buying Land From a Wholesaler: Assignments, Double Closings, and What to Verify: https://landbyowners.com/articles/buying-land-from-a-wholesaler.html
+- Buying Land From an Estate: Probate, Executors, and Who Can Sign: https://landbyowners.com/articles/buying-land-from-an-estate.html
+- Buying Land From Family: The Part-Sale, Part-Gift Rules: https://landbyowners.com/articles/buying-land-from-family.html
+- Buying Land Sight Unseen: What a Screen Can and Cannot Tell You: https://landbyowners.com/articles/buying-land-sight-unseen.html
 - Buying Land With a Power Line or Pipeline Across It: https://landbyowners.com/articles/buying-land-with-a-utility-easement.html
+- Buying Land That Owes Back Taxes: Who Pays, and How You Find Out: https://landbyowners.com/articles/buying-land-with-back-taxes-owed.html
 - Buying Land Together: Splitting a Purchase With Family or Friends: https://landbyowners.com/articles/buying-land-with-family-or-friends.html
-- What Vacant Land Costs You Every Year You Own It: https://landbyowners.com/articles/cost-of-owning-vacant-land.html
+- The Land Is a Dump: Junk, Tires, and Who Pays to Haul It Away: https://landbyowners.com/articles/buying-land-with-junk-on-it.html
+- Buying Land Whose Timber Is Already Sold: https://landbyowners.com/articles/buying-land-with-timber-rights-sold.html
+- Can a Neighbor Claim My Land? Adverse Possession, in the Years Each State Counts: https://landbyowners.com/articles/can-a-neighbor-claim-my-land-adverse-possession.html
+- Can You Build a Barndominium on Raw Land?: https://landbyowners.com/articles/can-you-build-a-barndominium-on-raw-land.html
+- Can You Build a Tiny House on Raw Land in Virginia?: https://landbyowners.com/articles/can-you-build-a-tiny-house-on-raw-land-in-virginia.html
+- Can You Live in an RV on Your Own Land in Florida?: https://landbyowners.com/articles/can-you-live-in-an-rv-on-your-own-land-in-florida.html
+- Can You Live in an RV on Your Own Land in North Carolina?: https://landbyowners.com/articles/can-you-live-in-an-rv-on-your-own-land-in-north-carolina.html
+- Can You Live in an RV on Your Own Land in Virginia?: https://landbyowners.com/articles/can-you-live-in-an-rv-on-your-own-land-in-virginia.html
+- Can You Live in an RV on Your Own Land?: https://landbyowners.com/articles/can-you-live-in-an-rv-on-your-own-land.html
+- Can You Put a Manufactured Home on Land You Buy?: https://landbyowners.com/articles/can-you-put-a-manufactured-home-on-land.html
+- Capital Gains Tax on Vacant Land: The Rules, From the IRS's Own Pages: https://landbyowners.com/articles/capital-gains-tax-on-vacant-land.html
+- Check Fire Risk and Insurance Before You Buy Land — the Southeast Burns Too: https://landbyowners.com/articles/check-fire-risk-and-insurance-before-you-buy-land.html
+- Check the Neighbors' Well Logs Before You Buy Land: https://landbyowners.com/articles/check-the-neighbors-well-logs-before-you-buy-land.html
+- What It Costs to Close on Land in Kentucky: https://landbyowners.com/articles/closing-costs-for-land-in-kentucky.html
+- What It Costs to Close on Land in West Virginia: https://landbyowners.com/articles/closing-costs-for-land-in-west-virginia.html
+- What a Contract for Deed Is — and How the Payoff Works: https://landbyowners.com/articles/contract-for-deed.html
+- Cost to Put In a Driveway on Raw Land: The Line Item That Can Outrun the Land: https://landbyowners.com/articles/cost-to-put-in-a-driveway-on-raw-land.html
+- What It Costs to Put In a Septic System in North Carolina: https://landbyowners.com/articles/cost-to-put-in-a-septic-system-in-north-carolina.html
+- What It Costs to Put In a Septic System in Virginia: https://landbyowners.com/articles/cost-to-put-in-a-septic-system-in-virginia.html
+- 'Septic Approved' Is a Claim. The Soil Survey Is a Check.: https://landbyowners.com/articles/dont-trust-septic-approved-check-the-soil-survey.html
+- Farm Credit: The Cooperative Lender Behind Rural Land Loans: https://landbyowners.com/articles/farm-credit-land-loans.html
+- Financing Land You Don't Plan to Build On: https://landbyowners.com/articles/financing-land-you-dont-plan-to-build-on.html
+- FSA Down Payment Assistance and Farm Ownership Loans: https://landbyowners.com/articles/fsa-down-payment-assistance-and-farm-ownership-loans.html
+- Grants and Cost-Share Money for Landowners: https://landbyowners.com/articles/grants-and-cost-share-money-for-landowners.html
+- Heirs' Property and Inherited Land: The Title Problem That Runs in Families: https://landbyowners.com/articles/heirs-property-and-inherited-land.html
+- How Much Land Do You Actually Need for a Homestead?: https://landbyowners.com/articles/how-much-land-do-you-actually-need-for-a-homestead.html
+- How to Buy Land from the Government: https://landbyowners.com/articles/how-to-buy-land-from-the-government.html
+- How Do You Know If the Mineral Rights Come With the Land?: https://landbyowners.com/articles/how-to-check-mineral-rights-before-you-buy-land.html
+- How to Get a Land Loan: What Banks Actually Lend On: https://landbyowners.com/articles/how-to-get-a-land-loan.html
+- How to Price Your Land: What the Number Has to Survive: https://landbyowners.com/articles/how-to-price-your-land.html
+- How to Tell If Owner-Financed Land Is Overpriced: https://landbyowners.com/articles/how-to-tell-if-owner-financed-land-is-overpriced.html
+- 'The Neighbor Is Cool With It' Is Not an Easement: Verify Access Before You Buy Land: https://landbyowners.com/articles/how-to-verify-access-before-buying-land.html
+- The I-64 Afton Mountain Rockslide: What a Mountain Highway Closure Does to Land Prices Nearby: https://landbyowners.com/articles/i-64-afton-mountain-rockslide-and-land-prices.html
+- Is This Land Buildable? The Seven Checks That Answer It: https://landbyowners.com/articles/is-this-land-buildable.html
+- The Land Buyer's Due-Diligence Checklist: https://landbyowners.com/articles/land-buyer-due-diligence-checklist.html
+- Land Contract vs. Contract for Deed in North Carolina: https://landbyowners.com/articles/land-contract-vs-contract-for-deed-in-north-carolina.html
+- Land Contract vs. Contract for Deed in Virginia: https://landbyowners.com/articles/land-contract-vs-contract-for-deed-in-virginia.html
+- Land Contract or Deed of Trust? The Two Ways to Buy Land Over Time: https://landbyowners.com/articles/land-contract-vs-deed-of-trust.html
+- The Land Failed Its Perc Test. What Now?: https://landbyowners.com/articles/land-failed-perc-test.html
+- Land for $999 Down: What Those Payments Actually Total: https://landbyowners.com/articles/land-for-999-down-what-the-payments-total.html
+- The Land Glossary: Terms That Decide Rural Land Deals: https://landbyowners.com/articles/land-glossary.html
+- Land Loan Mistakes Buyers Make: https://landbyowners.com/articles/land-loan-mistakes-buyers-make.html
+- Land-Use Tax Programs and Rollback Taxes, State by State: https://landbyowners.com/articles/land-use-tax-programs-and-rollback-taxes.html
+- Landlocked Land: The Easement by Necessity, and Why Not to Count on It: https://landbyowners.com/articles/landlocked-land-and-the-easement-by-necessity.html
+- Your Neighbor Wants to Buy a Strip of Your Backyard. Price It Like Land, Not Like a Favor.: https://landbyowners.com/articles/neighbor-wants-to-buy-part-of-my-backyard.html
+- The Neighbor's Survey Says Your Fence Is on Their Land. Now What?: https://landbyowners.com/articles/neighbors-survey-says-your-fence-is-on-their-land.html
+- Owner-Financed Land With No Credit Check: What the Phrase Actually Promises: https://landbyowners.com/articles/owner-financing-no-credit-check.html
+- People Keep Asking to Buy My Land: What Owners Actually Do: https://landbyowners.com/articles/people-keep-asking-to-buy-my-land.html
+- The Seller Cut the Timber Before Closing. The Trees Weren't in the Contract.: https://landbyowners.com/articles/seller-cut-the-timber-before-closing.html
+
 - The full article library: https://landbyowners.com/articles.html
-
-## Definitions
-
-- Price per acre: the seller's asking price divided by the stated acreage, computed only where both are stated.
-- Median price per acre for a geography: the median of those per-acre figures over the priced parcels with acreage collected in that geography, as of the date stated on the reporting page. Asking prices in this collection only — not closed sales.
-- Owner financing: recorded when the seller's post or its comment thread states that the seller offers financing.
-- Unique parcel: repeat posts of the same property, identified by the MLS number stated in the post, counted once in statistics; each post still has its own listing page.

@@ -1,5 +1,5 @@
-# Virginia Land Index
+# Land by Owners
 
-Land posted for sale in Virginia's Facebook groups - collected in one feed, mapped, dated, and sourced. Every entry links to the original post.
+Independent guides to buying and selling rural land: articles, state-by-state land guides, county profiles and a land glossary.
 
-Static site, served by GitHub Pages from this repo's root.
+Static site, served by GitHub Pages from this repo's root. The site no longer publishes land listings. Retired listing, town, roundup and price-page URLs are small redirect stubs that point at the nearest guide or county page.
